@@ -361,21 +361,21 @@
       "name": "DuoDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "version": "v2.0.2",
-      "versionDate": "2026-11-29T11:04:07Z",
-      "versionDescription": "# DouDuo 2.0.2 · 私信表情与发图 · 转发找得到群 · 多项修复\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 私信\n- **表情显示成表情图**：聊天气泡里的 `[微笑]` 这类表情代码，现在显示成表情图片。\n- **原生表情面板**：输入框旁点表情，弹出官方表情面板（和评论、直播间同一套）；直板 iPhone 上表情面板点不动的问题修好了。\n- **发图改原生**：相册选图和「发送给…」确认框都换成原生界面。\n- **群聊头像**：群聊里每个人显示自己的头像，不再全部显示成群头像。\n- **陌生人消息进错会话**：从「陌生人消息」点进聊天，不会再显示成上一个打开的会话（看起来像进了别的群）。\n- **展开屏输入框**：经典模式展开屏下，私信输入框不再被底部导航栏盖住。\n\n## 转发\n- **转发时找得到群**：私信里的群聊不再从转发列表里消失，选群聊也能直接发送。\n\n## 其他\n- **画中画**：关掉自动画中画后，清屏播放切到后台也不会再进画中画。\n- **弹幕**：顶部起始位置往下挪，不再被频道页签挡住。\n- **右侧胶囊菜单**：灵动岛有其他信息（外卖、导航等）时，信息页右侧胶囊不再往左挤，改为往下让开。\n- **问题上报**：「我的上报」里能看到每条问题的处理进度。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 转发找得到群、灵动岛下胶囊位置：作者 iPhone Duo 上试过。\n- 表情、发图、群聊头像、陌生人会话、展开屏输入框、画中画、弹幕位置：按问题日志修复，编译和检查脚本通过，未逐项在多机型上复测。\n- 选群聊直接发送沿用官方分享面板的发送方式，网页名单里没有的群会临时补进去再发；若发送失败会提示到消息里核对，不会重复发送。\n",
+      "version": "v2.0.3",
+      "versionDate": "2026-11-29T16:38:22Z",
+      "versionDescription": "# DouDuo 2.0.3 · 转发不再掉登录 · 完整朋友名单与搜索 · 私信消息类型补齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 转发\n- **转发不再掉登录**：之前转发视频后会被抖音踢下线，现在不会了。\n- **点头像直接发送**：分享面板里点朋友头像就发出去，发完提示「已转发」。暂不支持附带留言。\n- **完整朋友名单**：转发时显示全部朋友，不再只有十来个最近联系人。\n- **搜索朋友**：分享面板加了搜索框，可以按名字在全部朋友里查找。\n\n## 私信\n- **消息类型补齐**：群通知、视频和图文分享卡片、转发的评论、新格式图片、直播分享、福袋等卡片通知，不再显示「暂不支持的消息类型」。\n- **消息横幅**：只给能识别出对方的单聊弹横幅。\n\n## 播放\n- **划走的视频不再占网络**：视频划走后，还没下完的资源请求会超时自动结束。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 转发不掉登录、完整朋友名单、搜索朋友：作者 iPhone Duo 上试过。\n- 私信消息类型：用本机缓存的私信逐条核对过显示结果，未在多机型上复测。\n- 消息横幅、划走视频的网络请求：按问题日志修复，编译和检查脚本通过，未在真机上单独复测。\n- 转发依赖抖音网页版分享面板的页面结构，抖音改版后朋友列表可能显示异常。\n- 群聊只显示网页分享面板里有的群。\n",
       "localizedDescription": "第三方抖音客户端，支持视频浏览、搜索、评论、直播及收藏等功能。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.2/DouDuo-2.0.2-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.3/DouDuo-2.0.3-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/DuoDuo.png",
       "tintColor": "#000000",
-      "size": 21942303,
+      "size": 21945158,
       "versions": [
         {
-          "version": "v2.0.2",
-          "date": "2026-11-29T11:04:07Z",
-          "localizedDescription": "# DouDuo 2.0.2 · 私信表情与发图 · 转发找得到群 · 多项修复\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 私信\n- **表情显示成表情图**：聊天气泡里的 `[微笑]` 这类表情代码，现在显示成表情图片。\n- **原生表情面板**：输入框旁点表情，弹出官方表情面板（和评论、直播间同一套）；直板 iPhone 上表情面板点不动的问题修好了。\n- **发图改原生**：相册选图和「发送给…」确认框都换成原生界面。\n- **群聊头像**：群聊里每个人显示自己的头像，不再全部显示成群头像。\n- **陌生人消息进错会话**：从「陌生人消息」点进聊天，不会再显示成上一个打开的会话（看起来像进了别的群）。\n- **展开屏输入框**：经典模式展开屏下，私信输入框不再被底部导航栏盖住。\n\n## 转发\n- **转发时找得到群**：私信里的群聊不再从转发列表里消失，选群聊也能直接发送。\n\n## 其他\n- **画中画**：关掉自动画中画后，清屏播放切到后台也不会再进画中画。\n- **弹幕**：顶部起始位置往下挪，不再被频道页签挡住。\n- **右侧胶囊菜单**：灵动岛有其他信息（外卖、导航等）时，信息页右侧胶囊不再往左挤，改为往下让开。\n- **问题上报**：「我的上报」里能看到每条问题的处理进度。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 转发找得到群、灵动岛下胶囊位置：作者 iPhone Duo 上试过。\n- 表情、发图、群聊头像、陌生人会话、展开屏输入框、画中画、弹幕位置：按问题日志修复，编译和检查脚本通过，未逐项在多机型上复测。\n- 选群聊直接发送沿用官方分享面板的发送方式，网页名单里没有的群会临时补进去再发；若发送失败会提示到消息里核对，不会重复发送。\n",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.2/DouDuo-2.0.2-unsigned.ipa",
-          "size": 21942303
+          "version": "v2.0.3",
+          "date": "2026-11-29T16:38:22Z",
+          "localizedDescription": "# DouDuo 2.0.3 · 转发不再掉登录 · 完整朋友名单与搜索 · 私信消息类型补齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 转发\n- **转发不再掉登录**：之前转发视频后会被抖音踢下线，现在不会了。\n- **点头像直接发送**：分享面板里点朋友头像就发出去，发完提示「已转发」。暂不支持附带留言。\n- **完整朋友名单**：转发时显示全部朋友，不再只有十来个最近联系人。\n- **搜索朋友**：分享面板加了搜索框，可以按名字在全部朋友里查找。\n\n## 私信\n- **消息类型补齐**：群通知、视频和图文分享卡片、转发的评论、新格式图片、直播分享、福袋等卡片通知，不再显示「暂不支持的消息类型」。\n- **消息横幅**：只给能识别出对方的单聊弹横幅。\n\n## 播放\n- **划走的视频不再占网络**：视频划走后，还没下完的资源请求会超时自动结束。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证与仍需确认的边界\n- 转发不掉登录、完整朋友名单、搜索朋友：作者 iPhone Duo 上试过。\n- 私信消息类型：用本机缓存的私信逐条核对过显示结果，未在多机型上复测。\n- 消息横幅、划走视频的网络请求：按问题日志修复，编译和检查脚本通过，未在真机上单独复测。\n- 转发依赖抖音网页版分享面板的页面结构，抖音改版后朋友列表可能显示异常。\n- 群聊只显示网页分享面板里有的群。\n",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.3/DouDuo-2.0.3-unsigned.ipa",
+          "size": 21945158
         }
       ]
     },
@@ -405,21 +405,21 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "version": "test-pre",
-      "versionDate": "2026-11-26T15:05:45Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`8e7cc38`）自动合成的全平台预览构建（更新时间：`2026-11-29T03:05:57Z`，测试提交：`e893463`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #341 fix(playback): keep active video on portrait-landscape rotation (#337)（@zxsos，`78543ad`）\n2. #343 feat(ui,tv,settings): add optional oled burn-in guard（@zxsos，`f02b9fe`）\n",
+      "version": "v3.2.1",
+      "versionDate": "2026-11-29T15:39:47Z",
+      "versionDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退链。\n\n## 修复\n1. **竖屏播放自动或手动切横屏跳成别的视频（#337、#341）**：竖屏刷到第 2 条及以上视频后，自动旋转或手动点「全屏」进入横屏时旋转回调曾按已缩小或已归零的 `scrollTop / clientHeight` 反算索引导致跳片 -> 移除旋转回调里的索引反算并加入全屏态同步与 `ResizeObserver` 高度变化重锚，横竖屏切换稳定保持当前视频。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002001`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.1_ohos_arm64_unsigned.hap`（需自行签名后安装）。\n- 支持从 `v3.0.0`–`v3.2.0` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\n\n## 致谢\n- 感谢 @zxsos 与问题反馈者 `fanwenwow-wow`。\n\n## 验证\n- 本地通过 `make check`（Rust 编译与单测、前端构建、i18n、文档链接、尺寸预算、版本同步 `3.2.1` / `versionCode=3002001` 与纯壳检查）、`make test-tv`、`pnpm test:smoke`（`24/24`）及 `pnpm test:playback` 核心场景；GitHub Actions `Release` 工作流执行全平台构建与发布。\n",
       "localizedDescription": "HGhubX iOS 客户端。",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.0_ios.ipa",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/HGhubX.png",
       "tintColor": "#000000",
-      "size": 5543743,
+      "size": 5324985,
       "versions": [
         {
-          "version": "test-pre",
-          "date": "2026-11-26T15:05:45Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`8e7cc38`）自动合成的全平台预览构建（更新时间：`2026-11-29T03:05:57Z`，测试提交：`e893463`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #341 fix(playback): keep active video on portrait-landscape rotation (#337)（@zxsos，`78543ad`）\n2. #343 feat(ui,tv,settings): add optional oled burn-in guard（@zxsos，`f02b9fe`）\n",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.0_ios.ipa",
-          "size": 5543743
+          "version": "v3.2.1",
+          "date": "2026-11-29T15:39:47Z",
+          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退链。\n\n## 修复\n1. **竖屏播放自动或手动切横屏跳成别的视频（#337、#341）**：竖屏刷到第 2 条及以上视频后，自动旋转或手动点「全屏」进入横屏时旋转回调曾按已缩小或已归零的 `scrollTop / clientHeight` 反算索引导致跳片 -> 移除旋转回调里的索引反算并加入全屏态同步与 `ResizeObserver` 高度变化重锚，横竖屏切换稳定保持当前视频。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002001`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.1_ohos_arm64_unsigned.hap`（需自行签名后安装）。\n- 支持从 `v3.0.0`–`v3.2.0` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\n\n## 致谢\n- 感谢 @zxsos 与问题反馈者 `fanwenwow-wow`。\n\n## 验证\n- 本地通过 `make check`（Rust 编译与单测、前端构建、i18n、文档链接、尺寸预算、版本同步 `3.2.1` / `versionCode=3002001` 与纯壳检查）、`make test-tv`、`pnpm test:smoke`（`24/24`）及 `pnpm test:playback` 核心场景；GitHub Actions `Release` 工作流执行全平台构建与发布。\n",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+          "size": 5324985
         }
       ]
     },
@@ -427,21 +427,21 @@
       "name": "i 短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "version": "v1.6b47",
-      "versionDate": "2026-11-28T17:17:08Z",
-      "versionDescription": "### 更新内容\n\n- **全新「听歌 / 音乐」模块（双端 100% 直连上游，零代理服务器）**：\n  - 支持网易云音乐、QQ 音乐、酷狗音乐、汽水音乐四源聚合搜索、榜单、无损/高品音质切换、歌词同步（含逐字 KRC 解析与 HTML 实体解码）、私人 FM、每日推荐与个性化推荐歌单。\n  - 支持四平台账号登录（含修复汽水音乐扫码 404 问题，改为直连 `scan_login` 码并多跳采集登录 Cookie）与云端歌单自动同步。\n  - 顶部主推升级为 5 张可左右滑动轮播卡片，并严格按「音源开关」过滤首页推荐、私人 FM、榜单与搜索。\n  - 全面优化播放页封面/歌词切换流畅度与瞬时定位，隔离 60fps 旋转动画避免高频重绘卡顿。\n- **修复小说目录直接跳转指定章节白屏卡死（双端）**：\n  - iOS 上下滚动及图文章节改用滑动章节窗口（$O(1)$ 瞬时切章，避免全书 `LazyVStack` 遍历排版与并发书源线程风暴）；翻页模式（仿真/滑动/覆盖/无动画）复用 `UIPageViewController` 并包裹无动画事务，修复动画冲突与覆盖拖拽状态残留；优化大章节网络书缓存迁移至 $O(1)$。\n  - Android 切章立即取消前序慢加载，防止空正文卸载阅读器，并修复滚动模式跳转后 `scrollTarget` 卡死与失败重试问题。\n- **Legado 书源完整能力对齐与红果扫码登录（双端）**：\n  - 补全书源 JS 扩展、替换规则、限流、段评、字体解密、调试工具及红果短剧 Web/扫码登录体验。\n- **平板横屏与全局播放器体验优化（双端）**：\n  - 适配平板沉浸式界面，修复 iOS 播放黑屏与音频丢失问题。\n\n---\n包内版本为 1.6 build 47。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：2b55e886b496abaaf2c5c4cd33dab80e673a6793\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46167694049\n",
+      "version": "v1.6b49",
+      "versionDate": "2026-11-29T15:15:12Z",
+      "versionDescription": "i短剧 iOS 1.6b49 (v1.6b49)\n\n包内版本为 1.6 build 49。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：a547138f2815b8c1ebdca0f8e52f23f213a07090\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46275081419\n",
       "localizedDescription": "i 短剧 iOS 客户端。",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/iDuanju.png",
       "tintColor": "#000000",
-      "size": 57771555,
+      "size": 58139607,
       "versions": [
         {
-          "version": "v1.6b47",
-          "date": "2026-11-28T17:17:08Z",
-          "localizedDescription": "### 更新内容\n\n- **全新「听歌 / 音乐」模块（双端 100% 直连上游，零代理服务器）**：\n  - 支持网易云音乐、QQ 音乐、酷狗音乐、汽水音乐四源聚合搜索、榜单、无损/高品音质切换、歌词同步（含逐字 KRC 解析与 HTML 实体解码）、私人 FM、每日推荐与个性化推荐歌单。\n  - 支持四平台账号登录（含修复汽水音乐扫码 404 问题，改为直连 `scan_login` 码并多跳采集登录 Cookie）与云端歌单自动同步。\n  - 顶部主推升级为 5 张可左右滑动轮播卡片，并严格按「音源开关」过滤首页推荐、私人 FM、榜单与搜索。\n  - 全面优化播放页封面/歌词切换流畅度与瞬时定位，隔离 60fps 旋转动画避免高频重绘卡顿。\n- **修复小说目录直接跳转指定章节白屏卡死（双端）**：\n  - iOS 上下滚动及图文章节改用滑动章节窗口（$O(1)$ 瞬时切章，避免全书 `LazyVStack` 遍历排版与并发书源线程风暴）；翻页模式（仿真/滑动/覆盖/无动画）复用 `UIPageViewController` 并包裹无动画事务，修复动画冲突与覆盖拖拽状态残留；优化大章节网络书缓存迁移至 $O(1)$。\n  - Android 切章立即取消前序慢加载，防止空正文卸载阅读器，并修复滚动模式跳转后 `scrollTarget` 卡死与失败重试问题。\n- **Legado 书源完整能力对齐与红果扫码登录（双端）**：\n  - 补全书源 JS 扩展、替换规则、限流、段评、字体解密、调试工具及红果短剧 Web/扫码登录体验。\n- **平板横屏与全局播放器体验优化（双端）**：\n  - 适配平板沉浸式界面，修复 iOS 播放黑屏与音频丢失问题。\n\n---\n包内版本为 1.6 build 47。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：2b55e886b496abaaf2c5c4cd33dab80e673a6793\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46167694049\n",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-          "size": 57771555
+          "version": "v1.6b49",
+          "date": "2026-11-29T15:15:12Z",
+          "localizedDescription": "i短剧 iOS 1.6b49 (v1.6b49)\n\n包内版本为 1.6 build 49。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：a547138f2815b8c1ebdca0f8e52f23f213a07090\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46275081419\n",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
+          "size": 58139607
         }
       ]
     },
