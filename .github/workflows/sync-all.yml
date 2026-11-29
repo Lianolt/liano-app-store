@@ -1,4 +1,5 @@
 name: Sync All Apps Updates
+# Cloudn app catalog update
 
 on:
   schedule:
