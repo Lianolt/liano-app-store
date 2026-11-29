@@ -45,6 +45,7 @@ ADDITIONAL_APPS = [
     {"name":"酷安 lite","repo":"coolapk-desktop/coolapk-desktop","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG","description":"酷安桌面版轻量客户端。","bundle":"com.coolapk.desktop"},
     {"name":"HGhubX","repo":"zxsos/HGhubX","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/HGhubX.png","description":"HGhubX iOS 客户端。","bundle":"com.hghubx.app"},
     {"name":"itchPocket","repo":"Liano1125/Itch","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/itchPocket.PNG","description":"itchPocket：管理 itch.io 游戏库、作者动态与 Ren’Py 游戏的 iOS 应用。","bundle":"com.liano.itchPocket"},
+    {"name":"Cloudn","repo":"mengangs/Cloudn","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/cloudn.PNG","description":"Cloudn：网盘分享、短视频与网页视频解析、预览和高速下载工具。","bundle":"com.mengangs.Cloudn"},
 ]
 
 def request_json(url, attempts=4):
