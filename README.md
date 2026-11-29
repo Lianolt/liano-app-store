@@ -13,6 +13,33 @@
 
 将软件源地址添加到支持自定义源的侧载客户端即可。
 
+## 当前收录软件
+
+软件源目前共收录 **22 款应用**（以 `apps.json` 当前内容为准）：
+
+1. PiliPlus
+2. Feather
+3. PvZ Hybrid
+4. Kazumi
+5. Gopeed
+6. TiebaPure
+7. Cilicili
+8. Melox
+9. Open Reading
+10. Pixiv-SwiftUI
+11. 短剧之家
+12. GuoDuo
+13. iBuilder
+14. 轻哩
+15. DSH Go
+16. Erosion
+17. DuoDuo
+18. 酷安 lite
+19. HGhubX
+20. i 短剧
+21. itchPocket
+22. Cloudn
+
 ## 自动更新
 
 GitHub Actions 每天自动同步两次，也支持手动运行。
