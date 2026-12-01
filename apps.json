@@ -185,21 +185,21 @@
       "name": "Open Reading",
       "bundleIdentifier": "com.miloquinn.openreading",
       "developerName": "miloquinn",
-      "version": "v3.2.0+261124004",
-      "versionDate": "2026-11-24T09:17:45Z",
-      "versionDescription": "# 会员与元知 AI 体系升级、全编码本地 TXT 引擎、书源秒开与跨端稳定性优化\n\n本次 `3.2.0` 全平台正式版汇总自 `3.1.520` 以来的核心功能升级、书源与本地阅读引擎重构以及跨端性能与稳定性优化：\n\n### 会员体系与元知 AI 升级\n- 会员体系精简统一为「普通版 + 高级版（Origo Premium）」；历史已购「开卷」权益的老用户免费自动直升「Origo 高级版」，无需补差或重新购买。\n- 正式接入元知 AI 月度订阅套餐（AI Plus / AI Pro / AI Max），支持一键订阅与恢复购买，全面开放旗舰模型推理、AI 分角色沉浸朗读、章节总结、更大共享云空间及阅读 Agent 书源编辑辅助能力；补齐 macOS StoreKit 2 原生桥接支持。\n\n### 本地阅读与全编码 TXT 引擎重构\n- 本地 TXT 与 EPUB 中文解码全面升级至完整 1/2/4 字节 `GB18030-2022`，新增 `UTF-32`（含/无 BOM）与 `Windows-1252` 支持；流式索引支持跨块安全解码与极少量残损字节容错恢复，彻底解决含 `0xA1 0x40` 等传统排版字符的大体积 TXT 无法打开问题。\n- 新增 `卷一` 等传统分卷章节目录识别；优化阅读器两端对齐跨页断段末行平摊，展开阅读控制栏期间自动锁定翻页/滚动防误触，从目录/书签/批注跳转后自动收起控制栏。\n\n### 书源秒开、Legado 3.0 兼容与 Android QuickJS 修复\n- 优化书源详情页目录/首章预热与后台 SWR 刷新链路，已缓存章节点击秒开不阻塞；扩展阅读 3.0（Legado）规则与脚本兼容（Java 内联正则 flags、`@@` HTML 模式、`+:regex`/`-:regex`、根数组 JSONPath、XPath 轴/谓词、`preUpdateJs`/`formatJs` 等）。\n- 修复 Android 书源 QuickJS 运行时因 `jsSetMemoryLimit` 符号未导出导致的发现页与脚本执行崩溃，改用原生 `JS_SetMemoryLimit` 内存上限控制。\n\n### 跨端性能、显存瘦身与稳定性加固\n- 加固 Android 12–16 下载与听书前台服务（FGS）异常防护与 `WebView` 初始化容错，移动端切入后台自动防抖释放可重建内存缓存，降低系统杀后台概率。\n- 优化 Android 平板 120Hz 刷新率匹配、首页卡片重绘隔离、液态玻璃着色器预热及冗余重绘消除；精简历史冗余打包资源，Android ARM64 安装包体积直降约 7.5 MB。\n- 完善 3D 书架滚动条对齐、全局触感反馈开关及 iPhone Duo 竖向导航栏与统计页适配。\n\n发布平台：android, ios, macos, linux, windows。\niOS IPA 未签名，需要自行签名后安装。\nmacOS 推荐下载 DMG，打开后将 Origo X 拖入 Applications（应用程序）；ZIP 保留为备用完整包。\nTestFlight：https://testflight.apple.com/join/zxGMgZ5X\n\n源码指纹：`e28b8e2a75c0db68413147d7b8daa3d2aec0948f`；冻结标签：`codex/frozen-261124004`。\n",
+      "version": "v3.2.1+261201003",
+      "versionDate": "2026-12-01T08:06:19Z",
+      "versionDescription": "# Origo X 3.2.1 正式版更新说明\n\n### 多端云同步实时推送与阅读进度一致性\n- 新增 V3 云同步前台实时事件推送通道，支持多端切书与阅读进度实时更新。\n- 打开书籍时非阻塞检查云端最新进度并支持底部「跳转」胶囊提示，翻页、切后台与退出阅读器时等待落盘后直发上行，并避免首帧未交互时旧进度覆盖云端最新进度。\n- 优化冷启动首帧流畅度，错峰调度后台同步建连，修复流响应体错误句柄泄漏并支持已上云书目免扫描跳过。\n- 对齐 V3 云空间明细巡检与「AI 文件」分类展示文案。\n\n### 阅读体验、排版与语音朗读升级\n- 支持可变字体 `300–700` 按步长 `10` 精细调节字重，完善文本行高与排版缓存一致性。\n- 书源阅读器与本地阅读器在「上下滚动」模式下的 TTS 朗读切句改为共享原地平滑跟随，消除切句白屏与加载闪烁。\n- 阅读器正文长按查词与翻译升级为极简半屏交互，支持系统词典与系统翻译一步直达及长按切换引擎，并修复同页二次选区动作卡死问题。\n- 优化在线书籍下载并发通道与重试恢复，下载任务页支持失败原因展示、一键重试与清理已完成任务。\n\n### AI 书源诊断修复与发现/书架优化\n- 发现页书源加载失败卡片新增「用 AI 诊断并修复书源」直达入口，补全发现流、下载源与多地址探测能力并修复授权竞态。\n- 书架下拉刷新检查书源更新失败改为静默重试，避免失效书源反复弹窗打扰。\n- 阅读排行榜支持长按或右键屏蔽读者，并升级独立「排行榜设置」页面。\n- 优化平板全宽自适应双栏布局与 120Hz 列表滑屏性能。\n\n### 系统小组件、图标与更新渠道\n- 新增 iOS WidgetKit 与 Android AppWidget 四款系统桌面/锁屏小组件，新增多款 Liquid Glass 应用图标。\n- Android 直装端「设置 → 关于 → 更新渠道」支持切换稳定版（Stable）与测试版（Beta）。\n\n发布平台：android, ios, macos, linux, windows。\niOS IPA 未签名，需要自行签名后安装。\nmacOS 推荐下载 DMG，打开后将 Origo X 拖入 Applications（应用程序）；ZIP 保留为备用完整包。\nTestFlight：https://testflight.apple.com/join/zxGMgZ5X\n\n源码指纹：`78b702a0f88f642d0169043d6cffbddbd4630397`；冻结标签：`codex/frozen-261201003`。\n",
       "localizedDescription": "Open Reading（开元阅读）是一款本地优先、跨平台、开放书源的开源电子书阅读器，采用 Flutter 原生阅读引擎。",
-      "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.2.0%2B261124004/OrigoX-iOS-unsigned-3.2.0.ipa",
+      "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.2.1%2B261201003/OrigoX-iOS-unsigned-3.2.1.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Open-Reading.png",
       "tintColor": "#000000",
-      "size": 44312341,
+      "size": 52281495,
       "versions": [
         {
-          "version": "v3.2.0+261124004",
-          "date": "2026-11-24T09:17:45Z",
-          "localizedDescription": "# 会员与元知 AI 体系升级、全编码本地 TXT 引擎、书源秒开与跨端稳定性优化\n\n本次 `3.2.0` 全平台正式版汇总自 `3.1.520` 以来的核心功能升级、书源与本地阅读引擎重构以及跨端性能与稳定性优化：\n\n### 会员体系与元知 AI 升级\n- 会员体系精简统一为「普通版 + 高级版（Origo Premium）」；历史已购「开卷」权益的老用户免费自动直升「Origo 高级版」，无需补差或重新购买。\n- 正式接入元知 AI 月度订阅套餐（AI Plus / AI Pro / AI Max），支持一键订阅与恢复购买，全面开放旗舰模型推理、AI 分角色沉浸朗读、章节总结、更大共享云空间及阅读 Agent 书源编辑辅助能力；补齐 macOS StoreKit 2 原生桥接支持。\n\n### 本地阅读与全编码 TXT 引擎重构\n- 本地 TXT 与 EPUB 中文解码全面升级至完整 1/2/4 字节 `GB18030-2022`，新增 `UTF-32`（含/无 BOM）与 `Windows-1252` 支持；流式索引支持跨块安全解码与极少量残损字节容错恢复，彻底解决含 `0xA1 0x40` 等传统排版字符的大体积 TXT 无法打开问题。\n- 新增 `卷一` 等传统分卷章节目录识别；优化阅读器两端对齐跨页断段末行平摊，展开阅读控制栏期间自动锁定翻页/滚动防误触，从目录/书签/批注跳转后自动收起控制栏。\n\n### 书源秒开、Legado 3.0 兼容与 Android QuickJS 修复\n- 优化书源详情页目录/首章预热与后台 SWR 刷新链路，已缓存章节点击秒开不阻塞；扩展阅读 3.0（Legado）规则与脚本兼容（Java 内联正则 flags、`@@` HTML 模式、`+:regex`/`-:regex`、根数组 JSONPath、XPath 轴/谓词、`preUpdateJs`/`formatJs` 等）。\n- 修复 Android 书源 QuickJS 运行时因 `jsSetMemoryLimit` 符号未导出导致的发现页与脚本执行崩溃，改用原生 `JS_SetMemoryLimit` 内存上限控制。\n\n### 跨端性能、显存瘦身与稳定性加固\n- 加固 Android 12–16 下载与听书前台服务（FGS）异常防护与 `WebView` 初始化容错，移动端切入后台自动防抖释放可重建内存缓存，降低系统杀后台概率。\n- 优化 Android 平板 120Hz 刷新率匹配、首页卡片重绘隔离、液态玻璃着色器预热及冗余重绘消除；精简历史冗余打包资源，Android ARM64 安装包体积直降约 7.5 MB。\n- 完善 3D 书架滚动条对齐、全局触感反馈开关及 iPhone Duo 竖向导航栏与统计页适配。\n\n发布平台：android, ios, macos, linux, windows。\niOS IPA 未签名，需要自行签名后安装。\nmacOS 推荐下载 DMG，打开后将 Origo X 拖入 Applications（应用程序）；ZIP 保留为备用完整包。\nTestFlight：https://testflight.apple.com/join/zxGMgZ5X\n\n源码指纹：`e28b8e2a75c0db68413147d7b8daa3d2aec0948f`；冻结标签：`codex/frozen-261124004`。\n",
-          "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.2.0%2B261124004/OrigoX-iOS-unsigned-3.2.0.ipa",
-          "size": 44312341
+          "version": "v3.2.1+261201003",
+          "date": "2026-12-01T08:06:19Z",
+          "localizedDescription": "# Origo X 3.2.1 正式版更新说明\n\n### 多端云同步实时推送与阅读进度一致性\n- 新增 V3 云同步前台实时事件推送通道，支持多端切书与阅读进度实时更新。\n- 打开书籍时非阻塞检查云端最新进度并支持底部「跳转」胶囊提示，翻页、切后台与退出阅读器时等待落盘后直发上行，并避免首帧未交互时旧进度覆盖云端最新进度。\n- 优化冷启动首帧流畅度，错峰调度后台同步建连，修复流响应体错误句柄泄漏并支持已上云书目免扫描跳过。\n- 对齐 V3 云空间明细巡检与「AI 文件」分类展示文案。\n\n### 阅读体验、排版与语音朗读升级\n- 支持可变字体 `300–700` 按步长 `10` 精细调节字重，完善文本行高与排版缓存一致性。\n- 书源阅读器与本地阅读器在「上下滚动」模式下的 TTS 朗读切句改为共享原地平滑跟随，消除切句白屏与加载闪烁。\n- 阅读器正文长按查词与翻译升级为极简半屏交互，支持系统词典与系统翻译一步直达及长按切换引擎，并修复同页二次选区动作卡死问题。\n- 优化在线书籍下载并发通道与重试恢复，下载任务页支持失败原因展示、一键重试与清理已完成任务。\n\n### AI 书源诊断修复与发现/书架优化\n- 发现页书源加载失败卡片新增「用 AI 诊断并修复书源」直达入口，补全发现流、下载源与多地址探测能力并修复授权竞态。\n- 书架下拉刷新检查书源更新失败改为静默重试，避免失效书源反复弹窗打扰。\n- 阅读排行榜支持长按或右键屏蔽读者，并升级独立「排行榜设置」页面。\n- 优化平板全宽自适应双栏布局与 120Hz 列表滑屏性能。\n\n### 系统小组件、图标与更新渠道\n- 新增 iOS WidgetKit 与 Android AppWidget 四款系统桌面/锁屏小组件，新增多款 Liquid Glass 应用图标。\n- Android 直装端「设置 → 关于 → 更新渠道」支持切换稳定版（Stable）与测试版（Beta）。\n\n发布平台：android, ios, macos, linux, windows。\niOS IPA 未签名，需要自行签名后安装。\nmacOS 推荐下载 DMG，打开后将 Origo X 拖入 Applications（应用程序）；ZIP 保留为备用完整包。\nTestFlight：https://testflight.apple.com/join/zxGMgZ5X\n\n源码指纹：`78b702a0f88f642d0169043d6cffbddbd4630397`；冻结标签：`codex/frozen-261201003`。\n",
+          "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.2.1%2B261201003/OrigoX-iOS-unsigned-3.2.1.ipa",
+          "size": 52281495
         }
       ]
     },
@@ -229,21 +229,21 @@
       "name": "短剧之家",
       "bundleIdentifier": "com.duanju.duanjuapp.v2",
       "developerName": "jackherex",
-      "version": "ios-v4.6.115-294",
-      "versionDate": "2026-11-28T09:37:23Z",
-      "versionDescription": "- 全新设计：「已看完」与「关于短剧之家」页面重构升级，已看完支持按系列折叠/展开查看总季数与已看进度，查全季逻辑与详情页完全对齐\n- 新增：设置页「首页继续观看」支持切换追剧 / 最近观看 / 关闭（WebDAV 跨端同步）；预约页新增「本地自动检测」开关与红果账户预约上线提醒\n- 新增：锁屏页与密码弹窗支持通过官方 TG 群 4 位更新密钥重置密码（保留全部数据）；支持自动清理旧版安装包\n- 修复：红果账号旧登录态风控不再连累匿名播放取流，重置设备 ID 同步清理主力播放设备与域名熔断；修复排行榜翻页后第 10 名起名次重回 1 的问题\n- 修复：发现页热门剧 / 漫剧 / 真人剧 / AI 剧 / 其他推荐跨轨道去重；修复 iOS 播放页手势调亮度无法高于当前系统亮度及横竖屏闪现集数面板的问题\n- 优化：默认主题改为跟随系统，精简设置页与底部各页签顶栏按钮，弹窗选项统一升级为玻璃底部面板",
+      "version": "ios-v4.6.139-318-beta",
+      "versionDate": "2026-12-01T10:40:22Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n- 优化：全面焕新液态玻璃风格界面与浅色/深色主题自适应细节\n- 新增：首页左上角站源快捷切换开关（默认关闭，可在站源管理中按需开启与自定义显示项）\n- 新增：支持通过链接一键快速导入站源插件（带确认弹窗与动画反馈，导入后可一键切换）\n- 优化：支持站源网页登录鉴权、插件排行榜与评论区，提升多站源稳定性与切换体验\n\n> 测试版，正式版用户不受影响",
       "localizedDescription": "短剧之家 iOS 客户端，提供短剧内容浏览与观看。",
-      "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.115-294/duanjuzhijia2-4.6.115%2B294-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.139-318-beta/duanjuzhijia2-4.6.139%2B318-ios-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/duanjuzhijia.png",
       "tintColor": "#000000",
-      "size": 44376316,
+      "size": 44529290,
       "versions": [
         {
-          "version": "ios-v4.6.115-294",
-          "date": "2026-11-28T09:37:23Z",
-          "localizedDescription": "- 全新设计：「已看完」与「关于短剧之家」页面重构升级，已看完支持按系列折叠/展开查看总季数与已看进度，查全季逻辑与详情页完全对齐\n- 新增：设置页「首页继续观看」支持切换追剧 / 最近观看 / 关闭（WebDAV 跨端同步）；预约页新增「本地自动检测」开关与红果账户预约上线提醒\n- 新增：锁屏页与密码弹窗支持通过官方 TG 群 4 位更新密钥重置密码（保留全部数据）；支持自动清理旧版安装包\n- 修复：红果账号旧登录态风控不再连累匿名播放取流，重置设备 ID 同步清理主力播放设备与域名熔断；修复排行榜翻页后第 10 名起名次重回 1 的问题\n- 修复：发现页热门剧 / 漫剧 / 真人剧 / AI 剧 / 其他推荐跨轨道去重；修复 iOS 播放页手势调亮度无法高于当前系统亮度及横竖屏闪现集数面板的问题\n- 优化：默认主题改为跟随系统，精简设置页与底部各页签顶栏按钮，弹窗选项统一升级为玻璃底部面板",
-          "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.115-294/duanjuzhijia2-4.6.115%2B294-ios-unsigned.ipa",
-          "size": 44376316
+          "version": "ios-v4.6.139-318-beta",
+          "date": "2026-12-01T10:40:22Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n- 优化：全面焕新液态玻璃风格界面与浅色/深色主题自适应细节\n- 新增：首页左上角站源快捷切换开关（默认关闭，可在站源管理中按需开启与自定义显示项）\n- 新增：支持通过链接一键快速导入站源插件（带确认弹窗与动画反馈，导入后可一键切换）\n- 优化：支持站源网页登录鉴权、插件排行榜与评论区，提升多站源稳定性与切换体验\n\n> 测试版，正式版用户不受影响",
+          "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.139-318-beta/duanjuzhijia2-4.6.139%2B318-ios-unsigned.ipa",
+          "size": 44529290
         }
       ]
     },
@@ -251,21 +251,21 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "version": "v1.1.2",
-      "versionDate": "2026-11-30T14:54:03Z",
-      "versionDescription": "# GuoDuo 1.1.2 · 换上绿果播放核心，选集和起播更快\n\n## 播放\n- **全集列表和取流换成绿果核心**：几百集的剧也能很快列出全集，点开一集通常不到 1 秒就能拿到片源，清晰度最高到 1080p。核心出问题时会自动退回原来的方式，不会因此放不了。\n- **切到后台再回来也能接着放**：修复了切出 App 一会儿再回来，后面的剧集一直加载失败的问题。\n- **个别剧集只有声音没有画面**：已修复。之前缓存下来的有问题的剧集，第一次打开新版时会自动清掉重新下载。\n\n## 账号\n- 设备身份在重启 App 后继续沿用，减少重复注册设备和登录状态丢失。\n\n## 验证\n- 作者在 iPhone 真机上验证过：选集、起播、切后台回来继续播放，之前只有声音的剧集现在画面正常。\n",
+      "version": "v1.1.3",
+      "versionDate": "2026-12-01T13:00:47Z",
+      "versionDescription": "# GuoDuo 1.1.3 · 选集分页对齐\n\n## 播放\n- **选集列表按页对齐**：翻页停稳后只显示当前这一页，选集铺满时不再露出半截下一集。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
       "localizedDescription": "GuoDuo iOS 客户端。",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/GuoDuo.png",
       "tintColor": "#000000",
-      "size": 8011626,
+      "size": 8024292,
       "versions": [
         {
-          "version": "v1.1.2",
-          "date": "2026-11-30T14:54:03Z",
-          "localizedDescription": "# GuoDuo 1.1.2 · 换上绿果播放核心，选集和起播更快\n\n## 播放\n- **全集列表和取流换成绿果核心**：几百集的剧也能很快列出全集，点开一集通常不到 1 秒就能拿到片源，清晰度最高到 1080p。核心出问题时会自动退回原来的方式，不会因此放不了。\n- **切到后台再回来也能接着放**：修复了切出 App 一会儿再回来，后面的剧集一直加载失败的问题。\n- **个别剧集只有声音没有画面**：已修复。之前缓存下来的有问题的剧集，第一次打开新版时会自动清掉重新下载。\n\n## 账号\n- 设备身份在重启 App 后继续沿用，减少重复注册设备和登录状态丢失。\n\n## 验证\n- 作者在 iPhone 真机上验证过：选集、起播、切后台回来继续播放，之前只有声音的剧集现在画面正常。\n",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
-          "size": 8011626
+          "version": "v1.1.3",
+          "date": "2026-12-01T13:00:47Z",
+          "localizedDescription": "# GuoDuo 1.1.3 · 选集分页对齐\n\n## 播放\n- **选集列表按页对齐**：翻页停稳后只显示当前这一页，选集铺满时不再露出半截下一集。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
+          "size": 8024292
         }
       ]
     },
@@ -295,21 +295,21 @@
       "name": "轻哩",
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
-      "version": "v1.0.52",
-      "versionDate": "2026-11-30T22:51:54Z",
-      "versionDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n",
+      "version": "v1.0.54",
+      "versionDate": "2026-12-01T17:46:10Z",
+      "versionDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n",
       "localizedDescription": "轻哩（LiLite）iOS 客户端。",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/LiLite.PNG",
       "tintColor": "#000000",
-      "size": 34346227,
+      "size": 34765259,
       "versions": [
         {
-          "version": "v1.0.52",
-          "date": "2026-11-30T22:51:54Z",
-          "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
-          "size": 34346227
+          "version": "v1.0.54",
+          "date": "2026-12-01T17:46:10Z",
+          "localizedDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
+          "size": 34765259
         }
       ]
     },
@@ -361,21 +361,21 @@
       "name": "DuoDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "version": "v2.0.5-beta.4",
-      "versionDate": "2026-11-30T20:04:15Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# 本版改动\n\n- 直播：发言改原生签名直发，网页编辑器只做兜底\n- 直播：发言分清登录墙与加载中，未连通时排队自动发送\n",
+      "version": "v2.0.5",
+      "versionDate": "2026-12-01T13:03:04Z",
+      "versionDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
       "localizedDescription": "第三方抖音客户端，支持视频浏览、搜索、评论、直播及收藏等功能。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5-beta.4/DouDuo-2.0.5-beta.4-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/DuoDuo.png",
       "tintColor": "#000000",
-      "size": 21772218,
+      "size": 21986304,
       "versions": [
         {
-          "version": "v2.0.5-beta.4",
-          "date": "2026-11-30T20:04:15Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# 本版改动\n\n- 直播：发言改原生签名直发，网页编辑器只做兜底\n- 直播：发言分清登录墙与加载中，未连通时排队自动发送\n",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5-beta.4/DouDuo-2.0.5-beta.4-unsigned.ipa",
-          "size": 21772218
+          "version": "v2.0.5",
+          "date": "2026-12-01T13:03:04Z",
+          "localizedDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
+          "size": 21986304
         }
       ]
     },
@@ -405,21 +405,21 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "version": "v3.3.0",
-      "versionDate": "2026-11-30T22:01:11Z",
-      "versionDescription": "# HGhubX v3.3.0\n\n这次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启动时打开的页面」归入「通用」。统一设置弹窗、搜索栏和常用操作样式；首页「导入视频源」和「关于 HGhubX」可加入 TG 反馈群，导入页另提供项目 GitHub Issues 入口。\n\n## 修复\n1. **横屏或进出全屏时误切到其他视频（#270、#337、#350）**：手动切换全屏或旋转屏幕后继续播放当前视频，不跳到列表中的其他条目。\n2. **桌面切集与切换视频混淆（#361）**：开启「上下划切集」时，底栏按钮、右侧箭头、方向键和滚轮按实际选集顺序切换；选集尚未取得时留在当前视频，不跳到下一部。\n3. **安卓子页的系统返回误退到桌面（#361）**：系统重建应用窗口后，从设置等子页使用系统左缘滑动或三键返回，回到上一层而不是直接退到桌面。\n4. **自定义镜像输入错误与更新弹窗排版（#360）**：错误地址在输入框下方提示；更新弹窗按标题、段落和列表展示发布说明。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包和便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 x86_64 `.rpm`。\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3003000`。从标准版 `v3.2.1` 使用同签名的标准版包直接覆盖升级，原有视频源、收藏、观看记录和设置保留；不需要先卸载。\n- iOS 的 IPA 需自行重签后侧载；HarmonyOS 的 HAP 未签名，需自行签名后安装。Android TV 独立发布，TV APK 不在本次标准版安装包中。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp，以及问题反馈者 `enjue`、`fanwenwow-wow`、`leeikaros`、`SuperBlackWednesday`。\n\n## 验证\n- [整合预览标准版 CI #46508163493](https://github.com/zxsos/HGhubX/actions/runs/46508163493)：前端构建、Rust、浏览器冒烟及两组播放回归通过。\n- [桌面定向播放回归 #46507925809](https://github.com/zxsos/HGhubX/actions/runs/46507925809)：现有场景 1 项通过、0 项失败，覆盖开启切集时滚轮切集及关闭后底栏切换视频。\n- [整合预览打包 #46512004244](https://github.com/zxsos/HGhubX/actions/runs/46512004244)：Windows、macOS、Linux、Android、iOS 与 HarmonyOS 六个平台均构建通过。预览版 DEB 和三星手机 arm64 APK 已覆盖安装并校验。\n- [安卓修复预览打包 #46508145220](https://github.com/zxsos/HGhubX/actions/runs/46508145220)：Android 15 模拟器在冷启动及系统重建窗口后，真实左缘滑动和三键返回四组均通过。Android 12 用于复现旧版问题，未用于修正版复测。\n",
+      "version": "test-pre",
+      "versionDate": "2026-11-26T15:05:45Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`7471131`）自动合成的全平台预览构建（更新时间：`2026-12-01T13:25:23Z`，测试提交：`f64bb75`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #366 fix(ui): remove the Telegram feedback group links（@zxsos，`270d6f3`）\n2. #367 feat(updater): check for new releases and install verified android updates（@zxsos，`6ae99a5`）\n3. #368 feat(source): unify the v1 plugin development toolkit（@zxsos，`6b13a9b`）\n",
       "localizedDescription": "HGhubX iOS 客户端。",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.0_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/HGhubX.png",
       "tintColor": "#000000",
-      "size": 5341310,
+      "size": 5577631,
       "versions": [
         {
-          "version": "v3.3.0",
-          "date": "2026-11-30T22:01:11Z",
-          "localizedDescription": "# HGhubX v3.3.0\n\n这次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启动时打开的页面」归入「通用」。统一设置弹窗、搜索栏和常用操作样式；首页「导入视频源」和「关于 HGhubX」可加入 TG 反馈群，导入页另提供项目 GitHub Issues 入口。\n\n## 修复\n1. **横屏或进出全屏时误切到其他视频（#270、#337、#350）**：手动切换全屏或旋转屏幕后继续播放当前视频，不跳到列表中的其他条目。\n2. **桌面切集与切换视频混淆（#361）**：开启「上下划切集」时，底栏按钮、右侧箭头、方向键和滚轮按实际选集顺序切换；选集尚未取得时留在当前视频，不跳到下一部。\n3. **安卓子页的系统返回误退到桌面（#361）**：系统重建应用窗口后，从设置等子页使用系统左缘滑动或三键返回，回到上一层而不是直接退到桌面。\n4. **自定义镜像输入错误与更新弹窗排版（#360）**：错误地址在输入框下方提示；更新弹窗按标题、段落和列表展示发布说明。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包和便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 x86_64 `.rpm`。\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3003000`。从标准版 `v3.2.1` 使用同签名的标准版包直接覆盖升级，原有视频源、收藏、观看记录和设置保留；不需要先卸载。\n- iOS 的 IPA 需自行重签后侧载；HarmonyOS 的 HAP 未签名，需自行签名后安装。Android TV 独立发布，TV APK 不在本次标准版安装包中。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp，以及问题反馈者 `enjue`、`fanwenwow-wow`、`leeikaros`、`SuperBlackWednesday`。\n\n## 验证\n- [整合预览标准版 CI #46508163493](https://github.com/zxsos/HGhubX/actions/runs/46508163493)：前端构建、Rust、浏览器冒烟及两组播放回归通过。\n- [桌面定向播放回归 #46507925809](https://github.com/zxsos/HGhubX/actions/runs/46507925809)：现有场景 1 项通过、0 项失败，覆盖开启切集时滚轮切集及关闭后底栏切换视频。\n- [整合预览打包 #46512004244](https://github.com/zxsos/HGhubX/actions/runs/46512004244)：Windows、macOS、Linux、Android、iOS 与 HarmonyOS 六个平台均构建通过。预览版 DEB 和三星手机 arm64 APK 已覆盖安装并校验。\n- [安卓修复预览打包 #46508145220](https://github.com/zxsos/HGhubX/actions/runs/46508145220)：Android 15 模拟器在冷启动及系统重建窗口后，真实左缘滑动和三键返回四组均通过。Android 12 用于复现旧版问题，未用于修正版复测。\n",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
-          "size": 5341310
+          "version": "test-pre",
+          "date": "2026-11-26T15:05:45Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`7471131`）自动合成的全平台预览构建（更新时间：`2026-12-01T13:25:23Z`，测试提交：`f64bb75`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #366 fix(ui): remove the Telegram feedback group links（@zxsos，`270d6f3`）\n2. #367 feat(updater): check for new releases and install verified android updates（@zxsos，`6ae99a5`）\n3. #368 feat(source): unify the v1 plugin development toolkit（@zxsos，`6b13a9b`）\n",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.0_ios.ipa",
+          "size": 5577631
         }
       ]
     },
@@ -427,21 +427,21 @@
       "name": "i 短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "version": "v1.0.4-release",
-      "versionDate": "2026-11-30T15:15:22Z",
-      "versionDescription": "### i短剧 v1.0.4\n\n本版本全面重构并修复了 **PC 桌面端（macOS / Windows）** 与 **移动端（iOS / Android）** 的跨端体验，重点解决了移动端 `.idjbackup` 备份无法导入 PC、播放偶发黑屏与残帧、音乐与漫画交互短板、以及移动端频道排序与插件 WebView 登录等问题。\n\n#### 跨端核心修复与升级\n- **`.idjbackup` 备份 100% 跨端互通**：\n  - 修复 PC 端原先误用 Zlib 帧头导致 iOS / Android（RFC 1951 raw deflate）导出的 `.idjbackup` 无法导入的问题；同时兼容旧版 PC v1.0.3 备份与无后缀内容嗅探。\n  - 对齐 Apple 参考时间戳（`Double`）、`pluginSubscriptions` / `homeHidden` 键名，并完整互通 **四协议个人 NAS 配置** 与移动端音乐收藏，仍 100% 原样保留移动端小说等独立字段。\n  - 修复 macOS 原生文件选择器（`NSOpenPanel`）将 `.idjbackup` / `.idjplugin` 灰显不可选的问题。\n- **全局播放与弹幕偏好（四端统一）**：\n  - PC / iOS / Android 均新增全局默认视频倍速与弹幕默认设置（字号、透明度、速度、区域等），打开任意剧集自动生效。\n- **首次安装新手引导（四端覆盖）**：\n  - PC 端 3 步交互引导 + iOS / Android 首次安装引导弹窗，支持一键跳转导入插件订阅或直接还原 `.idjbackup` 跨端备份。\n\n#### PC 桌面端（macOS / Windows）全面升级\n- **短剧与短视频播放稳定性**：\n  - 修复偶发黑屏（`hwdec=auto-copy` + 软解自动回退）、切剧残留上一部画面、播放后窗口无法拖动（`WindowDragSurface`）以及 `soop` 等 fMP4/HLS 源黑屏 0 进度问题。\n  - 统一 Win / Mac 下两集智能预缓冲（可配置预载 0–3 集与一键清缓存），切集秒开不转圈。\n  - 修复弹幕乱飞与小窗边缘卡滞问题，改为固定防重叠弹道 + 内置开源思源黑体 / JetBrains Mono 固定字体（默认 20px 高清字号）。\n- **窗口管理、托盘与顶栏效率**：\n  - 新增 Windows 原生风格右上角最小化/最大化/关闭栏与跨平台系统托盘（支持「关闭最小化到托盘」、老板键静音隐藏与右键菜单）。\n  - 顶部片源栏支持滚轮直接横滑 + 左右快捷按钮 + 「管理」置顶/拖拽排序/收起弹窗。\n  - 慢网导入源显示实时耗时与进度提示；全站异步按钮补齐 loading 防连点反馈。\n- **译梦音乐台 & 四协议个人 NAS 重构**：\n  - 播放页全面升级为一体化工作台：旋转黑胶/封面切换、自动跟随滚动的多时间戳同步歌词、7 段 `libmpv` 音效均衡器（EQ）、播放模式与音量、可点击歌手/专辑跳转、快捷歌单、可拖拽排序与移除的队列。\n  - 底部 Mini Bar 支持自由拖拽位置与一键收起为边缘悬浮胶囊，看漫画绝不遮挡。\n  - 音源添加改为弹窗并补全 **Navidrome / Emby / Jellyfin / 飞牛音乐（fnOS）** 四协议直连、连通性测试与完整曲库浏览。\n  - 所有支持登录的插件统一开放账号卡片（头像 / VIP / UID / 会话数）与「扫码 + 浏览器 Cookie 导入」双登录方式。\n- **漫画、直播与表单体验重构**：\n  - 漫画阅读器改为可视区按需懒加载 + 固定占位高度（彻底消除整本闪屏剧透），新增返回、沉浸全屏（`F`）、自动滚屏（`Space`）与方向键翻页。\n  - TVBox 直播新增沉浸剧场模式（`F` 全屏、`↑↓` 换台、`C` 频道抽屉）与多直播源切换/删除。\n  - 插件/订阅/采集站、插件独立配置（参数 + 镜像域名白名单）、直播源导入统一改为清晰弹窗表单；全站页面切换增加柔和过渡动画，切 Tab 保活 + 256MB 封面图片缓存告别重复加载。\n\n#### 移动端（iOS / Android）重点修复\n- **频道管理拖拽排序重构**：移除冗余的 `↑ / ↓ / ⤒` 按钮，完整展示频道名称，支持按住右侧 `≡`（及 Android 长按整行）直接流畅拖动排序。\n- **插件登录兼容修复**：修复新版部分插件 WebView 登录页 OAuth 跳转被拦截、弹窗无法打开及父域 Cookie 未完整回传导致登录失败的问题。\n\n---\n- **iOS**：包内版本 1.0.4 build 5（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：11ce02b020d6dfe9d65b5a62b32855ca52099ea6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46442893804\n",
+      "version": "v1.0.8-release",
+      "versionDate": "2026-12-01T17:11:26Z",
+      "versionDescription": "### i短剧 v1.0.8\n\n本版本全面重构了 **三端顶部 Tab（Telegram 风格文件夹分组 + 长按/右键快捷菜单）**、**搜索页秒选片源（拼音首字母瞬时筛选 + `@片源` 语法 + 文件夹范围并发搜）** 与 **多片源测速治理**，将 **「小说」模块提升至底部一级导航栏（与「音乐」平级）**，并修复了小说缓存抽屉深色主题变黑与番茄书源 120 次/分限流残留问题。\n\n#### 顶部 Tab 文件夹分组与长按/右键快捷菜单（iOS / Android / Desktop）\n- **独立 Tab 与文件夹混排**：支持把多个短剧、影视或采集站片源归入自定义文件夹（支持图标、数量角标与 Face ID 隐私锁），点击文件夹自动进入上次浏览的片源并在下方展示轻量组内片源胶囊条。\n- **TG 风格长按（移动端）/ 右键（PC）菜单**：\n  - 文件夹支持：编辑文件夹、增删片源、仅搜此文件夹、整组停用片源（暂停参与搜剧）、开启/关闭隐私锁、置顶、无损解散文件夹（绝不误删插件）。\n  - 单个片源支持：置顶、加入/新建文件夹、修改顶栏短别名、刷新缓存、仅从顶栏收起（保留全局搜剧）、停用或卸载。\n- **跨端配置与 `.idjbackup` 同步**：文件夹、显示别名与搜索星标片源纳入 `HomePrefs` 自动归一化同步。\n\n#### 搜索秒选片源与多片源治理减负\n- **搜索页精简智能条 + 秒筛快选面板**：告别几十上百个片源横滑盲找；支持「全站并发 / 顶栏文件夹范围搜 / `★` 星标常用源 / 指定片源（支持汉字与拼音首字母如 `dd` / `lz` 秒筛）」，并支持搜索框直接输入 `@片源名 剧名` 键盘直达。\n- **「我的 → 片源管理」设置页瘦身**：将 18+ 插件与采集站长列表收拢为单行摘要入口与独立可搜索二级抽屉，不再挤压播放与弹幕设置。\n- **采集站分组折叠与一键测速清死源**：支持按来源折叠抽屉、一键并发测速标出延迟（ms / 失效）、一键停用全部失效源与按速度排序。\n\n#### 小说模块升格底部一级导航 & 真机 Bug 修复\n- **小说移至底部一级导航栏（平板侧栏同步）**：与「音乐」平级，彻底告别首页“搜剧框变搜书框、横滑片源撞进书架”的套娃割裂感；可在「片源管理 / 频道开关」自由开关底部「小说」入口。\n- **修复深色主题下拉满小说「缓存与下载」抽屉文字变黑**：隔离小说阅读器局部纸张配色防止传染至 `.sheet` 抽屉，并锁定抽屉深浅色同步。\n- **修复番茄书源「每分钟最多 120 次请求」报错一直不消**：将 iOS/Android 插件网络层硬抛错升级为 360 次/分平滑令牌桶等待，并补齐下载器限流退避重试、临时报错自动过期及清除入口。\n\n---\n- **iOS**：包内版本 1.0.8 build 9（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：c51d61b5074a2dd9a2f7d6d0284b7713b391e24a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46695236842\n",
       "localizedDescription": "i 短剧 iOS 客户端。",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.4-release/STV-1.0.4b5-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.8-release/STV-1.0.8b9-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/iDuanju.png",
       "tintColor": "#000000",
-      "size": 58406958,
+      "size": 59531288,
       "versions": [
         {
-          "version": "v1.0.4-release",
-          "date": "2026-11-30T15:15:22Z",
-          "localizedDescription": "### i短剧 v1.0.4\n\n本版本全面重构并修复了 **PC 桌面端（macOS / Windows）** 与 **移动端（iOS / Android）** 的跨端体验，重点解决了移动端 `.idjbackup` 备份无法导入 PC、播放偶发黑屏与残帧、音乐与漫画交互短板、以及移动端频道排序与插件 WebView 登录等问题。\n\n#### 跨端核心修复与升级\n- **`.idjbackup` 备份 100% 跨端互通**：\n  - 修复 PC 端原先误用 Zlib 帧头导致 iOS / Android（RFC 1951 raw deflate）导出的 `.idjbackup` 无法导入的问题；同时兼容旧版 PC v1.0.3 备份与无后缀内容嗅探。\n  - 对齐 Apple 参考时间戳（`Double`）、`pluginSubscriptions` / `homeHidden` 键名，并完整互通 **四协议个人 NAS 配置** 与移动端音乐收藏，仍 100% 原样保留移动端小说等独立字段。\n  - 修复 macOS 原生文件选择器（`NSOpenPanel`）将 `.idjbackup` / `.idjplugin` 灰显不可选的问题。\n- **全局播放与弹幕偏好（四端统一）**：\n  - PC / iOS / Android 均新增全局默认视频倍速与弹幕默认设置（字号、透明度、速度、区域等），打开任意剧集自动生效。\n- **首次安装新手引导（四端覆盖）**：\n  - PC 端 3 步交互引导 + iOS / Android 首次安装引导弹窗，支持一键跳转导入插件订阅或直接还原 `.idjbackup` 跨端备份。\n\n#### PC 桌面端（macOS / Windows）全面升级\n- **短剧与短视频播放稳定性**：\n  - 修复偶发黑屏（`hwdec=auto-copy` + 软解自动回退）、切剧残留上一部画面、播放后窗口无法拖动（`WindowDragSurface`）以及 `soop` 等 fMP4/HLS 源黑屏 0 进度问题。\n  - 统一 Win / Mac 下两集智能预缓冲（可配置预载 0–3 集与一键清缓存），切集秒开不转圈。\n  - 修复弹幕乱飞与小窗边缘卡滞问题，改为固定防重叠弹道 + 内置开源思源黑体 / JetBrains Mono 固定字体（默认 20px 高清字号）。\n- **窗口管理、托盘与顶栏效率**：\n  - 新增 Windows 原生风格右上角最小化/最大化/关闭栏与跨平台系统托盘（支持「关闭最小化到托盘」、老板键静音隐藏与右键菜单）。\n  - 顶部片源栏支持滚轮直接横滑 + 左右快捷按钮 + 「管理」置顶/拖拽排序/收起弹窗。\n  - 慢网导入源显示实时耗时与进度提示；全站异步按钮补齐 loading 防连点反馈。\n- **译梦音乐台 & 四协议个人 NAS 重构**：\n  - 播放页全面升级为一体化工作台：旋转黑胶/封面切换、自动跟随滚动的多时间戳同步歌词、7 段 `libmpv` 音效均衡器（EQ）、播放模式与音量、可点击歌手/专辑跳转、快捷歌单、可拖拽排序与移除的队列。\n  - 底部 Mini Bar 支持自由拖拽位置与一键收起为边缘悬浮胶囊，看漫画绝不遮挡。\n  - 音源添加改为弹窗并补全 **Navidrome / Emby / Jellyfin / 飞牛音乐（fnOS）** 四协议直连、连通性测试与完整曲库浏览。\n  - 所有支持登录的插件统一开放账号卡片（头像 / VIP / UID / 会话数）与「扫码 + 浏览器 Cookie 导入」双登录方式。\n- **漫画、直播与表单体验重构**：\n  - 漫画阅读器改为可视区按需懒加载 + 固定占位高度（彻底消除整本闪屏剧透），新增返回、沉浸全屏（`F`）、自动滚屏（`Space`）与方向键翻页。\n  - TVBox 直播新增沉浸剧场模式（`F` 全屏、`↑↓` 换台、`C` 频道抽屉）与多直播源切换/删除。\n  - 插件/订阅/采集站、插件独立配置（参数 + 镜像域名白名单）、直播源导入统一改为清晰弹窗表单；全站页面切换增加柔和过渡动画，切 Tab 保活 + 256MB 封面图片缓存告别重复加载。\n\n#### 移动端（iOS / Android）重点修复\n- **频道管理拖拽排序重构**：移除冗余的 `↑ / ↓ / ⤒` 按钮，完整展示频道名称，支持按住右侧 `≡`（及 Android 长按整行）直接流畅拖动排序。\n- **插件登录兼容修复**：修复新版部分插件 WebView 登录页 OAuth 跳转被拦截、弹窗无法打开及父域 Cookie 未完整回传导致登录失败的问题。\n\n---\n- **iOS**：包内版本 1.0.4 build 5（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：11ce02b020d6dfe9d65b5a62b32855ca52099ea6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46442893804\n",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.4-release/STV-1.0.4b5-unsigned.ipa",
-          "size": 58406958
+          "version": "v1.0.8-release",
+          "date": "2026-12-01T17:11:26Z",
+          "localizedDescription": "### i短剧 v1.0.8\n\n本版本全面重构了 **三端顶部 Tab（Telegram 风格文件夹分组 + 长按/右键快捷菜单）**、**搜索页秒选片源（拼音首字母瞬时筛选 + `@片源` 语法 + 文件夹范围并发搜）** 与 **多片源测速治理**，将 **「小说」模块提升至底部一级导航栏（与「音乐」平级）**，并修复了小说缓存抽屉深色主题变黑与番茄书源 120 次/分限流残留问题。\n\n#### 顶部 Tab 文件夹分组与长按/右键快捷菜单（iOS / Android / Desktop）\n- **独立 Tab 与文件夹混排**：支持把多个短剧、影视或采集站片源归入自定义文件夹（支持图标、数量角标与 Face ID 隐私锁），点击文件夹自动进入上次浏览的片源并在下方展示轻量组内片源胶囊条。\n- **TG 风格长按（移动端）/ 右键（PC）菜单**：\n  - 文件夹支持：编辑文件夹、增删片源、仅搜此文件夹、整组停用片源（暂停参与搜剧）、开启/关闭隐私锁、置顶、无损解散文件夹（绝不误删插件）。\n  - 单个片源支持：置顶、加入/新建文件夹、修改顶栏短别名、刷新缓存、仅从顶栏收起（保留全局搜剧）、停用或卸载。\n- **跨端配置与 `.idjbackup` 同步**：文件夹、显示别名与搜索星标片源纳入 `HomePrefs` 自动归一化同步。\n\n#### 搜索秒选片源与多片源治理减负\n- **搜索页精简智能条 + 秒筛快选面板**：告别几十上百个片源横滑盲找；支持「全站并发 / 顶栏文件夹范围搜 / `★` 星标常用源 / 指定片源（支持汉字与拼音首字母如 `dd` / `lz` 秒筛）」，并支持搜索框直接输入 `@片源名 剧名` 键盘直达。\n- **「我的 → 片源管理」设置页瘦身**：将 18+ 插件与采集站长列表收拢为单行摘要入口与独立可搜索二级抽屉，不再挤压播放与弹幕设置。\n- **采集站分组折叠与一键测速清死源**：支持按来源折叠抽屉、一键并发测速标出延迟（ms / 失效）、一键停用全部失效源与按速度排序。\n\n#### 小说模块升格底部一级导航 & 真机 Bug 修复\n- **小说移至底部一级导航栏（平板侧栏同步）**：与「音乐」平级，彻底告别首页“搜剧框变搜书框、横滑片源撞进书架”的套娃割裂感；可在「片源管理 / 频道开关」自由开关底部「小说」入口。\n- **修复深色主题下拉满小说「缓存与下载」抽屉文字变黑**：隔离小说阅读器局部纸张配色防止传染至 `.sheet` 抽屉，并锁定抽屉深浅色同步。\n- **修复番茄书源「每分钟最多 120 次请求」报错一直不消**：将 iOS/Android 插件网络层硬抛错升级为 360 次/分平滑令牌桶等待，并补齐下载器限流退避重试、临时报错自动过期及清除入口。\n\n---\n- **iOS**：包内版本 1.0.8 build 9（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：c51d61b5074a2dd9a2f7d6d0284b7713b391e24a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46695236842\n",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.8-release/STV-1.0.8b9-unsigned.ipa",
+          "size": 59531288
         }
       ]
     },
