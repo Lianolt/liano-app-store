@@ -251,21 +251,21 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "version": "v1.1.3",
-      "versionDate": "2026-12-01T13:00:47Z",
-      "versionDescription": "# GuoDuo 1.1.3 · 选集分页对齐\n\n## 播放\n- **选集列表按页对齐**：翻页停稳后只显示当前这一页，选集铺满时不再露出半截下一集。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
+      "version": "v1.1.4",
+      "versionDate": "2026-12-02T07:16:46Z",
+      "versionDescription": "# GuoDuo 1.1.4 · 修复播放 + 取源核心自动更新\n\n## 播放\n- **修复视频播放不了**：红果改了播放校验，换上新的取片源方式，各集恢复 1080p。\n- **取源核心自动更新**：以后红果再改接口，修复会在后台自动下发到 App，不用等新版本、不用重装。下发内容带签名校验，校验不过就继续用 App 自带的。\n- **沉浸式**：右侧栏加了沉浸式按钮，可开自动沉浸式。\n- **手势**：双指左滑进剧集详情，详情里双指左滑回视频；全集收进「更多」。\n- **画中画连播**：小窗里切集不换播放器，播完自动接下一集。\n- 横竖屏 / 内外屏菜单栏高度对齐，图标更紧凑。\n\n## 外观\n- 新增白天 / 夜晚模式，首页配色跟随外观。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
       "localizedDescription": "GuoDuo iOS 客户端。",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.4/GuoDuo-1.1.4-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/GuoDuo.png",
       "tintColor": "#000000",
-      "size": 8024292,
+      "size": 8129073,
       "versions": [
         {
-          "version": "v1.1.3",
-          "date": "2026-12-01T13:00:47Z",
-          "localizedDescription": "# GuoDuo 1.1.3 · 选集分页对齐\n\n## 播放\n- **选集列表按页对齐**：翻页停稳后只显示当前这一页，选集铺满时不再露出半截下一集。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.3/GuoDuo-1.1.3-unsigned.ipa",
-          "size": 8024292
+          "version": "v1.1.4",
+          "date": "2026-12-02T07:16:46Z",
+          "localizedDescription": "# GuoDuo 1.1.4 · 修复播放 + 取源核心自动更新\n\n## 播放\n- **修复视频播放不了**：红果改了播放校验，换上新的取片源方式，各集恢复 1080p。\n- **取源核心自动更新**：以后红果再改接口，修复会在后台自动下发到 App，不用等新版本、不用重装。下发内容带签名校验，校验不过就继续用 App 自带的。\n- **沉浸式**：右侧栏加了沉浸式按钮，可开自动沉浸式。\n- **手势**：双指左滑进剧集详情，详情里双指左滑回视频；全集收进「更多」。\n- **画中画连播**：小窗里切集不换播放器，播完自动接下一集。\n- 横竖屏 / 内外屏菜单栏高度对齐，图标更紧凑。\n\n## 外观\n- 新增白天 / 夜晚模式，首页配色跟随外观。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.4/GuoDuo-1.1.4-unsigned.ipa",
+          "size": 8129073
         }
       ]
     },
@@ -361,21 +361,21 @@
       "name": "DuoDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "version": "v2.0.5",
-      "versionDate": "2026-12-01T13:03:04Z",
-      "versionDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
+      "version": "v2.0.6",
+      "versionDate": "2026-12-02T07:05:15Z",
+      "versionDescription": "# DouDuo 2.0.6 · 刷到直播更快出画面 · 评论验证后能正常关闭 · 播放时屏幕常亮\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 推荐\n- **刷到直播更快出画面**：手指开始往直播那一页划就提前连上，松手停住时画面直接接上；没划过去会立刻断开，看视频时不额外花流量。\n- 直播卡不再先闪一张截图，直接显示直播画面。\n\n## 评论\n- 发评论遇到抖音身份验证时，验证页重新显示加载进度，超时会提示。\n- 验证完成后评论区可以正常关闭（iPhone Duo 上之前可能卡住关不掉）。\n\n## 关注\n- 刚从后台切回来时点关注更稳，不再偶尔被拒。\n\n## 播放\n- 看视频和直播时屏幕保持常亮，暂停或切到后台后恢复自动锁屏。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
       "localizedDescription": "第三方抖音客户端，支持视频浏览、搜索、评论、直播及收藏等功能。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/DuoDuo.png",
       "tintColor": "#000000",
-      "size": 21986304,
+      "size": 22008261,
       "versions": [
         {
-          "version": "v2.0.5",
-          "date": "2026-12-01T13:03:04Z",
-          "localizedDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。\n",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
-          "size": 21986304
+          "version": "v2.0.6",
+          "date": "2026-12-02T07:05:15Z",
+          "localizedDescription": "# DouDuo 2.0.6 · 刷到直播更快出画面 · 评论验证后能正常关闭 · 播放时屏幕常亮\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 推荐\n- **刷到直播更快出画面**：手指开始往直播那一页划就提前连上，松手停住时画面直接接上；没划过去会立刻断开，看视频时不额外花流量。\n- 直播卡不再先闪一张截图，直接显示直播画面。\n\n## 评论\n- 发评论遇到抖音身份验证时，验证页重新显示加载进度，超时会提示。\n- 验证完成后评论区可以正常关闭（iPhone Duo 上之前可能卡住关不掉）。\n\n## 关注\n- 刚从后台切回来时点关注更稳，不再偶尔被拒。\n\n## 播放\n- 看视频和直播时屏幕保持常亮，暂停或切到后台后恢复自动锁屏。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa",
+          "size": 22008261
         }
       ]
     },
@@ -383,21 +383,21 @@
       "name": "酷安 lite",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
-      "version": "v1.49.0",
-      "versionDate": "2026-11-30T04:33:25Z",
-      "versionDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
+      "version": "v1.50.0-beta.2",
+      "versionDate": "2026-12-02T06:58:44Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版本更新日志\r\n\r\n比较范围：`v1.49.0 → HEAD（e1b4618）`\r\n\r\n### 新增\r\n\r\n#### 发布与互动\r\n- **发布提问与相似问题检索**：支持发布问题动态，并在输入标题时自动检索相似问题。\r\n- **发起投票与查看详情**：支持创建单选 / 多选投票及设置截止时间；投票卡片支持查看各选项详情与参与人员。\r\n- **二手商品发布与回收估价**：支持发布二手交易（出售 / 收购 / 换机）、获取交易地区、关联商品型号与内存配置并查看酷回收预估参考价，已发布的二手动态支持修改价格与结束交易。\r\n- **提交正式话题**：支持在话题广场发起创建正式话题。\r\n- **好物榜单邀请推荐**：好物榜详情新增「邀请推荐」入口，支持从关注 / 粉丝列表或搜索结果中多选酷友（单次最多 10 人）发送推荐邀请。\r\n- **单帖管理与回复分享**：支持调整自己动态的可见范围（「谁可以看」）与回复权限（「回复控制」）；支持转发评论、私信分享回复及复制回复直达链接。\r\n\r\n#### 评论、通知与私信\r\n- **收到的回复与楼中楼定位**：「我的评论」新增「收到的回复」切换视图，点击回复卡片可直接跳转并定位至原帖对应楼层。\r\n- **私信云端置顶与批量管理**：支持私信会话云端置顶 / 取消置顶、批量管理会话（批量已读 / 置顶 / 删除）以及删除单条私信消息。\r\n- **单条通知管理与点赞提醒控制**：支持对单条通知执行删除或免打扰（不再通知 / 恢复通知），顶部新增铃铛菜单快捷切换点赞提醒忽略时长。\r\n- **Android 通知栏快捷回复**：Android 端收到私信或评论通知时，支持直接在系统通知栏内快捷回复。\r\n\r\n#### 发现、收藏与历史\r\n- **点评广场与对象搜索**：新增点评广场浏览入口，并支持搜索数码、应用等点评对象。\r\n- **收藏单条目置顶**：支持在自己的收藏单中对单条内容进行云端置顶与取消置顶。\r\n- **浏览历史与最近访问管理**：支持删除单条或清空云端帖子浏览历史；历史页新增「最近访问」视图，支持云端访问记录的置顶 / 取消置顶、单条删除与清空。\r\n\r\n#### 个性化与隐私\r\n- **首页按节点屏蔽**：支持在设置中搜索并屏蔽指定话题、数码型号等节点，自动过滤首页对应动态。\r\n- **定时切换夜间模式**：外观设置新增按自定义时间段自动切换深浅色模式。\r\n- **酷安隐私设置同步**：支持在隐私设置中读取并同步酷安账号云端隐私选项。\r\n\r\n### 优化\r\n\r\n- **发布编辑器话题与媒体输入体验**：正文中的 `#话题#` 标签改为整体增删块，退格或选区覆盖时整块移除不再残留半截文本；输入 `#` 时就地弹出联想候选并支持键盘选择确认；图片入口兼容选择普通视频（自动按视频动态处理，同时保持实况照片伴生视频识别与模式校验提示）。\r\n- **多端界面与深浅色主题适配**：优化评论切换栏、好物榜头图操作区、邀请与商品型号选择弹层、二手估价卡片、收藏单条目底部操作栏及最近访问列表在桌面端（浅色 / 深色）与移动端的视觉层级、间距对齐和触控体验。\r\n\r\n### 修复\r\n\r\n- 修复 Android 端查看 HDR 图片时在应用内查看器之上额外叠加独立原生弹窗、返回需操作两次的问题，改为单层应用内查看器并按需就地切换主窗口 HDR 色彩模式。\r\n- 修复动态正文与评论中内联酷安官方表情图片直接加载失败时无法显示的问题，失败时自动回退至原生取图通道并复用本地缓存。",
       "localizedDescription": "酷安桌面版轻量客户端。",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0-beta.2/coolapk-v1.50.0-beta.2-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG",
       "tintColor": "#000000",
-      "size": 8953801,
+      "size": 9223282,
       "versions": [
         {
-          "version": "v1.49.0",
-          "date": "2026-11-30T04:33:25Z",
-          "localizedDescription": "# v1.49.0 更新日志\r\n\r\n比较范围：`v1.48.0 → v1.49.0`\r\n\r\n## 新增\r\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\r\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\r\n\r\n## 优化\r\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\r\n\r\n## 修复\r\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\r\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
-          "size": 8953801
+          "version": "v1.50.0-beta.2",
+          "date": "2026-12-02T06:58:44Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版本更新日志\r\n\r\n比较范围：`v1.49.0 → HEAD（e1b4618）`\r\n\r\n### 新增\r\n\r\n#### 发布与互动\r\n- **发布提问与相似问题检索**：支持发布问题动态，并在输入标题时自动检索相似问题。\r\n- **发起投票与查看详情**：支持创建单选 / 多选投票及设置截止时间；投票卡片支持查看各选项详情与参与人员。\r\n- **二手商品发布与回收估价**：支持发布二手交易（出售 / 收购 / 换机）、获取交易地区、关联商品型号与内存配置并查看酷回收预估参考价，已发布的二手动态支持修改价格与结束交易。\r\n- **提交正式话题**：支持在话题广场发起创建正式话题。\r\n- **好物榜单邀请推荐**：好物榜详情新增「邀请推荐」入口，支持从关注 / 粉丝列表或搜索结果中多选酷友（单次最多 10 人）发送推荐邀请。\r\n- **单帖管理与回复分享**：支持调整自己动态的可见范围（「谁可以看」）与回复权限（「回复控制」）；支持转发评论、私信分享回复及复制回复直达链接。\r\n\r\n#### 评论、通知与私信\r\n- **收到的回复与楼中楼定位**：「我的评论」新增「收到的回复」切换视图，点击回复卡片可直接跳转并定位至原帖对应楼层。\r\n- **私信云端置顶与批量管理**：支持私信会话云端置顶 / 取消置顶、批量管理会话（批量已读 / 置顶 / 删除）以及删除单条私信消息。\r\n- **单条通知管理与点赞提醒控制**：支持对单条通知执行删除或免打扰（不再通知 / 恢复通知），顶部新增铃铛菜单快捷切换点赞提醒忽略时长。\r\n- **Android 通知栏快捷回复**：Android 端收到私信或评论通知时，支持直接在系统通知栏内快捷回复。\r\n\r\n#### 发现、收藏与历史\r\n- **点评广场与对象搜索**：新增点评广场浏览入口，并支持搜索数码、应用等点评对象。\r\n- **收藏单条目置顶**：支持在自己的收藏单中对单条内容进行云端置顶与取消置顶。\r\n- **浏览历史与最近访问管理**：支持删除单条或清空云端帖子浏览历史；历史页新增「最近访问」视图，支持云端访问记录的置顶 / 取消置顶、单条删除与清空。\r\n\r\n#### 个性化与隐私\r\n- **首页按节点屏蔽**：支持在设置中搜索并屏蔽指定话题、数码型号等节点，自动过滤首页对应动态。\r\n- **定时切换夜间模式**：外观设置新增按自定义时间段自动切换深浅色模式。\r\n- **酷安隐私设置同步**：支持在隐私设置中读取并同步酷安账号云端隐私选项。\r\n\r\n### 优化\r\n\r\n- **发布编辑器话题与媒体输入体验**：正文中的 `#话题#` 标签改为整体增删块，退格或选区覆盖时整块移除不再残留半截文本；输入 `#` 时就地弹出联想候选并支持键盘选择确认；图片入口兼容选择普通视频（自动按视频动态处理，同时保持实况照片伴生视频识别与模式校验提示）。\r\n- **多端界面与深浅色主题适配**：优化评论切换栏、好物榜头图操作区、邀请与商品型号选择弹层、二手估价卡片、收藏单条目底部操作栏及最近访问列表在桌面端（浅色 / 深色）与移动端的视觉层级、间距对齐和触控体验。\r\n\r\n### 修复\r\n\r\n- 修复 Android 端查看 HDR 图片时在应用内查看器之上额外叠加独立原生弹窗、返回需操作两次的问题，改为单层应用内查看器并按需就地切换主窗口 HDR 色彩模式。\r\n- 修复动态正文与评论中内联酷安官方表情图片直接加载失败时无法显示的问题，失败时自动回退至原生取图通道并复用本地缓存。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0-beta.2/coolapk-v1.50.0-beta.2-ios-arm64-unsigned.ipa",
+          "size": 9223282
         }
       ]
     },
@@ -407,19 +407,19 @@
       "developerName": "zxsos",
       "version": "test-pre",
       "versionDate": "2026-11-26T15:05:45Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`7471131`）自动合成的全平台预览构建（更新时间：`2026-12-01T13:25:23Z`，测试提交：`f64bb75`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #366 fix(ui): remove the Telegram feedback group links（@zxsos，`270d6f3`）\n2. #367 feat(updater): check for new releases and install verified android updates（@zxsos，`6ae99a5`）\n3. #368 feat(source): unify the v1 plugin development toolkit（@zxsos，`6b13a9b`）\n",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`7091224`）自动合成的全平台预览构建（更新时间：`2026-12-02T06:16:38Z`，测试提交：`529d09c`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #375 feat(ios,playback): add experimental iPhone Duo adaptive layout and playback modes（@zxsos，`e658da7`）\n",
       "localizedDescription": "HGhubX iOS 客户端。",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.0_ios.ipa",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.1_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/HGhubX.png",
       "tintColor": "#000000",
-      "size": 5577631,
+      "size": 5670583,
       "versions": [
         {
           "version": "test-pre",
           "date": "2026-11-26T15:05:45Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`7471131`）自动合成的全平台预览构建（更新时间：`2026-12-01T13:25:23Z`，测试提交：`f64bb75`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #366 fix(ui): remove the Telegram feedback group links（@zxsos，`270d6f3`）\n2. #367 feat(updater): check for new releases and install verified android updates（@zxsos，`6ae99a5`）\n3. #368 feat(source): unify the v1 plugin development toolkit（@zxsos，`6b13a9b`）\n",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.0_ios.ipa",
-          "size": 5577631
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`7091224`）自动合成的全平台预览构建（更新时间：`2026-12-02T06:16:38Z`，测试提交：`529d09c`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #375 feat(ios,playback): add experimental iPhone Duo adaptive layout and playback modes（@zxsos，`e658da7`）\n",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.1_ios.ipa",
+          "size": 5670583
         }
       ]
     },
