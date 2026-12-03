@@ -46,6 +46,7 @@ ADDITIONAL_APPS = [
     {"name":"HGhubX","repo":"zxsos/HGhubX","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/HGhubX.png","description":"HGhubX iOS 客户端。","bundle":"com.hghubx.app"},
     {"name":"itchPocket","repo":"Liano1125/Itch","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/itchPocket.PNG","description":"itchPocket：管理 itch.io 游戏库、作者动态与 Ren’Py 游戏的 iOS 应用。","bundle":"com.liano.itchPocket"},
     {"name":"Cloudn","repo":"mengangs/Cloudn","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/cloudn.PNG","description":"Cloudn：网盘分享、短视频与网页视频解析、预览和高速下载工具。","bundle":"com.mengangs.Cloudn"},
+    {"name":"App Decryption","repo":"pxx917144686/APP","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png","description":"App Decryption：iOS 应用下载、管理与解密工具。","bundle":"com.pxx917144686.App"},
 ]
 
 def request_json(url, attempts=4):
