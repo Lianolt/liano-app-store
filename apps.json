@@ -490,10 +490,10 @@
       ]
     },
     {
-      "name": "App Decryption",
+      "name": "App",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "App Decryption：iOS 应用下载、管理与解密工具。",
+      "localizedDescription": "App：iOS 应用下载、管理与解密工具。",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png",
       "tintColor": "#000000",
       "version": "3.0.6",
