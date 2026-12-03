@@ -10,6 +10,7 @@ on:
     paths:
       - '.github/workflows/sync-all.yml'
       - 'scripts/sync_additional_apps.py'
+      - 'apps.json'
 
 permissions:
   contents: write
