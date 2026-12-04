@@ -295,21 +295,21 @@
       "name": "轻哩",
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
-      "version": "v1.0.58",
-      "versionDate": "2026-12-03T05:41:06Z",
-      "versionDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n\n- 首页刷新后，第二批新推荐加载完成才会在旧推荐前显示「换一批」。可在「推荐设置」关闭「显示换一批按钮」。\n- 动态页顶栏在滑动中收起或展开时，卡片保持跟手，减少反向跳动。\n- 横屏播放时切到其他应用，再回到轻哩会等一秒后读取当前设备方向，减少意外退出全屏。\n\n快速从桌面返回横屏播放时，真机复测中偶尔出现短暂的横屏占位画面，随后视频恢复。另有锁屏约一分钟后持续黑屏的反馈，仍在排查。\n\n附件为未签名 IPA，需自行签名安装。AltStore Classic 和 SideStore 可使用同一 Release 的 LiLite-source.json 订阅更新。\n",
+      "version": "v1.0.60",
+      "versionDate": "2026-12-04T01:13:54Z",
+      "versionDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n",
       "localizedDescription": "轻哩（LiLite）iOS 客户端。",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/LiLite.PNG",
       "tintColor": "#000000",
-      "size": 35253874,
+      "size": 35311561,
       "versions": [
         {
-          "version": "v1.0.58",
-          "date": "2026-12-03T05:41:06Z",
-          "localizedDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n\n- 首页刷新后，第二批新推荐加载完成才会在旧推荐前显示「换一批」。可在「推荐设置」关闭「显示换一批按钮」。\n- 动态页顶栏在滑动中收起或展开时，卡片保持跟手，减少反向跳动。\n- 横屏播放时切到其他应用，再回到轻哩会等一秒后读取当前设备方向，减少意外退出全屏。\n\n快速从桌面返回横屏播放时，真机复测中偶尔出现短暂的横屏占位画面，随后视频恢复。另有锁屏约一分钟后持续黑屏的反馈，仍在排查。\n\n附件为未签名 IPA，需自行签名安装。AltStore Classic 和 SideStore 可使用同一 Release 的 LiLite-source.json 订阅更新。\n",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
-          "size": 35253874
+          "version": "v1.0.60",
+          "date": "2026-12-04T01:13:54Z",
+          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
+          "size": 35311561
         }
       ]
     },
@@ -361,21 +361,21 @@
       "name": "DuoDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "version": "v2.0.7",
-      "versionDate": "2026-12-02T17:30:40Z",
-      "versionDescription": "# DouDuo 2.0.7 · 作者页跟着视频换人 · 下播的直播自动跳过 · 更省电\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 推荐\n- 划到的直播卡如果已经下播，会提示一下并自动跳过，不再停在黑屏上。\n\n## 作者页\n- 侧栏的作者主页会跟着你划到的视频换成对应作者，不再停在上一个人。\n\n## 播放\n- 静音保活只在连着蓝牙耳机时启用，用扬声器或有线耳机时不再多耗电。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+      "version": "v2.0.8",
+      "versionDate": "2026-12-03T17:02:47Z",
+      "versionDescription": "# DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 修复长视频拖动进度条后可能卡住、不继续播放的问题。\n- 关闭听书模式时，退出 App 会立即停止推荐页直播卡的播放，不再继续留声。\n- 沉浸模式播放时隐藏状态栏和操作界面，暂停后恢复；刷到直播卡时保持沉浸，并保留进入直播间的按钮。\n- 环境光改用画面边缘实时延展，减少黑边带来的突兀感。\n\n## 喜欢与私信\n- 点赞以服务端确认为准；成功后同步红心与「我的喜欢」，刚取消的作品不会被尚未同步的旧列表加回来。\n- 从私信打开作品时，点击作者头像可进入主页。\n\n## 设置\n- 换成更清晰的分组布局和图标样式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
       "localizedDescription": "第三方抖音客户端，支持视频浏览、搜索、评论、直播及收藏等功能。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.7/DouDuo-2.0.7-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/DuoDuo.png",
       "tintColor": "#000000",
-      "size": 22015999,
+      "size": 22076053,
       "versions": [
         {
-          "version": "v2.0.7",
-          "date": "2026-12-02T17:30:40Z",
-          "localizedDescription": "# DouDuo 2.0.7 · 作者页跟着视频换人 · 下播的直播自动跳过 · 更省电\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 推荐\n- 划到的直播卡如果已经下播，会提示一下并自动跳过，不再停在黑屏上。\n\n## 作者页\n- 侧栏的作者主页会跟着你划到的视频换成对应作者，不再停在上一个人。\n\n## 播放\n- 静音保活只在连着蓝牙耳机时启用，用扬声器或有线耳机时不再多耗电。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.7/DouDuo-2.0.7-unsigned.ipa",
-          "size": 22015999
+          "version": "v2.0.8",
+          "date": "2026-12-03T17:02:47Z",
+          "localizedDescription": "# DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 修复长视频拖动进度条后可能卡住、不继续播放的问题。\n- 关闭听书模式时，退出 App 会立即停止推荐页直播卡的播放，不再继续留声。\n- 沉浸模式播放时隐藏状态栏和操作界面，暂停后恢复；刷到直播卡时保持沉浸，并保留进入直播间的按钮。\n- 环境光改用画面边缘实时延展，减少黑边带来的突兀感。\n\n## 喜欢与私信\n- 点赞以服务端确认为准；成功后同步红心与「我的喜欢」，刚取消的作品不会被尚未同步的旧列表加回来。\n- 从私信打开作品时，点击作者头像可进入主页。\n\n## 设置\n- 换成更清晰的分组布局和图标样式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
+          "size": 22076053
         }
       ]
     },
@@ -383,21 +383,21 @@
       "name": "酷安 lite",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
-      "version": "v1.50.0",
-      "versionDate": "2026-12-03T08:08:29Z",
-      "versionDescription": "## v1.50.0 更新日志\r\n\r\n范围：`v1.49.0 → v1.50.0`\r\n\r\n### 新增\r\n\r\n#### 发帖与创作\r\n- 支持发布提问，并在输入时实时查找相似问题。\r\n- 支持发起投票及查看投票选项详情。\r\n- 支持发布二手商品并管理在售交易（改价、状态管理及按配置查看回收参考价）。\r\n- 支持创建并提交正式话题。\r\n\r\n#### 动态与评论\r\n- 动态详情新增「相关阅读」，并缓存已获取的推荐内容。\r\n- 支持查看动态修改历史版本详情。\r\n- 支持管理单条动态的可见范围与评论权限。\r\n- 支持回复转发、单独查看评论会话页及举报单条评论。\r\n\r\n#### 私信与通知\r\n- 私信支持云端置顶会话、批量管理会话及删除单条消息。\r\n- 私信收件箱支持按联系人、未读和草稿筛选。\r\n- 私信支持会话内及跨会话搜索定位消息，并汇总会话内的图片与链接。\r\n- 私信支持分享动态、回复和应用卡片。\r\n- 通知支持查看收到的回复并直达楼中楼，支持单条通知管理。\r\n- Android 端支持在系统通知栏直接快捷回复私信和评论。\r\n\r\n#### 社区探索与个人内容\r\n- 新增点评广场，并支持搜索点评对象。\r\n- 支持查看话题、应用、问题和数码产品的关注者列表。\r\n- 支持邀请酷友推荐好物榜单及调整好物清单商品顺序。\r\n- 应用详情支持加入应用集、调整应用集顺序及对比两个历史版本。\r\n- 新增我的动态筛选、我的评论筛选（含我的应用评论）及编辑我的商品店铺。\r\n- 收藏单支持置顶条目及跨收藏单批量复制、移动动态。\r\n- 支持云端浏览历史与最近访问记录管理。\r\n\r\n#### 账号、个性化与部署\r\n- 支持在客户端内查询资格并修改用户名。\r\n- 支持从酷安背景图库选择个人主页背景。\r\n- 支持管理手机与邮箱绑定，并同步酷安账号隐私设置。\r\n- 支持配置首页节点屏蔽与云端屏蔽关键词。\r\n- 支持按时间段定时切换夜间模式。\r\n- 表情面板支持浏览官方在线表情包。\r\n- Docker 镜像新增 ARM64 架构支持。\r\n\r\n### 优化\r\n\r\n- 桌面端侧边栏与顶栏统一采用线性矢量图标。\r\n- 桌面端侧边栏保持纯白极简风格，并将折叠开关移入底部，不再遮挡右侧栏目。\r\n- 顶栏搜索框改为轻量无边框胶囊样式，并优化窄窗下的占位显示。\r\n- 评论操作收拢至桌面端右键与移动端长按菜单，并补齐楼中楼回复入口。\r\n- 桌面端评论发布时间移至用户名同行显示。\r\n- 优化话题广场「创建话题」按钮在桌面端与移动端的布局表现。\r\n- 发布器话题标签支持整体增删与输入 `#` 就地联想，图片入口兼容视频。\r\n- 多图宫格改为仅在超过 9 张折叠时显示总数角标。\r\n- 优化大图关闭缩回时的边缘裁切与落位动画。\r\n- 过滤仅限官方原生广告 SDK 的神券栏目，并补充不支持页面提示。\r\n- 清理多处搜索框重复显示的清除按钮。\r\n\r\n### 修复\r\n\r\n- 修复正文内联表情加载失败与表情面板内置表情缩略图破图的问题。\r\n- 修复 Android 查看 HDR 图片时叠加独立原生弹窗的问题。",
+      "version": "v1.51.0-beta.1",
+      "versionDate": "2026-12-04T01:31:37Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版更新日志\r\n\r\n范围：`v1.50.0 → HEAD（44eee68）`\r\n\r\n### 新增\r\n\r\n#### 应用评分与礼包\r\n- 应用详情页点击评分卡片可查看评分用户明细，展示各位酷友的星级评分并支持翻页加载。\r\n- 支持在客户端内给应用打 1–5 星、修改或撤回评分（切换账号时自动校验发起账号）。\r\n- 新增全站「游戏礼包中心」（可从「更多」页入口、搜索「礼包」及应用礼包页进入），支持查看礼包库存进度与剩余数量，并在客户端内直接领取礼包、查看和复制兑换码。\r\n- 新增「我的礼包」页面（同步接入桌面端「我的」工作区和移动端「我的」菜单），支持查看已领取礼包的兑换码与使用说明、一键复制兑换码及移除已领取记录。\r\n\r\n#### 社区浏览与发帖\r\n- 酷友个人主页新增「应用评论」标签页，支持查看公开应用短评并跳转对应应用详情页。\r\n- 搜索页「二手」标签新增排序筛选（综合排序、按发布时间、价格从低到高、价格从高到低、只看面议）与「只看同城」筛选。\r\n- 发布图文前新增内容预检：当内容过少会被服务端转为普通动态时弹出确认提示，支持返回修改（保留已编辑内容）或确认继续发布。\r\n\r\n#### 外观个性化\r\n- 外观设置「主题强调色」新增「自定义」选项，支持在浅色和深色模式下分别自定义主色（主要按钮底色）与强调色（导航高亮、标签与链接），并提供色值展示、实时预览与恢复默认。\r\n\r\n### 优化\r\n\r\n- 精简桌面右键与移动端长按菜单中的文本选区与评论操作文案（选区菜单改为「复制」「酷安内搜索」「浏览器搜索」，评论菜单改为「点赞」「评论」「复制」，私信选区同步精简），减少移动端菜单宽度占用。\r\n- 优化「我的评论」中应用评论卡片的展示，补充识别应用图标与关联跳转信息。\r\n\r\n### 修复\r\n\r\n- 修复应用详情缺少评分数据时错误显示默认占位分（`8.5` 分 / `1280 人评分`）的问题。\r\n- 修复应用详情「礼包」标签页请求使用包名而非应用数字 ID 且缺少分页游标的问题。\r\n- 修复用户头像加载失败时显示空白灰圈、未自动回退默认头像的问题。\r\n- 修复用户主页分页加载失败后继续滚动时重复触发请求及残留错误提示的问题。",
       "localizedDescription": "酷安桌面版轻量客户端。",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0-beta.1/coolapk-v1.51.0-beta.1-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG",
       "tintColor": "#000000",
-      "size": 9337118,
+      "size": 9367144,
       "versions": [
         {
-          "version": "v1.50.0",
-          "date": "2026-12-03T08:08:29Z",
-          "localizedDescription": "## v1.50.0 更新日志\r\n\r\n范围：`v1.49.0 → v1.50.0`\r\n\r\n### 新增\r\n\r\n#### 发帖与创作\r\n- 支持发布提问，并在输入时实时查找相似问题。\r\n- 支持发起投票及查看投票选项详情。\r\n- 支持发布二手商品并管理在售交易（改价、状态管理及按配置查看回收参考价）。\r\n- 支持创建并提交正式话题。\r\n\r\n#### 动态与评论\r\n- 动态详情新增「相关阅读」，并缓存已获取的推荐内容。\r\n- 支持查看动态修改历史版本详情。\r\n- 支持管理单条动态的可见范围与评论权限。\r\n- 支持回复转发、单独查看评论会话页及举报单条评论。\r\n\r\n#### 私信与通知\r\n- 私信支持云端置顶会话、批量管理会话及删除单条消息。\r\n- 私信收件箱支持按联系人、未读和草稿筛选。\r\n- 私信支持会话内及跨会话搜索定位消息，并汇总会话内的图片与链接。\r\n- 私信支持分享动态、回复和应用卡片。\r\n- 通知支持查看收到的回复并直达楼中楼，支持单条通知管理。\r\n- Android 端支持在系统通知栏直接快捷回复私信和评论。\r\n\r\n#### 社区探索与个人内容\r\n- 新增点评广场，并支持搜索点评对象。\r\n- 支持查看话题、应用、问题和数码产品的关注者列表。\r\n- 支持邀请酷友推荐好物榜单及调整好物清单商品顺序。\r\n- 应用详情支持加入应用集、调整应用集顺序及对比两个历史版本。\r\n- 新增我的动态筛选、我的评论筛选（含我的应用评论）及编辑我的商品店铺。\r\n- 收藏单支持置顶条目及跨收藏单批量复制、移动动态。\r\n- 支持云端浏览历史与最近访问记录管理。\r\n\r\n#### 账号、个性化与部署\r\n- 支持在客户端内查询资格并修改用户名。\r\n- 支持从酷安背景图库选择个人主页背景。\r\n- 支持管理手机与邮箱绑定，并同步酷安账号隐私设置。\r\n- 支持配置首页节点屏蔽与云端屏蔽关键词。\r\n- 支持按时间段定时切换夜间模式。\r\n- 表情面板支持浏览官方在线表情包。\r\n- Docker 镜像新增 ARM64 架构支持。\r\n\r\n### 优化\r\n\r\n- 桌面端侧边栏与顶栏统一采用线性矢量图标。\r\n- 桌面端侧边栏保持纯白极简风格，并将折叠开关移入底部，不再遮挡右侧栏目。\r\n- 顶栏搜索框改为轻量无边框胶囊样式，并优化窄窗下的占位显示。\r\n- 评论操作收拢至桌面端右键与移动端长按菜单，并补齐楼中楼回复入口。\r\n- 桌面端评论发布时间移至用户名同行显示。\r\n- 优化话题广场「创建话题」按钮在桌面端与移动端的布局表现。\r\n- 发布器话题标签支持整体增删与输入 `#` 就地联想，图片入口兼容视频。\r\n- 多图宫格改为仅在超过 9 张折叠时显示总数角标。\r\n- 优化大图关闭缩回时的边缘裁切与落位动画。\r\n- 过滤仅限官方原生广告 SDK 的神券栏目，并补充不支持页面提示。\r\n- 清理多处搜索框重复显示的清除按钮。\r\n\r\n### 修复\r\n\r\n- 修复正文内联表情加载失败与表情面板内置表情缩略图破图的问题。\r\n- 修复 Android 查看 HDR 图片时叠加独立原生弹窗的问题。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
-          "size": 9337118
+          "version": "v1.51.0-beta.1",
+          "date": "2026-12-04T01:31:37Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版更新日志\r\n\r\n范围：`v1.50.0 → HEAD（44eee68）`\r\n\r\n### 新增\r\n\r\n#### 应用评分与礼包\r\n- 应用详情页点击评分卡片可查看评分用户明细，展示各位酷友的星级评分并支持翻页加载。\r\n- 支持在客户端内给应用打 1–5 星、修改或撤回评分（切换账号时自动校验发起账号）。\r\n- 新增全站「游戏礼包中心」（可从「更多」页入口、搜索「礼包」及应用礼包页进入），支持查看礼包库存进度与剩余数量，并在客户端内直接领取礼包、查看和复制兑换码。\r\n- 新增「我的礼包」页面（同步接入桌面端「我的」工作区和移动端「我的」菜单），支持查看已领取礼包的兑换码与使用说明、一键复制兑换码及移除已领取记录。\r\n\r\n#### 社区浏览与发帖\r\n- 酷友个人主页新增「应用评论」标签页，支持查看公开应用短评并跳转对应应用详情页。\r\n- 搜索页「二手」标签新增排序筛选（综合排序、按发布时间、价格从低到高、价格从高到低、只看面议）与「只看同城」筛选。\r\n- 发布图文前新增内容预检：当内容过少会被服务端转为普通动态时弹出确认提示，支持返回修改（保留已编辑内容）或确认继续发布。\r\n\r\n#### 外观个性化\r\n- 外观设置「主题强调色」新增「自定义」选项，支持在浅色和深色模式下分别自定义主色（主要按钮底色）与强调色（导航高亮、标签与链接），并提供色值展示、实时预览与恢复默认。\r\n\r\n### 优化\r\n\r\n- 精简桌面右键与移动端长按菜单中的文本选区与评论操作文案（选区菜单改为「复制」「酷安内搜索」「浏览器搜索」，评论菜单改为「点赞」「评论」「复制」，私信选区同步精简），减少移动端菜单宽度占用。\r\n- 优化「我的评论」中应用评论卡片的展示，补充识别应用图标与关联跳转信息。\r\n\r\n### 修复\r\n\r\n- 修复应用详情缺少评分数据时错误显示默认占位分（`8.5` 分 / `1280 人评分`）的问题。\r\n- 修复应用详情「礼包」标签页请求使用包名而非应用数字 ID 且缺少分页游标的问题。\r\n- 修复用户头像加载失败时显示空白灰圈、未自动回退默认头像的问题。\r\n- 修复用户主页分页加载失败后继续滚动时重复触发请求及残留错误提示的问题。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0-beta.1/coolapk-v1.51.0-beta.1-ios-arm64-unsigned.ipa",
+          "size": 9367144
         }
       ]
     },
@@ -407,19 +407,19 @@
       "developerName": "zxsos",
       "version": "test-pre",
       "versionDate": "2026-11-26T15:05:45Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T14:00:55Z`，测试提交：`fef391d`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`f90bc99`）\n2. #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos，`c523d50`）\n",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T20:05:20Z`，测试提交：`27e283a`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`e39af1f`）\n2. #392 feat(source,settings): add share-code copy and failed-check batch cleanup (#377)（@zxsos，`7616072`）\n3. #396 docs(source): align v1 plugin docs and SDK types with runtime behavior（@zxsos，`0640b5a`）\n\n## 自动跳过的 PR（4）\n- #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #393 fix(playback): stabilize lock-screen focus, hover state, and nudge timer (#380)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #394 fix(playback,media): route direct MP4 streams via /seg with bounded upstream Range passthrough（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #395 fix(ci): decouple macos runners and enforce xcode 27 sdk check（@zxsos）：与当前测试基线存在代码冲突，已跳过\n",
       "localizedDescription": "HGhubX iOS 客户端。",
       "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.2_ios.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/HGhubX.png",
       "tintColor": "#000000",
-      "size": 5685138,
+      "size": 5684997,
       "versions": [
         {
           "version": "test-pre",
           "date": "2026-11-26T15:05:45Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T14:00:55Z`，测试提交：`fef391d`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`f90bc99`）\n2. #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos，`c523d50`）\n",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T20:05:20Z`，测试提交：`27e283a`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`e39af1f`）\n2. #392 feat(source,settings): add share-code copy and failed-check batch cleanup (#377)（@zxsos，`7616072`）\n3. #396 docs(source): align v1 plugin docs and SDK types with runtime behavior（@zxsos，`0640b5a`）\n\n## 自动跳过的 PR（4）\n- #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #393 fix(playback): stabilize lock-screen focus, hover state, and nudge timer (#380)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #394 fix(playback,media): route direct MP4 streams via /seg with bounded upstream Range passthrough（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #395 fix(ci): decouple macos runners and enforce xcode 27 sdk check（@zxsos）：与当前测试基线存在代码冲突，已跳过\n",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.2_ios.ipa",
-          "size": 5685138
+          "size": 5684997
         }
       ]
     },
