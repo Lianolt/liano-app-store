@@ -594,6 +594,28 @@
           "size": 3381818
         }
       ]
+    },
+    {
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "version": "0.9.74",
+      "versionDate": "2026-12-17T00:00:00Z",
+      "versionDescription": "WQ Files 0.9.74（Build 140）更新：搜索结果现在支持文件夹式浏览，可查看详情、排序和图标；支持从搜索框搜索子文件夹、Go to Path 路径建议及一次复制多个项目。文件大小改为显示磁盘占用，并修复 iPhone Duo 全屏显示及媒体控制误打开应用的问题。最低要求 iOS 15.0。",
+      "localizedDescription": "WQ Files：iOS 文件浏览器、应用数据管理与缓存清理工具。支持浏览应用数据容器、App Groups、扩展及守护进程目录，备份/恢复/清理应用数据，并提供文件编辑、压缩和缓存清理功能。支持 iOS 15 及更高版本；部分访问能力取决于系统版本与签名环境。",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WQ%20Files.png",
+      "tintColor": "#000000",
+      "size": 4032978,
+      "versions": [
+        {
+          "version": "0.9.74",
+          "date": "2026-12-17T00:00:00Z",
+          "localizedDescription": "WQ Files 0.9.74（Build 140）更新：搜索结果现在支持文件夹式浏览，可查看详情、排序和图标；支持从搜索框搜索子文件夹、Go to Path 路径建议及一次复制多个项目。文件大小改为显示磁盘占用，并修复 iPhone Duo 全屏显示及媒体控制误打开应用的问题。最低要求 iOS 15.0。",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "size": 4032978
+        }
+      ]
     }
   ]
 }
