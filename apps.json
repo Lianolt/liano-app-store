@@ -572,6 +572,28 @@
           "size": 240701010
         }
       ]
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ZhaoHe Studio",
+      "version": "v1.7.1",
+      "versionDate": "2026-12-06T05:02:49Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\n\n## 修复\n\n- 电池能量可以直接输入。设置 → 电池能量改为数字输入框，保留两位小数；输入后点击键盘上方的“完成”即可生效，旁边的 +/− 仍可微调。输入范围扩展至 1–100 Wh，支持 iPad 电池。",
+      "localizedDescription": "iPhone 和 iPad 电池、充电与温度监测工具，可查看充电器输入功率、电池实际获得功率、能量损耗及设备温度传感器数据。使用 iOS 私有 API，需自行签名安装；要求 iOS 17 或更高版本。",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/MiniWatts.png",
+      "tintColor": "#000000",
+      "size": 3381818,
+      "versions": [
+        {
+          "version": "v1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\n\n## 修复\n\n- 电池能量可以直接输入。设置 → 电池能量改为数字输入框，保留两位小数；输入后点击键盘上方的“完成”即可生效，旁边的 +/− 仍可微调。输入范围扩展至 1–100 Wh，支持 iPad 电池。",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818
+        }
+      ]
     }
   ]
 }
