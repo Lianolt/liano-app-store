@@ -510,6 +510,46 @@
           "size": 74743214
         }
       ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "version": "v0.1.10",
+      "versionDate": "2026-12-13T00:00:00Z",
+      "versionDescription": "新增：适配 YangJiiii/blobswap（hotd0g 激活助手），在「关于 → 沙盒 Token（blobswap）」支持一键粘贴导入沙盒扩展 Token；单 App ID 证书下可先激活一次助手，之后 Facet 即可使用任意 Bundle ID 与其他 hotd0g 工具共存。",
+      "localizedDescription": "iOS 系统自定义工具，支持钱包卡面、应用图标、状态栏、系统偏好与相机开关等功能。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10_unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Facet.png",
+      "tintColor": "#000000",
+      "versions": [
+        {
+          "version": "v0.1.10",
+          "date": "2026-12-13T00:00:00Z",
+          "localizedDescription": "新增：适配 YangJiiii/blobswap（hotd0g 激活助手），在「关于 → 沙盒 Token（blobswap）」支持一键粘贴导入沙盒扩展 Token；单 App ID 证书下可先激活一次助手，之后 Facet 即可使用任意 Bundle ID 与其他 hotd0g 工具共存。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10_unsigned.ipa"
+        }
+      ]
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "version": "v2.0.3",
+      "versionDate": "2026-12-12T08:55:00Z",
+      "versionDescription": "修复：微信容器检测顺序恢复为先查询 LaunchServices、SpringBoardServices 与 LS 数据库，均未找到时才申请容器树逃逸兜底；为逃逸探测增加 2.5 秒硬性耗时限制与失败退避，避免环境检测卡住。",
+      "localizedDescription": "微信实验室：在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WCLab.png",
+      "tintColor": "#000000",
+      "versions": [
+        {
+          "version": "v2.0.3",
+          "date": "2026-12-12T08:55:00Z",
+          "localizedDescription": "修复：微信容器检测顺序恢复为先查询 LaunchServices、SpringBoardServices 与 LS 数据库，均未找到时才申请容器树逃逸兜底；为逃逸探测增加 2.5 秒硬性耗时限制与失败退避，避免环境检测卡住。",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa"
+        }
+      ]
     }
   ]
 }
