@@ -15,7 +15,7 @@
 
 ## 当前收录软件
 
-软件源目前共收录 **22 款应用**（以 `apps.json` 当前内容为准）：
+软件源目前共收录 **27 款应用**（以 `apps.json` 当前内容为准）：
 
 1. PiliPlus
 2. Feather
@@ -39,6 +39,11 @@
 20. i 短剧
 21. itchPocket
 22. Cloudn
+23. App
+24. Facet
+25. WCLab
+26. BCD Game
+27. MiniWatts
 
 ## 自动更新
 
