@@ -550,6 +550,28 @@
           "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa"
         }
       ]
+    },
+    {
+      "name": "BCD Game",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "developerName": "thebcd69",
+      "version": "v0.1.1014",
+      "versionDate": "2026-12-16T07:59:10Z",
+      "versionDescription": "BCD 0.1.1014（Beta）更新：新增应用内宽高比 Mod 安装器，改进 Steam 云存档处理，并更新多款游戏的配置与运行路径；新增 SDL2 手柄修复选项，优化 Steam Dock、控制器和 AutoTune 兼容性。需要 iOS/iPadOS 18 或更高版本及 JIT。",
+      "localizedDescription": "在 iPhone 和 iPad 上运行 Windows PC 游戏，支持 Steam、GOG、Epic Games 与手柄操作。Beta 版本，游戏兼容性因设备和游戏而异；需要 iOS 18 或更高版本及 JIT。",
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/BCD%20Game.png",
+      "tintColor": "#000000",
+      "size": 240701010,
+      "versions": [
+        {
+          "version": "v0.1.1014",
+          "date": "2026-12-16T07:59:10Z",
+          "localizedDescription": "BCD 0.1.1014（Beta）更新：新增应用内宽高比 Mod 安装器，改进 Steam 云存档处理，并更新多款游戏的配置与运行路径；新增 SDL2 手柄修复选项，优化 Steam Dock、控制器和 AutoTune 兼容性。需要 iOS/iPadOS 18 或更高版本及 JIT。",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010
+        }
+      ]
     }
   ]
 }
