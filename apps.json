@@ -616,6 +616,26 @@
           "size": 4032978
         }
       ]
+    },
+    {
+      "name": "OpenMinis",
+      "bundleIdentifier": "com.openminis.app",
+      "developerName": "OpenMinis",
+      "version": "1.17 beta (build 16)",
+      "versionDate": "2026-12-13T00:00:00Z",
+      "versionDescription": "官方 iOS 1.17 beta（build 16）自签安装包。软件包含 group / basic / full / trollstore 等不同能力版本；本软件源提供 group-jit 版本，适用于免费 Apple ID、SideStore、AltStore、Sideloadly、Xcode、LiveContainer 等常见侧载场景。IPA 未签名，安装前需要自行签名。该版本带运行时 JIT；具体能力及 JIT 启用方式请查看官方 Release 说明。",
+      "localizedDescription": "OpenMinis（Minis）是一款开源的端侧 AI Agent 应用，集成 Linux Shell、浏览器自动化、技能、持久记忆及 iOS 系统工具。此条目使用官方 iOS 1.17 beta（build 16）自签 IPA，下载的是 group-jit 版本，适合免费 Apple ID、SideStore、AltStore、Sideloadly、Xcode 和 LiveContainer 等常见侧载方式；安装前需自行签名。",
+      "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-group-jit.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Minis.png",
+      "tintColor": "#000000",
+      "versions": [
+        {
+          "version": "1.17 beta (build 16)",
+          "date": "2026-12-13T00:00:00Z",
+          "localizedDescription": "官方 iOS 1.17 beta（build 16）自签安装包。软件包含 group / basic / full / trollstore 等不同能力版本；本软件源提供 group-jit 版本，适用于免费 Apple ID、SideStore、AltStore、Sideloadly、Xcode、LiveContainer 等常见侧载场景。IPA 未签名，安装前需要自行签名。该版本带运行时 JIT；具体能力及 JIT 启用方式请查看官方 Release 说明。",
+          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-group-jit.ipa"
+        }
+      ]
     }
   ]
 }
