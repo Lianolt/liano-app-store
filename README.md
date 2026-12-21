@@ -15,7 +15,7 @@
 
 ## 当前收录软件
 
-软件源目前共收录 **29 款应用**（以 `apps.json` 当前内容为准）：
+软件源目前共收录 **30 款应用**（以 `apps.json` 当前内容为准）：
 
 1. PiliPlus
 2. Feather
@@ -46,6 +46,7 @@
 27. MiniWatts
 28. WQFiles
 29. OpenMinis
+30. WQGuard
 
 ## 自动更新
 
