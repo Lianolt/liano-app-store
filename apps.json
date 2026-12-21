@@ -636,6 +636,28 @@
           "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-group-jit.ipa"
         }
       ]
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "version": "v1.3.7",
+      "versionDate": "2026-12-14T06:27:38Z",
+      "versionDescription": "WQGuard v1.3.7（Build 28）更新：修复 iTunes Store 等 Apple 原厂预装应用的误报，并强化对第三方伪装 Apple 系统应用的识别；进一步加固 App Group、签名身份及 application-identifier 校验。官方测试包括 50 个 XCTest 套件、1,022 项测试全部通过。IPA 为未签名/ad-hoc 侧载包，安装前需要自行签名；项目面向 iOS 26.2+/27.x。",
+      "localizedDescription": "WQGuard 是一款面向 iOS 的只读安全检测工具，可审查侧载 IPA、检测应用沙盒与签名风险，并提供固件 CVE 暴露检查。扫描过程以只读审计为主，不主动利用漏洞。面向 iOS 26.2+/27.x；当前 Release 提供未签名 IPA，安装前需自行签名。",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WQGuard.png",
+      "tintColor": "#000000",
+      "size": 2790172,
+      "versions": [
+        {
+          "version": "v1.3.7",
+          "date": "2026-12-14T06:27:38Z",
+          "localizedDescription": "WQGuard v1.3.7（Build 28）更新：修复 iTunes Store 等 Apple 原厂预装应用的误报，并强化对第三方伪装 Apple 系统应用的识别；进一步加固 App Group、签名身份及 application-identifier 校验。官方测试包括 50 个 XCTest 套件、1,022 项测试全部通过。IPA 为未签名/ad-hoc 侧载包，安装前需要自行签名；项目面向 iOS 26.2+/27.x。",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172
+        }
+      ]
     }
   ]
 }
