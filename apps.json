@@ -658,6 +658,28 @@
           "size": 2790172
         }
       ]
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "Samae 是一款面向 iOS 的系统定制与高级工具箱，提供 MobileGestalt 设备能力调整、系统开关、壁纸管理、主题与清理等功能。部分功能依赖特定 iOS 版本及侧载/越狱环境，请按项目说明使用。",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Samae.png",
+      "tintColor": "#000000",
+      "version": "2.6.2",
+      "versionDate": "2026-12-20T16:20:07Z",
+      "versionDescription": "Samae 2.6.2 更新：修复 PosterBoard 应用壁纸时卡死的问题，确保壁纸只安装到当前启用的 Posters provider；新增 MobileGestalt ArtworkDeviceSubType 设备外观伪装选项，可调整动态岛或模拟其他机型外观。部分功能受 iOS 版本限制。",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+      "size": 8206274,
+      "versions": [
+        {
+          "version": "2.6.2",
+          "date": "2026-12-20T16:20:07Z",
+          "localizedDescription": "Samae 2.6.2 更新：修复 PosterBoard 应用壁纸时卡死的问题，确保壁纸只安装到当前启用的 Posters provider；新增 MobileGestalt ArtworkDeviceSubType 设备外观伪装选项，可调整动态岛或模拟其他机型外观。部分功能受 iOS 版本限制。",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274
+        }
+      ]
     }
   ]
 }
