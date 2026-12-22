@@ -32,9 +32,8 @@ REPOSITORIES = {
     "Pixiv-SwiftUI": "Eslzzyl/Pixiv-SwiftUI",
 }
 
-# Apps added to the source in November 2026.
+# Additional apps managed by the release synchronizer.
 ADDITIONAL_APPS = [
-    {"name":"短剧之家","repo":"jackherex/duanjuzhijia-down-ios","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/duanjuzhijia.png","description":"短剧之家 iOS 客户端，提供短剧内容浏览与观看。","bundle":"com.duanju.duanjuapp.v2"},
     {"name":"GuoDuo","repo":"81199000/GuoDuo","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/GuoDuo.png","description":"GuoDuo iOS 客户端。","bundle":"me.rrmm.hongguo"},
     {"name":"iBuilder","repo":"Absenti/iBuilder","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/ibuilder.png","description":"在 iPhone 上将自己拥有的 Nintendo Switch 游戏构建为原生 iOS 应用；不包含游戏、密钥或固件。","bundle":"dev.ibuilder.app"},
     {"name":"轻哩","repo":"liuliuya2333/LiLite","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/LiLite.PNG","description":"轻哩（LiLite）iOS 客户端。","bundle":"com.liuliuya.PiliNative"},
@@ -127,7 +126,15 @@ def main():
             apps.append(current)
             by_name[name] = current
 
-        release, ipa = newest_release_with_ipa(repo)
+        try:
+            release, ipa = newest_release_with_ipa(repo)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                print(f"SKIP {name}: repository or Releases endpoint not found (HTTP 404): {repo}; preserving current metadata")
+                skipped.append(name)
+                continue
+            raise
+
         if release is None:
             print(f"SKIP {name}: no non-draft Release with an IPA asset; preserving current metadata")
             skipped.append(name)
