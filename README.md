@@ -17,16 +17,16 @@
 
 软件源目前共收录 **31 款应用**（以 `apps.json` 当前内容为准）：
 
-0. PiliPlus
-1. Feather
-2. PvZ Hybrid
-3. Kazumi
-4. Gopeed
-5. TiebaPure
-6. Cilicili
-7. Melox
-8. Open Reading
-9. Pixiv-SwiftUI
+1. PiliPlus
+2. Feather
+3. PvZ Hybrid
+4. Kazumi
+5. Gopeed
+6. TiebaPure
+7. Cilicili
+8. Melox
+9. Open Reading
+10. Pixiv-SwiftUI
 11. GuoDuo
 12. iBuilder
 13. 轻哩
@@ -48,7 +48,6 @@
 29. WQGuard
 30. Samae
 31. GitVault
-
 ## 自动更新
 
 GitHub Actions 每天自动同步两次，也支持手动运行。
