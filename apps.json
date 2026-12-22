@@ -680,6 +680,28 @@
           "size": 8206274
         }
       ]
+    },
+    {
+      "name": "GitVault",
+      "bundleIdentifier": "com.yfgqh.gitvault",
+      "developerName": "yfgqh",
+      "version": "v3.7.1",
+      "versionDate": "2026-11-28T13:50:56Z",
+      "versionDescription": "GitVault 3.7.1 更新：移除「收藏库体检」功能及其工具入口；「我的 → 工具」保留 Star 同步、成就徽章、离线搜索和分享收藏夹。收藏数据不受影响，文件夹、笔记及四态标记均保留。最低支持 iOS 16.0。",
+      "localizedDescription": "GitVault 是一款面向 iOS 的 GitHub 客户端与开源项目收藏管理工具，支持发现和搜索 GitHub 仓库、分类整理 Star 收藏、添加个人笔记、查看中文 README 摘要，以及离线搜索和 Star 同步。最低支持 iOS 16.0；官方提供未签名 IPA，安装前需要自行签名。",
+      "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Gitvault.png",
+      "tintColor": "#000000",
+      "size": 2677959,
+      "versions": [
+        {
+          "version": "v3.7.1",
+          "date": "2026-11-28T13:50:56Z",
+          "localizedDescription": "GitVault 3.7.1 更新：移除「收藏库体检」功能及其工具入口；「我的 → 工具」保留 Star 同步、成就徽章、离线搜索和分享收藏夹。收藏数据不受影响，文件夹、笔记及四态标记均保留。最低支持 iOS 16.0。",
+          "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+          "size": 2677959
+        }
+      ]
     }
   ]
 }
