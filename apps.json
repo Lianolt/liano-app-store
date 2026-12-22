@@ -226,28 +226,6 @@
       ]
     },
     {
-      "name": "短剧之家",
-      "bundleIdentifier": "com.duanju.duanjuapp.v2",
-      "developerName": "jackherex",
-      "version": "ios-v4.6.139-318-beta",
-      "versionDate": "2026-12-01T10:40:22Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n- 优化：全面焕新液态玻璃风格界面与浅色/深色主题自适应细节\n- 新增：首页左上角站源快捷切换开关（默认关闭，可在站源管理中按需开启与自定义显示项）\n- 新增：支持通过链接一键快速导入站源插件（带确认弹窗与动画反馈，导入后可一键切换）\n- 优化：支持站源网页登录鉴权、插件排行榜与评论区，提升多站源稳定性与切换体验\n\n> 测试版，正式版用户不受影响",
-      "localizedDescription": "短剧之家 iOS 客户端，提供短剧内容浏览与观看。",
-      "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.139-318-beta/duanjuzhijia2-4.6.139%2B318-ios-unsigned.ipa",
-      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/duanjuzhijia.png",
-      "tintColor": "#000000",
-      "size": 44529290,
-      "versions": [
-        {
-          "version": "ios-v4.6.139-318-beta",
-          "date": "2026-12-01T10:40:22Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n- 优化：全面焕新液态玻璃风格界面与浅色/深色主题自适应细节\n- 新增：首页左上角站源快捷切换开关（默认关闭，可在站源管理中按需开启与自定义显示项）\n- 新增：支持通过链接一键快速导入站源插件（带确认弹窗与动画反馈，导入后可一键切换）\n- 优化：支持站源网页登录鉴权、插件排行榜与评论区，提升多站源稳定性与切换体验\n\n> 测试版，正式版用户不受影响",
-          "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.139-318-beta/duanjuzhijia2-4.6.139%2B318-ios-unsigned.ipa",
-          "size": 44529290
-        }
-      ]
-    },
-    {
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
