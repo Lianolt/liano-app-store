@@ -507,7 +507,8 @@
           "localizedDescription": "新增：适配 YangJiiii/blobswap（hotd0g 激活助手），在「关于 → 沙盒 Token（blobswap）」支持一键粘贴导入沙盒扩展 Token；单 App ID 证书下可先激活一次助手，之后 Facet 即可使用任意 Bundle ID 与其他 hotd0g 工具共存。",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10_unsigned.ipa"
         }
-      ]
+      ],
+      "size": 1012536
     },
     {
       "name": "WCLab",
@@ -527,7 +528,8 @@
           "localizedDescription": "修复：微信容器检测顺序恢复为先查询 LaunchServices、SpringBoardServices 与 LS 数据库，均未找到时才申请容器树逃逸兜底；为逃逸探测增加 2.5 秒硬性耗时限制与失败退避，避免环境检测卡住。",
           "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa"
         }
-      ]
+      ],
+      "size": 1138249
     },
     {
       "name": "BCD Game",
@@ -613,7 +615,8 @@
           "localizedDescription": "官方 iOS 1.17 beta（build 16）自签安装包。软件包含 group / basic / full / trollstore 等不同能力版本；本软件源提供 group-jit 版本，适用于免费 Apple ID、SideStore、AltStore、Sideloadly、Xcode、LiveContainer 等常见侧载场景。IPA 未签名，安装前需要自行签名。该版本带运行时 JIT；具体能力及 JIT 启用方式请查看官方 Release 说明。",
           "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-group-jit.ipa"
         }
-      ]
+      ],
+      "size": 134945046
     },
     {
       "name": "WQGuard",
