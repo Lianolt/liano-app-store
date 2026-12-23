@@ -15,7 +15,7 @@
 
 ## 当前收录软件
 
-软件源目前共收录 **31 款应用**（以 `apps.json` 当前内容为准）：
+软件源目前共收录 **32 款应用**（以 `apps.json` 当前内容为准）：
 
 1. PiliPlus
 2. Feather
@@ -48,6 +48,7 @@
 29. WQGuard
 30. Samae
 31. GitVault
+32. Unbound
 ## 自动更新
 
 GitHub Actions 每天自动同步两次，也支持手动运行。
