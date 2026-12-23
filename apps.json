@@ -683,6 +683,28 @@
           "size": 2677959
         }
       ]
+    },
+    {
+      "name": "Unbound",
+      "bundleIdentifier": "app.unbound.ios",
+      "developerName": "marioparaschiv",
+      "version": "1.13.2",
+      "versionDate": "2026-11-26T19:39:30Z",
+      "versionDescription": "Unbound loader 更新。此版本 Release 提供 iOS IPA；完整更新说明请参阅项目 GitHub Releases。",
+      "localizedDescription": "Unbound 是一款面向移动端 Discord 的客户端修改工具，可为官方 Discord 应用安装插件、主题、字体和图标包。iOS 版本最低支持 iOS 15.0；项目说明依赖 ElleKit，请根据官方安装说明准备运行环境。",
+      "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Unbound.PNG",
+      "tintColor": "#000000",
+      "size": 85561973,
+      "versions": [
+        {
+          "version": "1.13.2",
+          "date": "2026-11-26T19:39:30Z",
+          "localizedDescription": "Unbound loader 更新。此版本 Release 提供 iOS IPA；完整更新说明请参阅项目 GitHub Releases。",
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "size": 85561973
+        }
+      ]
     }
   ]
 }
