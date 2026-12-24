@@ -229,21 +229,21 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "version": "v2.0",
-      "versionDate": "2026-12-21T16:10:10Z",
-      "versionDescription": "# 果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n## 首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n## 离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n## 播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n## 适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+      "version": "v2.1",
+      "versionDate": "2026-12-24T15:38:25Z",
+      "versionDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
       "localizedDescription": "GuoDuo iOS 客户端。",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/GuoDuo.png",
       "tintColor": "#000000",
-      "size": 15618057,
+      "size": 16441690,
       "versions": [
         {
-          "version": "v2.0",
-          "date": "2026-12-21T16:10:10Z",
-          "localizedDescription": "# 果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n## 首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n## 离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n## 播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n## 适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-          "size": 15618057
+          "version": "v2.1",
+          "date": "2026-12-24T15:38:25Z",
+          "localizedDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+          "size": 16441690
         }
       ]
     },
@@ -317,21 +317,21 @@
       "name": "Erosion",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "version": "v1.0.18",
-      "versionDate": "2026-12-24T07:12:16Z",
-      "versionDescription": "## Erosion-CN v1.0.18 (Build 43)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）因相册扩展沙盒限制报 `无法与帮助程序通信` 的问题：参照上游 `jailbreakdotparty/Erosion` 改为使用应用本地载体目录书签置换授权（兼容独立侧载与 `LiveContainer`），并将相册通道收回到仅处理 `Media` 与 `Containers`（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)，感谢 [@yangsijianjian](https://github.com/yangsijianjian)、[@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen)、[@haylnClEL](https://github.com/haylnClEL) 与 [@986138497](https://github.com/986138497) 反馈）。\n- 修了 `iOS 27.3+` 在未勾选「使用证书 Bundle ID」（缺少 `Siri` 权限）时进入修改页，C/ObjC 初始化异常分支对字符串误调 `localizedDescription` 引发的闪退问题（[#126](https://github.com/Kianuni/Erosion-CN/issues/126)，感谢 [@maple1314who](https://github.com/maple1314who) 提供崩溃日志）。\n- 调整 `VoiceShortcuts` 连接中断（`NSCocoaErrorDomain 4097`）为即时唤醒失败并熔断批量容器扫描（退出页面同步自动停扫，不再阻塞 `MobileGestalt` 授权锁），新增针对全能签 / 轻松签 / LCSign 展开 `Bundle Identifier` 勾选「使用证书 Bundle ID」及检查系统「快捷指令」App 的明确弹窗指引（[#129](https://github.com/Kianuni/Erosion-CN/issues/129)、[#124](https://github.com/Kianuni/Erosion-CN/issues/124)，感谢 [@wrzasdE993](https://github.com/wrzasdE993) 与 [@sndjdndi](https://github.com/sndjdndi) 反馈）。\n\n#### English\n- Fixed `Couldn't communicate with a helper application` (`4097`) write failures on `/var/mobile/Library/Preferences` (*Glass & Metal HUD*) and `/var/mobile/Library/SpringBoard` (*Home-Screen Icon Layout Snapshots*) by adopting upstream `jailbreakdotparty/Erosion`'s local carrier-directory bookmark swap for `/var/mobile/Library` (supporting both standalone sideloads and `LiveContainer`) while keeping `PhotosFileProvider` scoped to `Media` and `Containers` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Fixed an `-[__NSCFString localizedDescription]` crash on `iOS 27.3+` when opening tweak pages without *Use Certificate Bundle ID* / `Siri` entitlement ([#126](https://github.com/Kianuni/Erosion-CN/issues/126), thanks to [@maple1314who](https://github.com/maple1314who) for the crash log).\n- Updated `VoiceShortcuts` `NSCocoaErrorDomain 4097` handling to wake immediately without waiting out 6-second timeouts, circuit-break batch container scans (with `.onDisappear` auto-stop), and display clear guidance to expand `Bundle Identifier` -> enable *Use Certificate Bundle ID* in certificate signers or sideload with SideStore / AltStore / Feather ([#129](https://github.com/Kianuni/Erosion-CN/issues/129), [#124](https://github.com/Kianuni/Erosion-CN/issues/124)).\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.18_Bilingual.ipa`\n- **Version**: `1.0.18` (`Build 43`)\n- **Size**: `7494644 bytes`\n- **SHA-256**: `58c489cc6fb7c63586db8a30673711a1689a2deb2265f0659011f4d947a75108`\n",
+      "version": "v1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
+      "versionDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`\n",
       "localizedDescription": "Erosion 中文版 iOS 客户端。",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.18/Erosion_v1.0.18_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Erosion.PNG",
       "tintColor": "#000000",
-      "size": 7494644,
+      "size": 7494917,
       "versions": [
         {
-          "version": "v1.0.18",
-          "date": "2026-12-24T07:12:16Z",
-          "localizedDescription": "## Erosion-CN v1.0.18 (Build 43)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）因相册扩展沙盒限制报 `无法与帮助程序通信` 的问题：参照上游 `jailbreakdotparty/Erosion` 改为使用应用本地载体目录书签置换授权（兼容独立侧载与 `LiveContainer`），并将相册通道收回到仅处理 `Media` 与 `Containers`（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)，感谢 [@yangsijianjian](https://github.com/yangsijianjian)、[@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen)、[@haylnClEL](https://github.com/haylnClEL) 与 [@986138497](https://github.com/986138497) 反馈）。\n- 修了 `iOS 27.3+` 在未勾选「使用证书 Bundle ID」（缺少 `Siri` 权限）时进入修改页，C/ObjC 初始化异常分支对字符串误调 `localizedDescription` 引发的闪退问题（[#126](https://github.com/Kianuni/Erosion-CN/issues/126)，感谢 [@maple1314who](https://github.com/maple1314who) 提供崩溃日志）。\n- 调整 `VoiceShortcuts` 连接中断（`NSCocoaErrorDomain 4097`）为即时唤醒失败并熔断批量容器扫描（退出页面同步自动停扫，不再阻塞 `MobileGestalt` 授权锁），新增针对全能签 / 轻松签 / LCSign 展开 `Bundle Identifier` 勾选「使用证书 Bundle ID」及检查系统「快捷指令」App 的明确弹窗指引（[#129](https://github.com/Kianuni/Erosion-CN/issues/129)、[#124](https://github.com/Kianuni/Erosion-CN/issues/124)，感谢 [@wrzasdE993](https://github.com/wrzasdE993) 与 [@sndjdndi](https://github.com/sndjdndi) 反馈）。\n\n#### English\n- Fixed `Couldn't communicate with a helper application` (`4097`) write failures on `/var/mobile/Library/Preferences` (*Glass & Metal HUD*) and `/var/mobile/Library/SpringBoard` (*Home-Screen Icon Layout Snapshots*) by adopting upstream `jailbreakdotparty/Erosion`'s local carrier-directory bookmark swap for `/var/mobile/Library` (supporting both standalone sideloads and `LiveContainer`) while keeping `PhotosFileProvider` scoped to `Media` and `Containers` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Fixed an `-[__NSCFString localizedDescription]` crash on `iOS 27.3+` when opening tweak pages without *Use Certificate Bundle ID* / `Siri` entitlement ([#126](https://github.com/Kianuni/Erosion-CN/issues/126), thanks to [@maple1314who](https://github.com/maple1314who) for the crash log).\n- Updated `VoiceShortcuts` `NSCocoaErrorDomain 4097` handling to wake immediately without waiting out 6-second timeouts, circuit-break batch container scans (with `.onDisappear` auto-stop), and display clear guidance to expand `Bundle Identifier` -> enable *Use Certificate Bundle ID* in certificate signers or sideload with SideStore / AltStore / Feather ([#129](https://github.com/Kianuni/Erosion-CN/issues/129), [#124](https://github.com/Kianuni/Erosion-CN/issues/124)).\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.18_Bilingual.ipa`\n- **Version**: `1.0.18` (`Build 43`)\n- **Size**: `7494644 bytes`\n- **SHA-256**: `58c489cc6fb7c63586db8a30673711a1689a2deb2265f0659011f4d947a75108`\n",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.18/Erosion_v1.0.18_Bilingual.ipa",
-          "size": 7494644
+          "version": "v1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`\n",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917
         }
       ]
     },
@@ -339,21 +339,21 @@
       "name": "DuoDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "version": "v3.1.2",
-      "versionDate": "2026-12-22T10:39:03Z",
-      "versionDescription": "# DouDuo 3.1.2\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n- 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n## 修复\n- 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n- 播放：偶尔画面停住只有声音，现在会自动恢复\n- 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n- 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n- 胶囊靠左时，分享面板不再超出屏幕\n- 评论：面板底部不再露出后面的视频\n\n## 优化\n- 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n- 关于页不再显示抖音号\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+      "version": "v3.2.0",
+      "versionDate": "2026-12-24T15:18:04Z",
+      "versionDescription": "# DouDuo 3.2.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n## 优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n## 修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n## 使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
       "localizedDescription": "第三方抖音客户端，支持视频浏览、搜索、评论、直播及收藏等功能。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/DuoDuo.png",
       "tintColor": "#000000",
-      "size": 24562638,
+      "size": 25280361,
       "versions": [
         {
-          "version": "v3.1.2",
-          "date": "2026-12-22T10:39:03Z",
-          "localizedDescription": "# DouDuo 3.1.2\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n- 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n## 修复\n- 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n- 播放：偶尔画面停住只有声音，现在会自动恢复\n- 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n- 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n- 胶囊靠左时，分享面板不再超出屏幕\n- 评论：面板底部不再露出后面的视频\n\n## 优化\n- 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n- 关于页不再显示抖音号\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-          "size": 24562638
+          "version": "v3.2.0",
+          "date": "2026-12-24T15:18:04Z",
+          "localizedDescription": "# DouDuo 3.2.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n## 优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n## 修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n## 使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "size": 25280361
         }
       ]
     },
@@ -474,18 +474,18 @@
       "localizedDescription": "App：iOS 应用下载、管理与解密工具。",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png",
       "tintColor": "#000000",
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T09:21:21Z",
-      "versionDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-      "size": 70074513,
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />\r\n",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "size": 70117452,
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:21:21Z",
-          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "size": 70074513
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />\r\n",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452
         }
       ]
     },
