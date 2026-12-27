@@ -9,21 +9,21 @@
       "name": "PiliPlus",
       "bundleIdentifier": "com.bggRGjQaUbCoE.piliplus",
       "developerName": "bggRGjQaUbCoE",
-      "version": "2.2.2-pre",
-      "versionDate": "2026-12-26T10:43:06Z",
-      "versionDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695",
+      "version": "2.2.2-pre2",
+      "versionDate": "2026-12-27T13:25:45Z",
+      "versionDescription": "修复 #3796 #3824\r\n修复 #3801 by @prolet1966\r\n修复 #3792 by @ShionjiArt\r\n修复 #3773 by @xiaquwan1001\r\n\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
       "localizedDescription": "PiliPlus 客户端，专为更好的体验而生。",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
       "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/images/logo/logo.png",
       "tintColor": "#000000",
-      "size": 25152372,
+      "size": 25155285,
       "versions": [
         {
-          "version": "2.2.2-pre",
-          "date": "2026-12-26T10:43:06Z",
-          "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "size": 25152372
+          "version": "2.2.2-pre2",
+          "date": "2026-12-27T13:25:45Z",
+          "localizedDescription": "修复 #3796 #3824\r\n修复 #3801 by @prolet1966\r\n修复 #3792 by @ShionjiArt\r\n修复 #3773 by @xiaquwan1001\r\n\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285
         }
       ]
     },
@@ -229,21 +229,21 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "version": "v2.2",
-      "versionDate": "2026-12-25T12:05:24Z",
-      "versionDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n## 壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n## 修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+      "version": "v2.3",
+      "versionDate": "2026-12-27T08:36:23Z",
+      "versionDescription": "# 果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n## 详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n## 弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n## 修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
       "localizedDescription": "GuoDuo iOS 客户端。",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/GuoDuo.png",
       "tintColor": "#000000",
-      "size": 16519079,
+      "size": 16661124,
       "versions": [
         {
-          "version": "v2.2",
-          "date": "2026-12-25T12:05:24Z",
-          "localizedDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n## 壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n## 修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
-          "size": 16519079
+          "version": "v2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "localizedDescription": "# 果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n## 详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n## 弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n## 修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
+          "size": 16661124
         }
       ]
     },
