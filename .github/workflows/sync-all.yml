@@ -15,6 +15,11 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping sync runs from racing to push apps.json.
+concurrency:
+  group: sync-all-apps
+  cancel-in-progress: false
+
 jobs:
   sync-json:
     runs-on: ubuntu-latest
@@ -40,12 +45,28 @@ jobs:
 
       - name: Commit and push changes
         run: |
+          set -euo pipefail
           git config --local user.email 'github-actions[bot]@users.noreply.github.com'
           git config --local user.name 'github-actions[bot]'
           git add apps.json
           if git diff --staged --quiet; then
             echo '所有版本均无变化，无需提交。'
-          else
-            git commit -m "Auto-sync Liano's ipasource apps"
-            git push
+            exit 0
           fi
+
+          git commit -m "Auto-sync Liano's ipasource apps"
+
+          # The branch may advance while the sync job is running. Rebase on
+          # the latest main and retry the push instead of failing immediately.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "推送成功（尝试次数：${attempt}）。"
+              exit 0
+            fi
+            echo "推送遇到并发更新，准备重试（${attempt}/3）。"
+          done
+
+          echo '连续 3 次推送失败，请检查是否存在持续的并发提交。'
+          exit 1
