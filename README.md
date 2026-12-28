@@ -30,7 +30,7 @@
 11. GuoDuo
 12. iBuilder
 13. 轻哩
-14. DSH Go
+14. DSH Go（deepseek 智能体）
 15. Erosion
 16. DuoDuo
 17. 酷安 lite
@@ -48,8 +48,8 @@
 29. WQGuard
 30. Samae
 31. GitVault
-32. Unbound（Discord 移动端客户端修改工具）
-33. Awe（第三方抖音客户端）
+32. Unbound
+33. Awe
 
 ## 自动更新
 
