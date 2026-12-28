@@ -53,21 +53,21 @@
       "name": "PvZ Hybrid",
       "bundleIdentifier": "com.dey410.pvzhybrid",
       "developerName": "Dey410",
-      "version": "v0.31",
-      "versionDate": "2026-10-23T13:03:20Z",
-      "versionDescription": "[iOS/Mac]植物大战僵尸杂交版v0.31同步更新\n更新公告见官方",
+      "version": "v0.35.1",
+      "versionDate": "2026-12-28T04:15:16Z",
+      "versionDescription": "[iOS/Mac]植物大战僵尸杂交版v0.35.1同步更新\n\n**v0.35.1**\n- 同步官方v0.35.1（暂停菜单可以直接「查看图鉴」、新增卡牌提示等）\n- 官方这版改成了进关卡时才加载这一关要用的资源，苹果端同样生效\n- 官方这版压缩了一部分贴图，苹果端继续用原来的清晰贴图\n- 修复苹果端v0.35就有的一个问题：每出现一个植物或僵尸，后台都会报几条错，拖慢游戏\n- 之前的修复全部保留\n\n**下载**\n- iPhone/iPad（iOS 15及以上）：`PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa`，未签名，需要自签安装\n- Mac（Apple芯片）：`PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg`\n- 可以直接覆盖安装，存档不会丢\n\n**注意**\n- 这版目前只在Mac上测过，还没在iPhone/iPad真机上测，遇到闪退欢迎反馈\n- 官方这版新增了Mod兼容检查，部分旧Mod可能会提示不兼容、无法加载，需要等Mod作者更新\n- 玉米加农炮很难触发不是苹果端的bug，官方设定的可点范围就比炮的画面小。点炮身中下部、两个轮子之间的位置，看到准星后再点目标。每次开炮后要装填35秒\n\n本移植版免费分享，严禁售卖。如果你是花钱买的，请找卖家退款。\n\n**SHA-256**\n```\nee6d6a9249ce49ae5adc3bca8bf4b5e9b9435993f7506bb79d1679d38007d0ae  PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa\n0afdad01de1e48ac6e0d6a54ff09dd0a7caef8eeac11321a0391921b4b9d271f  PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg\n```\n",
       "localizedDescription": "植物大战僵尸杂交版 iOS 移植，尽享塔防乐趣。",
-      "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.31/PVZHybrid-ios-0.31-release-20261023.1-unsigned.ipa",
+      "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.35.1/PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/PVZH.png",
       "tintColor": "#000000",
-      "size": 522043902,
+      "size": 526029944,
       "versions": [
         {
-          "version": "v0.31",
-          "date": "2026-10-23T13:03:20Z",
-          "localizedDescription": "[iOS/Mac]植物大战僵尸杂交版v0.31同步更新\n更新公告见官方",
-          "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.31/PVZHybrid-ios-0.31-release-20261023.1-unsigned.ipa",
-          "size": 522043902
+          "version": "v0.35.1",
+          "date": "2026-12-28T04:15:16Z",
+          "localizedDescription": "[iOS/Mac]植物大战僵尸杂交版v0.35.1同步更新\n\n**v0.35.1**\n- 同步官方v0.35.1（暂停菜单可以直接「查看图鉴」、新增卡牌提示等）\n- 官方这版改成了进关卡时才加载这一关要用的资源，苹果端同样生效\n- 官方这版压缩了一部分贴图，苹果端继续用原来的清晰贴图\n- 修复苹果端v0.35就有的一个问题：每出现一个植物或僵尸，后台都会报几条错，拖慢游戏\n- 之前的修复全部保留\n\n**下载**\n- iPhone/iPad（iOS 15及以上）：`PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa`，未签名，需要自签安装\n- Mac（Apple芯片）：`PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg`\n- 可以直接覆盖安装，存档不会丢\n\n**注意**\n- 这版目前只在Mac上测过，还没在iPhone/iPad真机上测，遇到闪退欢迎反馈\n- 官方这版新增了Mod兼容检查，部分旧Mod可能会提示不兼容、无法加载，需要等Mod作者更新\n- 玉米加农炮很难触发不是苹果端的bug，官方设定的可点范围就比炮的画面小。点炮身中下部、两个轮子之间的位置，看到准星后再点目标。每次开炮后要装填35秒\n\n本移植版免费分享，严禁售卖。如果你是花钱买的，请找卖家退款。\n\n**SHA-256**\n```\nee6d6a9249ce49ae5adc3bca8bf4b5e9b9435993f7506bb79d1679d38007d0ae  PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa\n0afdad01de1e48ac6e0d6a54ff09dd0a7caef8eeac11321a0391921b4b9d271f  PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg\n```\n",
+          "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.35.1/PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa",
+          "size": 526029944
         }
       ]
     },
@@ -141,21 +141,21 @@
       "name": "Cilicili",
       "bundleIdentifier": "com.rone89.cilicili",
       "developerName": "Rone89",
-      "version": "v2.3",
-      "versionDate": "2026-12-27T04:52:11Z",
-      "versionDescription": "## v2.3 更新说明（Build 1305）\n\n本版本在 `v2.2.4`（Build `1127`）基础上，累计合入 Build `1128`–`1305`（共 `194` 次提交），重点完成 **首页、详情页与全站评论区纯 UIKit 原生重构**、**播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒**、**`LibraryStore` 细粒度 Observation 改造与 Swift 6 并发隔离清零** 以及 **十轮无损模块化拆分与稳定性加固**。\n\n---\n\n### 一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n\n- **首页推荐流纯 UIKit 化**（Build `1166`–`1167`）：\n  - 迁移为纯 UIKit `UICollectionView`，引入 `CellStore` O(Δ) 增量复用，封面预取 `scale` 缓存键与展示端 100% 对齐。\n  - 对齐卡片边框、内边距、顶部间距（归入 `sectionInset`）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n- **视频详情页简介与相关推荐原生化**（Build `1137`–`1156`）：\n  - 简介与相关推荐列表全面迁移为纯 UIKit `UICollectionView` 复用列表，相关推荐上限提升至 **20 条** 并接入登录态 Cookie。\n  - 拆解标题、头像与互动操作行、展开简介、合集/分 P 选集、空态/失败态为独立纯 UIKit Cell；加入快速滚动图片节流、同步解码内存池直出、字体缓存及 120Hz 热路径预计算。\n  - 按 Apple HIG 精修详情页纵向间距与 20pt 顶部对齐，修复 2 行标题被截断压成 1 行、UP 主头像复用停留在占位图标、无简介视频错显 UP 主名称、橡皮筋回弹点击跳动、展开简介闪烁与滚动重入无响应等问题。\n- **全 App 评论区纯 UIKit `UITableView` 化**（Build `1157`–`1165`）：\n  - 视频主评论、楼中楼回复、查看对话，以及动态 / 专栏 / 竖屏短视频评论弹窗全部迁移为纯 UIKit `UITableView`，彻底清零评论页 `UIHostingController`。\n  - 引入纯数学确定性算高、Store 增量复用、提前无感预加载分页、单订阅点赞分发、签名跳过冗余重配、头像与九宫格缓存键像素对齐及表情包后台预解码；统一评论弹窗顶部 `.soft` 边缘效果与全站 `gear` 设置图标。\n  - 移除纯 UIKit 迁移后残留的旧版 SwiftUI 死代码，并将 UI 测试桩全量 `#if DEBUG` 隔离出 Release 包（Build `1168`–`1169`）。\n\n---\n\n### 二、播放器交互、Clear 玻璃控件与多端体验升级\n\n- **长按锁定倍速隐藏提醒开关**（关闭 #101，Build `1294`）：\n  - 在 **我的 → 播放设置 → 手势与播放参数** 中新增「锁定倍速时隐藏倍速提醒」开关（默认关闭，纳入设置备份与搜索目录）。\n  - 开启后仅在锁定倍速态（`.locked`）隐藏顶部常驻倍速胶囊，长按加速拖动与恢复提示保持显示；支持再次长按松手或手动切换倍速干净退出锁定态。\n- **Clear 玻璃控件与全屏状态胶囊统一**（Build `1303`–`1304`）：\n  - 播放器操作按钮统一采用 Clear 交互玻璃，移除额外暗底与 UIKit 黑色着色，并按可见轮廓校准暂停、发弹幕、齿轮和全屏图标视觉尺寸。\n  - 全屏时间与电量恢复共用非交互 Clear 胶囊（左右各 12 pt，与标题等高，无额外黑色衬底），投屏按钮保持独立。\n- **底部 Tab 与边缘模糊定制**（Build `1132`–`1135`）：\n  - 底部 Tab 默认仅显示图标并放大至 25pt / 31×28pt，新增「显示底部 Tab 文字」开关。\n  - 新增底部边缘模糊控制（默认关闭，开启使用 Soft，并支持实验性三档切换）。\n- **iPad 适配与播放页手势优化**（Build `1128`、`1131`、`1136`、`1282`）：\n  - 修复 iPad 网格列数设置在横屏、mini、分屏窗口及跨 Tab 刷新时的失效问题（Build `1128`）。\n  - 统一 iPad 横屏双栏「发弹幕」按钮至右下角浮岛栏，保留「标题在上 → 头像与操作行在下」布局（#100，Build `1131`）。\n  - 默认打开评论页时支持左滑切简介、右滑触发 iOS 原生全局返回（Build `1136`）。\n  - 修复合集手动选集后相关推荐列表停留在骨架屏的问题（摘取 PR #102，感谢 @829304，Build `1282`）。\n\n---\n\n### 三、状态隔离、并发治理与稳定性加固\n\n- **细粒度 Observation 与视图更新期告警清零**（Build `1283`–`1285`、`1298`–`1299`）：\n  - 将 `LibraryStore`（241 个 `cc.bili.*` 持久化键、119 个属性）迁移至 `@Observable` 域状态并按域拆为 8 个文件，清零粗粒度绑定；CDN 测速快照与临时避让字典支持独立观察刷新。\n  - 将全部 13 处闭包型 `@Entry` 封装为 `Equatable` 句柄，分离根路由注册表归属以避免回调保留环。\n  - 彻底清零实跑捕获的 35 条 `[SwiftUI] Publishing changes from within view updates` 运行时警告。\n- **播放器时序、画中画与生命周期修复**（Build `1263`–`1297`、`1301`）：\n  - 在重新绑定、退出和重复出现时失效旧激活回调并在执行前复查条件。\n  - 统一 SwiftUI 与 UIKit 画中画延迟设置，丢弃被覆盖或已卸载页面的陈旧更新。\n  - 详情页拆除时按预热 ID 延后清理共享旋转状态；后台音频会话失效或停用时递增代次，隔离迟到的激活状态回写。\n- **网络、缓存、HLS 与弹幕可靠性提升**（Build `1180`–`1281`）：\n  - 评论分页严格沿用发行游标的通道（gRPC 失败不混用 Web）；首屏与缓存记录身份/凭据版本，游客回退保持匿名。\n  - 响应缓存清理引入 `BiliAPIResponseCacheEpoch` 代次隔离，内存警告与系统压力下安全释放内存响应、解码对象与静态缓存并保留磁盘 SWR；统一磁盘淘汰时间基准与目录清理自愈。\n  - 加固 HLS 本地代理与流式分片请求的取消、归属与 delivered-byte 记账；修复弹幕字形 LRU 循环引用并支持排队取消与并发名额移交；完善 SponsorBlock 重试/去重与 CDN 测速排序/取消。\n  - 每日必看隔离账号切换与刷新偏好编辑；游客空间请求隔离账号凭据；直播弹幕心跳序列化与幂等关闭。\n- **模块化拆分与 Swift 6 并发清零**（Build `1170`–`1177`、`1286`–`1293`）：\n  - 全仓生产代码 `NSLock` 清零并收敛至 `OSAllocatedUnfairLock<State>` + `Sendable`；服务层手写 `JSONSerialization` 迁移为容错 `Codable`；全仓 `bili/Sources` 非弃用 Swift 6 并发隔离告警归零。\n  - 完成十轮无损拆分与重复代码合并，覆盖 `PlayerStateViewModel`、`BiliModels`、`PerformanceServices` / `VideoPreloadCenter`、`AVPlayerHLSBridgeEngine`、`PlayerRenderingEngine`、`HomeFeedNativeCollectionViewCells`、`VideoDetailSwiftUIContainer`、`VideoDetailShellContentView`、`PortraitFeedViews`、`AccountLibraryManagement` 等核心模块；生产 Swift 文件中 `≥ 2,000` 行大文件由 7 个降至 **0 个**。\n\n---\n\n### 四、验证情况说明\n\n- **单元测试（`iPhone Duo`，iOS 27.1）**：Build `1301` 全量 `biliTests` **2,444 项执行（2,443 通过、1 项 iPad 专用跳过、0 失败、0 运行时告警）**；Build `1303` 播放器控件 5 个相关测试类 **189 项通过**。\n- **构建校验**：Build `1305` 通用 iOS 模拟器 arm64 Debug 与 Release 未签名真机 IPA 构建通过。\n- **待真机验收**：真机 `RCe2027` 此前已安装至 Build `1303`；Build `1304` 全屏时间/电量 Clear 胶囊观感及 Build `1305` 正式包待真机安装验收。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`c64f5d25`（`main` 分支，标签 `v2.3`）\n- **应用版本**：`2.3`（Build `1305`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`25.70 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`60b910497b24b0b9c64dfa55663e475656891d007b2841ca8ada8216b93d858c`\n- **源码归档包**（`cilicili-v2.3-source.zip`，`20.30 MiB`）\n  - SHA-256：`af54418003f30c01d2b43655fe9c2294f1de2205317990fcbe6b4c249eee5e30`\n",
+      "version": "v2.3.1",
+      "versionDate": "2026-12-27T19:19:03Z",
+      "versionDescription": "## v2.3.1 更新说明（Build 1324）\n\n本版本在 `v2.3`（Build `1305`）基础上累计合入 Build `1306`–`1324`（共 `35` 次提交），带来 **播放页联合投稿 UP 主展示与独立关注**、**站内转发到动态与删除自己动态**、**全局视频播放模式与返回应用自动续播**、**原生下拉刷新灵敏度**、**视频播放页视觉与间距精修**，以及 **PR #106 点播加载优化** 与 **PR #108 横屏画面对齐修复**。\n\n---\n\n### 一、播放页联合投稿 UP 主与多端自适应布局（Build `1318`–`1319`, `1323`）\n- **普通视频页 & 竖屏播放页统一支持联合投稿**：解析 `staff` 成员列表并批量拉取全员关注状态，支持按 `mid` 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n- **视觉与交互**：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（`UP主 / 参演 / 后期 / 摄影` 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。\n- **iPhone Duo / iPad 适配（Build `1323`）**：修复 Duo 外屏右侧竖栏安全区导致的联合投稿行裁切问题，使其真正贯穿屏幕；Duo 内屏横屏 / iPad 横屏播放联合投稿视频时，联合投稿 UP 主行与点赞/投币/收藏/转发/更多按钮分两行展示（单 UP 视频维持单行宽屏布局）。\n\n### 二、站内转发到动态与删除自己动态（Build `1309`–`1313`）\n- **全站转发入口**：视频详情页操作栏升级为 5 枚圆形按钮（点赞 · 投币 · 收藏 · 转发 · 更多），动态列表与动态详情页（左上角顶部工具栏）全面支持站内转发动态与视频，支持 233 字配文、二次转发引用、表情选择与「同时评论」。\n- **浮动玻璃转发弹窗**：高度与交互样式对齐评论弹窗，顶部与操作按钮保持中性玻璃样式，视频详情页自动避让播放区不遮挡画面。\n- **删除自己的动态**：在动态详情页右上角 `···` 更多菜单内新增「删除动态」（仅本人动态可见，含二次确认），删除后实时同步移除动态流与个人空间列表并刷新缓存。\n\n### 三、全局视频播放模式与返回应用自动续播（Build `1314`–`1316`）\n- **全局视频播放模式**：「首页视频播放模式」升级为全局「视频播放模式」（经典 / 自动 / 竖屏），统一生效于首页、动态、搜索、UP 主空间、历史、收藏、稍后再看、相关推荐与深链入口。\n- **返回应用自动继续播放**：在 `我的 → 播放设置` 新增开关（默认关闭，纳入设置备份与搜索）；在未开启后台播放且未开启应用外画中画的情况下，播放中离开应用后返回前台可原地平滑继续播放。\n- **竖屏恢复画面对齐**：修复开启返回应用续播后，竖屏模式播放横屏视频切回前台时的画面垂直位移与双影叠化问题。\n\n### 四、原生下拉刷新灵敏度与播放页 UI 精修（Build `1306`–`1308`, `1317`, `1320`–`1321`）\n- **原生下拉刷新灵敏度**：在设置中新增「下拉刷新灵敏度」（系统默认 / 灵敏 `80pt` / 极敏 `64pt`），保留 100% 系统原生刷新控件样式，并在 `scrollViewWillEndDragging` 交由 UIKit 原生弹簧接管，消除非默认档位下拉及松手跳动。\n- **视频播放页 UI 与无障碍精修**：校准樱花粉亮/深色文本与按钮对比度至 WCAG AA；暂停折叠迷你条热区升至 `44×44 pt`；播放器底部进度条静息收细 `4pt`、拖动弹簧膨胀 `10pt` 并强化底缘暗晕；平衡详情页元数据 / 创作者 / 操作行 / 合集卡片四段视觉节奏。\n\n### 五、点播加载恢复与横屏画面对齐（PR #106 & PR #108，Build `1322`）\n- **点播索引恢复与拖动预热（PR #106）**：修复 SIDX 前置 box 偏移计算，为异常 SIDX 增加有界补读与校验，音视频轨道独立复用拖动预热。\n- **横屏画面对齐（PR #108）**：横屏旋转及系统全屏转场结束后按导航容器最终边界对齐视频图层，并在横屏稳定后响应迟到尺寸变化。\n\n---\n\n### 六、验证与产物校验信息\n- **自动化测试（`iPhone Duo`，iOS 27.1）**：合入与修复期间已先后通过联合投稿与操作栏回归（12/12）、PR #106/#108 播放与全屏旋转回归（37/37）、原生下拉刷新灵敏度回归（5/5）及全局播放模式与竖屏恢复回归（70/70）。\n- **对应提交**：`c30b6f96`（`main` 分支，标签 `v2.3.1`）\n- **应用版本**：`2.3.1`（Build `1324`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`26.07 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`eb728af48dd163c93280f192c9cba7cca1a49d3766bd757c653a6f39e81a78b5`\n- **源码归档包**（`cilicili-v2.3.1-source.zip`，`20.36 MiB`）\n  - SHA-256：`7d097d0bb2822af27d58173b952119c04cd4a1a916f13176e338ac9cfbbf02fe`\n",
       "localizedDescription": "Cilicili 是使用 SwiftUI 开发的第三方 B 站 iOS 客户端实验项目，专注于更轻量的浏览、动态、视频播放和弹幕体验。",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Cilicili.png",
       "tintColor": "#000000",
-      "size": 26951462,
+      "size": 27333358,
       "versions": [
         {
-          "version": "v2.3",
-          "date": "2026-12-27T04:52:11Z",
-          "localizedDescription": "## v2.3 更新说明（Build 1305）\n\n本版本在 `v2.2.4`（Build `1127`）基础上，累计合入 Build `1128`–`1305`（共 `194` 次提交），重点完成 **首页、详情页与全站评论区纯 UIKit 原生重构**、**播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒**、**`LibraryStore` 细粒度 Observation 改造与 Swift 6 并发隔离清零** 以及 **十轮无损模块化拆分与稳定性加固**。\n\n---\n\n### 一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n\n- **首页推荐流纯 UIKit 化**（Build `1166`–`1167`）：\n  - 迁移为纯 UIKit `UICollectionView`，引入 `CellStore` O(Δ) 增量复用，封面预取 `scale` 缓存键与展示端 100% 对齐。\n  - 对齐卡片边框、内边距、顶部间距（归入 `sectionInset`）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n- **视频详情页简介与相关推荐原生化**（Build `1137`–`1156`）：\n  - 简介与相关推荐列表全面迁移为纯 UIKit `UICollectionView` 复用列表，相关推荐上限提升至 **20 条** 并接入登录态 Cookie。\n  - 拆解标题、头像与互动操作行、展开简介、合集/分 P 选集、空态/失败态为独立纯 UIKit Cell；加入快速滚动图片节流、同步解码内存池直出、字体缓存及 120Hz 热路径预计算。\n  - 按 Apple HIG 精修详情页纵向间距与 20pt 顶部对齐，修复 2 行标题被截断压成 1 行、UP 主头像复用停留在占位图标、无简介视频错显 UP 主名称、橡皮筋回弹点击跳动、展开简介闪烁与滚动重入无响应等问题。\n- **全 App 评论区纯 UIKit `UITableView` 化**（Build `1157`–`1165`）：\n  - 视频主评论、楼中楼回复、查看对话，以及动态 / 专栏 / 竖屏短视频评论弹窗全部迁移为纯 UIKit `UITableView`，彻底清零评论页 `UIHostingController`。\n  - 引入纯数学确定性算高、Store 增量复用、提前无感预加载分页、单订阅点赞分发、签名跳过冗余重配、头像与九宫格缓存键像素对齐及表情包后台预解码；统一评论弹窗顶部 `.soft` 边缘效果与全站 `gear` 设置图标。\n  - 移除纯 UIKit 迁移后残留的旧版 SwiftUI 死代码，并将 UI 测试桩全量 `#if DEBUG` 隔离出 Release 包（Build `1168`–`1169`）。\n\n---\n\n### 二、播放器交互、Clear 玻璃控件与多端体验升级\n\n- **长按锁定倍速隐藏提醒开关**（关闭 #101，Build `1294`）：\n  - 在 **我的 → 播放设置 → 手势与播放参数** 中新增「锁定倍速时隐藏倍速提醒」开关（默认关闭，纳入设置备份与搜索目录）。\n  - 开启后仅在锁定倍速态（`.locked`）隐藏顶部常驻倍速胶囊，长按加速拖动与恢复提示保持显示；支持再次长按松手或手动切换倍速干净退出锁定态。\n- **Clear 玻璃控件与全屏状态胶囊统一**（Build `1303`–`1304`）：\n  - 播放器操作按钮统一采用 Clear 交互玻璃，移除额外暗底与 UIKit 黑色着色，并按可见轮廓校准暂停、发弹幕、齿轮和全屏图标视觉尺寸。\n  - 全屏时间与电量恢复共用非交互 Clear 胶囊（左右各 12 pt，与标题等高，无额外黑色衬底），投屏按钮保持独立。\n- **底部 Tab 与边缘模糊定制**（Build `1132`–`1135`）：\n  - 底部 Tab 默认仅显示图标并放大至 25pt / 31×28pt，新增「显示底部 Tab 文字」开关。\n  - 新增底部边缘模糊控制（默认关闭，开启使用 Soft，并支持实验性三档切换）。\n- **iPad 适配与播放页手势优化**（Build `1128`、`1131`、`1136`、`1282`）：\n  - 修复 iPad 网格列数设置在横屏、mini、分屏窗口及跨 Tab 刷新时的失效问题（Build `1128`）。\n  - 统一 iPad 横屏双栏「发弹幕」按钮至右下角浮岛栏，保留「标题在上 → 头像与操作行在下」布局（#100，Build `1131`）。\n  - 默认打开评论页时支持左滑切简介、右滑触发 iOS 原生全局返回（Build `1136`）。\n  - 修复合集手动选集后相关推荐列表停留在骨架屏的问题（摘取 PR #102，感谢 @829304，Build `1282`）。\n\n---\n\n### 三、状态隔离、并发治理与稳定性加固\n\n- **细粒度 Observation 与视图更新期告警清零**（Build `1283`–`1285`、`1298`–`1299`）：\n  - 将 `LibraryStore`（241 个 `cc.bili.*` 持久化键、119 个属性）迁移至 `@Observable` 域状态并按域拆为 8 个文件，清零粗粒度绑定；CDN 测速快照与临时避让字典支持独立观察刷新。\n  - 将全部 13 处闭包型 `@Entry` 封装为 `Equatable` 句柄，分离根路由注册表归属以避免回调保留环。\n  - 彻底清零实跑捕获的 35 条 `[SwiftUI] Publishing changes from within view updates` 运行时警告。\n- **播放器时序、画中画与生命周期修复**（Build `1263`–`1297`、`1301`）：\n  - 在重新绑定、退出和重复出现时失效旧激活回调并在执行前复查条件。\n  - 统一 SwiftUI 与 UIKit 画中画延迟设置，丢弃被覆盖或已卸载页面的陈旧更新。\n  - 详情页拆除时按预热 ID 延后清理共享旋转状态；后台音频会话失效或停用时递增代次，隔离迟到的激活状态回写。\n- **网络、缓存、HLS 与弹幕可靠性提升**（Build `1180`–`1281`）：\n  - 评论分页严格沿用发行游标的通道（gRPC 失败不混用 Web）；首屏与缓存记录身份/凭据版本，游客回退保持匿名。\n  - 响应缓存清理引入 `BiliAPIResponseCacheEpoch` 代次隔离，内存警告与系统压力下安全释放内存响应、解码对象与静态缓存并保留磁盘 SWR；统一磁盘淘汰时间基准与目录清理自愈。\n  - 加固 HLS 本地代理与流式分片请求的取消、归属与 delivered-byte 记账；修复弹幕字形 LRU 循环引用并支持排队取消与并发名额移交；完善 SponsorBlock 重试/去重与 CDN 测速排序/取消。\n  - 每日必看隔离账号切换与刷新偏好编辑；游客空间请求隔离账号凭据；直播弹幕心跳序列化与幂等关闭。\n- **模块化拆分与 Swift 6 并发清零**（Build `1170`–`1177`、`1286`–`1293`）：\n  - 全仓生产代码 `NSLock` 清零并收敛至 `OSAllocatedUnfairLock<State>` + `Sendable`；服务层手写 `JSONSerialization` 迁移为容错 `Codable`；全仓 `bili/Sources` 非弃用 Swift 6 并发隔离告警归零。\n  - 完成十轮无损拆分与重复代码合并，覆盖 `PlayerStateViewModel`、`BiliModels`、`PerformanceServices` / `VideoPreloadCenter`、`AVPlayerHLSBridgeEngine`、`PlayerRenderingEngine`、`HomeFeedNativeCollectionViewCells`、`VideoDetailSwiftUIContainer`、`VideoDetailShellContentView`、`PortraitFeedViews`、`AccountLibraryManagement` 等核心模块；生产 Swift 文件中 `≥ 2,000` 行大文件由 7 个降至 **0 个**。\n\n---\n\n### 四、验证情况说明\n\n- **单元测试（`iPhone Duo`，iOS 27.1）**：Build `1301` 全量 `biliTests` **2,444 项执行（2,443 通过、1 项 iPad 专用跳过、0 失败、0 运行时告警）**；Build `1303` 播放器控件 5 个相关测试类 **189 项通过**。\n- **构建校验**：Build `1305` 通用 iOS 模拟器 arm64 Debug 与 Release 未签名真机 IPA 构建通过。\n- **待真机验收**：真机 `RCe2027` 此前已安装至 Build `1303`；Build `1304` 全屏时间/电量 Clear 胶囊观感及 Build `1305` 正式包待真机安装验收。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`c64f5d25`（`main` 分支，标签 `v2.3`）\n- **应用版本**：`2.3`（Build `1305`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`25.70 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`60b910497b24b0b9c64dfa55663e475656891d007b2841ca8ada8216b93d858c`\n- **源码归档包**（`cilicili-v2.3-source.zip`，`20.30 MiB`）\n  - SHA-256：`af54418003f30c01d2b43655fe9c2294f1de2205317990fcbe6b4c249eee5e30`\n",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
-          "size": 26951462
+          "version": "v2.3.1",
+          "date": "2026-12-27T19:19:03Z",
+          "localizedDescription": "## v2.3.1 更新说明（Build 1324）\n\n本版本在 `v2.3`（Build `1305`）基础上累计合入 Build `1306`–`1324`（共 `35` 次提交），带来 **播放页联合投稿 UP 主展示与独立关注**、**站内转发到动态与删除自己动态**、**全局视频播放模式与返回应用自动续播**、**原生下拉刷新灵敏度**、**视频播放页视觉与间距精修**，以及 **PR #106 点播加载优化** 与 **PR #108 横屏画面对齐修复**。\n\n---\n\n### 一、播放页联合投稿 UP 主与多端自适应布局（Build `1318`–`1319`, `1323`）\n- **普通视频页 & 竖屏播放页统一支持联合投稿**：解析 `staff` 成员列表并批量拉取全员关注状态，支持按 `mid` 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n- **视觉与交互**：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（`UP主 / 参演 / 后期 / 摄影` 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。\n- **iPhone Duo / iPad 适配（Build `1323`）**：修复 Duo 外屏右侧竖栏安全区导致的联合投稿行裁切问题，使其真正贯穿屏幕；Duo 内屏横屏 / iPad 横屏播放联合投稿视频时，联合投稿 UP 主行与点赞/投币/收藏/转发/更多按钮分两行展示（单 UP 视频维持单行宽屏布局）。\n\n### 二、站内转发到动态与删除自己动态（Build `1309`–`1313`）\n- **全站转发入口**：视频详情页操作栏升级为 5 枚圆形按钮（点赞 · 投币 · 收藏 · 转发 · 更多），动态列表与动态详情页（左上角顶部工具栏）全面支持站内转发动态与视频，支持 233 字配文、二次转发引用、表情选择与「同时评论」。\n- **浮动玻璃转发弹窗**：高度与交互样式对齐评论弹窗，顶部与操作按钮保持中性玻璃样式，视频详情页自动避让播放区不遮挡画面。\n- **删除自己的动态**：在动态详情页右上角 `···` 更多菜单内新增「删除动态」（仅本人动态可见，含二次确认），删除后实时同步移除动态流与个人空间列表并刷新缓存。\n\n### 三、全局视频播放模式与返回应用自动续播（Build `1314`–`1316`）\n- **全局视频播放模式**：「首页视频播放模式」升级为全局「视频播放模式」（经典 / 自动 / 竖屏），统一生效于首页、动态、搜索、UP 主空间、历史、收藏、稍后再看、相关推荐与深链入口。\n- **返回应用自动继续播放**：在 `我的 → 播放设置` 新增开关（默认关闭，纳入设置备份与搜索）；在未开启后台播放且未开启应用外画中画的情况下，播放中离开应用后返回前台可原地平滑继续播放。\n- **竖屏恢复画面对齐**：修复开启返回应用续播后，竖屏模式播放横屏视频切回前台时的画面垂直位移与双影叠化问题。\n\n### 四、原生下拉刷新灵敏度与播放页 UI 精修（Build `1306`–`1308`, `1317`, `1320`–`1321`）\n- **原生下拉刷新灵敏度**：在设置中新增「下拉刷新灵敏度」（系统默认 / 灵敏 `80pt` / 极敏 `64pt`），保留 100% 系统原生刷新控件样式，并在 `scrollViewWillEndDragging` 交由 UIKit 原生弹簧接管，消除非默认档位下拉及松手跳动。\n- **视频播放页 UI 与无障碍精修**：校准樱花粉亮/深色文本与按钮对比度至 WCAG AA；暂停折叠迷你条热区升至 `44×44 pt`；播放器底部进度条静息收细 `4pt`、拖动弹簧膨胀 `10pt` 并强化底缘暗晕；平衡详情页元数据 / 创作者 / 操作行 / 合集卡片四段视觉节奏。\n\n### 五、点播加载恢复与横屏画面对齐（PR #106 & PR #108，Build `1322`）\n- **点播索引恢复与拖动预热（PR #106）**：修复 SIDX 前置 box 偏移计算，为异常 SIDX 增加有界补读与校验，音视频轨道独立复用拖动预热。\n- **横屏画面对齐（PR #108）**：横屏旋转及系统全屏转场结束后按导航容器最终边界对齐视频图层，并在横屏稳定后响应迟到尺寸变化。\n\n---\n\n### 六、验证与产物校验信息\n- **自动化测试（`iPhone Duo`，iOS 27.1）**：合入与修复期间已先后通过联合投稿与操作栏回归（12/12）、PR #106/#108 播放与全屏旋转回归（37/37）、原生下拉刷新灵敏度回归（5/5）及全局播放模式与竖屏恢复回归（70/70）。\n- **对应提交**：`c30b6f96`（`main` 分支，标签 `v2.3.1`）\n- **应用版本**：`2.3.1`（Build `1324`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`26.07 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`eb728af48dd163c93280f192c9cba7cca1a49d3766bd757c653a6f39e81a78b5`\n- **源码归档包**（`cilicili-v2.3.1-source.zip`，`20.36 MiB`）\n  - SHA-256：`7d097d0bb2822af27d58173b952119c04cd4a1a916f13176e338ac9cfbbf02fe`\n",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+          "size": 27333358
         }
       ]
     },
@@ -361,21 +361,21 @@
       "name": "酷安 lite",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
-      "version": "v1.51.3",
-      "versionDate": "2026-12-24T06:16:57Z",
-      "versionDescription": "## v1.51.3\r\n\r\n比较范围：`v1.51.2 → v1.51.3`\r\n\r\n### 优化\r\n- **独立 Web 来源拦截提示**：拦截非 HTTPS 或非本机地址（`localhost` / `127.0.0.1`）来源的请求时返回更明确的错误提示，并对拦截告警日志增加脱敏与限频处理。\r\n\r\n### 修复\r\n- **图文动态与回答的分享链接卡片**：修复图文动态和问答回答中分享链接卡片不显示的问题，支持按原文顺序渲染内嵌图片与分享链接卡片，在详情页及展开全文后均可完整展示多条分享链接。\r\n- **收藏夹搜索结果误跳问题页**：修复普通动态因残留 `fid` 或 `0` 等占位 ID 被误判为提问、导致点击后误跳转到不存在的问题页的问题，并避免带包名的动态被误归类为应用。\r\n- **通知摘要污染浏览历史**：修复通知页自动加载动态摘要时触发历史记录写入，导致未打开的旧帖重新进入浏览历史的问题。\r\n- **macOS 通知弹框**：预先绑定应用 Bundle ID，消除 macOS 首次发送系统通知时弹出 “Where is use_default?” 应用选择框的问题（#97）。",
+      "version": "v1.52.0-beta.1",
+      "versionDate": "2026-12-28T02:13:27Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版更新日志\r\n\r\n范围：`v1.51.3 → HEAD（f8959e0）`\r\n\r\n### 新增\r\n\r\n- **更新包下载线路与加速代理配置**：在「启动与行为设置」中新增「下载线路」（自动 / 加速代理优先 / 仅 GitHub 直连）与「加速代理」选项，内置多个常用 GitHub 加速节点并支持配置自定义 HTTPS 加速代理地址；下载更新包时支持按线路顺序自动回退并在切换节点时重置进度，同时校验跳转域名、响应类型与安装包文件头，避免异常代理返回错误页面。\r\n- **本地 MCP 离线降级 stdio 桥接脚本**：新增零依赖桥接脚本 `scripts/coolapk-mcp-stdio.mjs`（需 Node.js >= 22），供 Claude Code、Codex、Cursor 等 AI 客户端接入本机 MCP；调用时自动读取本机 `agent-bridge.json`（端口回退或轮换 token 无需修改客户端配置），在桌面端未运行或未开启 MCP 时正常完成握手并返回空工具列表，避免客户端启动阶段报错，并同步更新了接入与默认端口文档说明。\r\n\r\n### 优化\r\n\r\n- **桌面端看图顶部工具栏布局**：在带自定义窗口控制栏的桌面端窗口中，将退出看图按钮移至左上角显示为「返回」，避免与右上角关闭窗口按钮相邻导致误关软件；同时优化拖拽区与操作按钮排布，窄窗下图片操作按钮居中换行展示。\r\n\r\n### 修复\r\n\r\n- **登录窗口被酷安 567 安全策略拦截**：修复授权登录窗直接访问登录页缺少酷安域来源（Referer）而触发 567 拦截的问题，改为先经酷安主站跳板页再跳转至登录页，并避免在跳板页误判旧会话导致跳过切换账号流程。\r\n- **评论相对时间停滞与缓存覆盖**：修复评论区在页面保活或切回前台后相对时间不随时间更新，以及详情缓存中的旧时间文案、点赞数、回复数等数据覆盖最新评论列表的问题；同时修复无年份月日文本被误解析为异常时间戳的情况。\r\n- **安卓端话题页发布按钮与虚拟导航栏重合**：修复安卓端话题页右下角悬浮发布按钮及其收起偏移未按应用底部安全区计算，导致与系统虚拟导航栏重叠的问题。",
       "localizedDescription": "酷安桌面版轻量客户端。",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0-beta.1/coolapk-v1.52.0-beta.1-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG",
       "tintColor": "#000000",
-      "size": 9390782,
+      "size": 9400927,
       "versions": [
         {
-          "version": "v1.51.3",
-          "date": "2026-12-24T06:16:57Z",
-          "localizedDescription": "## v1.51.3\r\n\r\n比较范围：`v1.51.2 → v1.51.3`\r\n\r\n### 优化\r\n- **独立 Web 来源拦截提示**：拦截非 HTTPS 或非本机地址（`localhost` / `127.0.0.1`）来源的请求时返回更明确的错误提示，并对拦截告警日志增加脱敏与限频处理。\r\n\r\n### 修复\r\n- **图文动态与回答的分享链接卡片**：修复图文动态和问答回答中分享链接卡片不显示的问题，支持按原文顺序渲染内嵌图片与分享链接卡片，在详情页及展开全文后均可完整展示多条分享链接。\r\n- **收藏夹搜索结果误跳问题页**：修复普通动态因残留 `fid` 或 `0` 等占位 ID 被误判为提问、导致点击后误跳转到不存在的问题页的问题，并避免带包名的动态被误归类为应用。\r\n- **通知摘要污染浏览历史**：修复通知页自动加载动态摘要时触发历史记录写入，导致未打开的旧帖重新进入浏览历史的问题。\r\n- **macOS 通知弹框**：预先绑定应用 Bundle ID，消除 macOS 首次发送系统通知时弹出 “Where is use_default?” 应用选择框的问题（#97）。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
-          "size": 9390782
+          "version": "v1.52.0-beta.1",
+          "date": "2026-12-28T02:13:27Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版更新日志\r\n\r\n范围：`v1.51.3 → HEAD（f8959e0）`\r\n\r\n### 新增\r\n\r\n- **更新包下载线路与加速代理配置**：在「启动与行为设置」中新增「下载线路」（自动 / 加速代理优先 / 仅 GitHub 直连）与「加速代理」选项，内置多个常用 GitHub 加速节点并支持配置自定义 HTTPS 加速代理地址；下载更新包时支持按线路顺序自动回退并在切换节点时重置进度，同时校验跳转域名、响应类型与安装包文件头，避免异常代理返回错误页面。\r\n- **本地 MCP 离线降级 stdio 桥接脚本**：新增零依赖桥接脚本 `scripts/coolapk-mcp-stdio.mjs`（需 Node.js >= 22），供 Claude Code、Codex、Cursor 等 AI 客户端接入本机 MCP；调用时自动读取本机 `agent-bridge.json`（端口回退或轮换 token 无需修改客户端配置），在桌面端未运行或未开启 MCP 时正常完成握手并返回空工具列表，避免客户端启动阶段报错，并同步更新了接入与默认端口文档说明。\r\n\r\n### 优化\r\n\r\n- **桌面端看图顶部工具栏布局**：在带自定义窗口控制栏的桌面端窗口中，将退出看图按钮移至左上角显示为「返回」，避免与右上角关闭窗口按钮相邻导致误关软件；同时优化拖拽区与操作按钮排布，窄窗下图片操作按钮居中换行展示。\r\n\r\n### 修复\r\n\r\n- **登录窗口被酷安 567 安全策略拦截**：修复授权登录窗直接访问登录页缺少酷安域来源（Referer）而触发 567 拦截的问题，改为先经酷安主站跳板页再跳转至登录页，并避免在跳板页误判旧会话导致跳过切换账号流程。\r\n- **评论相对时间停滞与缓存覆盖**：修复评论区在页面保活或切回前台后相对时间不随时间更新，以及详情缓存中的旧时间文案、点赞数、回复数等数据覆盖最新评论列表的问题；同时修复无年份月日文本被误解析为异常时间戳的情况。\r\n- **安卓端话题页发布按钮与虚拟导航栏重合**：修复安卓端话题页右下角悬浮发布按钮及其收起偏移未按应用底部安全区计算，导致与系统虚拟导航栏重叠的问题。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0-beta.1/coolapk-v1.52.0-beta.1-ios-arm64-unsigned.ipa",
+          "size": 9400927
         }
       ]
     },
@@ -474,18 +474,18 @@
       "localizedDescription": "App：iOS 应用下载、管理与解密工具。",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png",
       "tintColor": "#000000",
-      "version": "3.3.4",
-      "versionDate": "2026-12-26T09:57:05Z",
-      "versionDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-      "size": 70370411,
+      "version": "3.3.5",
+      "versionDate": "2026-12-28T04:15:36Z",
+      "versionDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />\r\n",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
+      "size": 69128217,
       "versions": [
         {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:57:05Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411
+          "version": "3.3.5",
+          "date": "2026-12-28T04:15:36Z",
+          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />\r\n",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
+          "size": 69128217
         }
       ]
     },
