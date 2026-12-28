@@ -705,6 +705,28 @@
           "size": 105907762
         }
       ]
+    },
+    {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "developerName": "huami1314",
+      "version": "1.1.1",
+      "versionDate": "2026-12-28T07:18:00Z",
+      "versionDescription": "Awe 1.1.1 更新：新增横屏视频横屏全屏与弹幕、顶部频道栏和手势引导；长按画面轮盘支持清晰度、听抖音、保存及不感兴趣；新增画中画自动续播、自动连播、推荐来源切换和非 +86 手机号登录；优化弹幕位置、直播卡片比例与播放性能，并修复更新页空白、LCSign 安装、弹幕行数、直播按钮连点及横屏居中问题。",
+      "localizedDescription": "Awe 是一款适配 iPhone Duo 与普通 iPhone 的第三方抖音客户端，支持推荐、关注、同城及直播视频流，弹幕、倍速、清晰度、画中画、听抖音、评论互动、私信等功能。项目标注 iOS 26+。",
+      "downloadURL": "https://github.com/huami1314/Awe/releases/download/1.1.1/Awe_1.1.1.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Awe.png",
+      "tintColor": "#000000",
+      "size": 7900000,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-28T07:18:00Z",
+          "localizedDescription": "Awe 1.1.1 更新：新增横屏视频横屏全屏与弹幕、顶部频道栏和手势引导；长按画面轮盘支持清晰度、听抖音、保存及不感兴趣；新增画中画自动续播、自动连播、推荐来源切换和非 +86 手机号登录；优化弹幕位置、直播卡片比例与播放性能，并修复更新页空白、LCSign 安装、弹幕行数、直播按钮连点及横屏居中问题。",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/1.1.1/Awe_1.1.1.ipa",
+          "size": 7900000
+        }
+      ]
     }
   ]
 }
