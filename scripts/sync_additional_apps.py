@@ -48,6 +48,7 @@ ADDITIONAL_APPS = [
     {"name":"App","repo":"pxx917144686/APP","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png","description":"App：iOS 应用下载、管理与解密工具。","bundle":"com.pxx917144686.App"},
     {"name":"Unbound","repo":"marioparaschiv/unbound","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Unbound.PNG","description":"Unbound 是一款面向移动端 Discord 的客户端修改工具，可为官方 Discord 应用安装插件、主题、字体和图标包。","bundle":"app.unbound.ios"},
     {"name":"Awe","repo":"huami1314/Awe","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Awe.png","description":"Awe 是一款适配 iPhone Duo 与普通 iPhone 的第三方抖音客户端，支持视频流、弹幕、倍速、画中画及互动功能。","bundle":"com.huami.awe"},
+    {"name":"PixAP","repo":"Duke486/PixAP","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/PixAP.PNG","description":"PixAP 是专为 Apple 设备设计的原生 Pixiv 第三方客户端，支持插画、漫画、动图与小说浏览，并提供离线查看、AI 翻译、内容过滤与本地统计等功能。","bundle":"com.duke486.pixez.ipad"},
 ]
 
 def request_json(url, attempts=4):
