@@ -47,6 +47,7 @@ ADDITIONAL_APPS = [
     {"name":"Cloudn","repo":"mengangs/Cloudn","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/cloudn.PNG","description":"Cloudn：网盘分享、短视频与网页视频解析、预览和高速下载工具。","bundle":"com.mengangs.Cloudn"},
     {"name":"App","repo":"pxx917144686/APP","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png","description":"App：iOS 应用下载、管理与解密工具。","bundle":"com.pxx917144686.App"},
     {"name":"Unbound","repo":"marioparaschiv/unbound","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Unbound.PNG","description":"Unbound 是一款面向移动端 Discord 的客户端修改工具，可为官方 Discord 应用安装插件、主题、字体和图标包。","bundle":"app.unbound.ios"},
+    {"name":"Awe","repo":"huami1314/Awe","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Awe.png","description":"Awe 是一款适配 iPhone Duo 与普通 iPhone 的第三方抖音客户端，支持视频流、弹幕、倍速、画中画及互动功能。","bundle":"com.huami.awe"},
 ]
 
 def request_json(url, attempts=4):
