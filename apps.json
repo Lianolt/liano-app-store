@@ -734,7 +734,7 @@
       "developerName": "Duke486",
       "version": "v3.0.3",
       "versionDate": "2026-12-27T13:09:17Z",
-      "versionDescription": "移动端：大图分享改为单点直达，评论区可点头像进入画师主页，订阅清单支持拖拽排序，清空历史增加确认。原生 macOS：新增快捷键导航、卡片右键菜单与 ⌘+点击新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。修复与优化：改进双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。",
+      "versionDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.\n",
       "localizedDescription": "PixAP 是专为 Apple 设备设计的原生 Pixiv 第三方客户端，支持插画、漫画、动图与小说浏览，并提供离线查看、AI 翻译、内容过滤与本地统计等功能。需要 iOS / iPadOS 26.0 或更高版本。",
       "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/PixAP.PNG",
@@ -744,7 +744,7 @@
         {
           "version": "v3.0.3",
           "date": "2026-12-27T13:09:17Z",
-          "localizedDescription": "移动端：大图分享改为单点直达，评论区可点头像进入画师主页，订阅清单支持拖拽排序，清空历史增加确认。原生 macOS：新增快捷键导航、卡片右键菜单与 ⌘+点击新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。修复与优化：改进双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。",
+          "localizedDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.\n",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
           "size": 31751580
         }
