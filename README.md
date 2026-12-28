@@ -15,7 +15,7 @@
 
 ## 当前收录软件
 
-软件源收集了ios各个主流应用的第三方app（如第三方pixiv），目前共收录 **33 款应用**（以 `apps.json` 当前内容为准）：
+软件源收集了ios各个主流应用的第三方app（如第三方pixiv），目前共收录 **34 款应用**（以 `apps.json` 当前内容为准）：
 
 1. PiliPlus
 2. Feather
@@ -50,6 +50,7 @@
 31. GitVault
 32. Unbound
 33. Awe
+34. PixAP
 
 ## 自动更新
 
