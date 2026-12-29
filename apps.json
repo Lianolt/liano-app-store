@@ -749,6 +749,28 @@
           "size": 31751580
         }
       ]
+    },
+    {
+      "name": "文析助手",
+      "bundleIdentifier": "com.asterlink.app",
+      "developerName": "z7786",
+      "version": "v2.6.0+260",
+      "versionDate": "2026-12-05T09:08:01Z",
+      "versionDescription": "- 播放器保留双指缩放，新增字幕文字颜色设置，同目录下一集可延续手动音轨和内嵌字幕选择。\n- WebDAV 上传成功后清理 Android 文件选择器缓存；FTP、SMB 支持文件浏览、上传、下载和分类备份恢复。\n- 收藏恢复后显示内容和分类；整文件夹下载显示整体进度并保留分组。\n- 夸克账号下载优先使用快传，优化夸克与 UC 下载受限提示、推荐资源预览和搜索解析体验。\n- 优化播放器横竖屏切换、下载管理布局，并修复文件夹上传、跨盘传输和 Android 局域网传输兼容问题。\n\n此版本包含 iOS ARM64 未签名 IPA，安装前需要自行签名。",
+      "localizedDescription": "文析助手（AsterLink）是一款跨平台网盘解析与管理工具，支持多家主流网盘的分享链接解析、资源搜索、文件管理、上传下载、在线播放及局域网互传。支持 iOS / iPadOS 13.0+；当前 Release 提供 ARM64 未签名 IPA，需自行签名安装。",
+      "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WenXi.png",
+      "tintColor": "#000000",
+      "size": 40347377,
+      "versions": [
+        {
+          "version": "v2.6.0+260",
+          "date": "2026-12-05T09:08:01Z",
+          "localizedDescription": "- 播放器保留双指缩放，新增字幕文字颜色设置，同目录下一集可延续手动音轨和内嵌字幕选择。\n- WebDAV 上传成功后清理 Android 文件选择器缓存；FTP、SMB 支持文件浏览、上传、下载和分类备份恢复。\n- 收藏恢复后显示内容和分类；整文件夹下载显示整体进度并保留分组。\n- 夸克账号下载优先使用快传，优化夸克与 UC 下载受限提示、推荐资源预览和搜索解析体验。\n- 优化播放器横竖屏切换、下载管理布局，并修复文件夹上传、跨盘传输和 Android 局域网传输兼容问题。\n\n此版本包含 iOS ARM64 未签名 IPA，安装前需要自行签名。",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
+          "size": 40347377
+        }
+      ]
     }
   ]
 }
