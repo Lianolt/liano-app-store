@@ -119,21 +119,21 @@
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
-      "version": "v1.4.15",
-      "versionDate": "2026-10-10T06:07:37Z",
-      "versionDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123`\n\nCI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.\n",
+      "version": "v1.5.0",
+      "versionDate": "2026-12-28T22:01:14Z",
+      "versionDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.4.15...v1.5.0)\n",
       "localizedDescription": "TiebaPure 是原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/TiebaPure.jpg",
       "tintColor": "#000000",
-      "size": 9347637,
+      "size": 9640960,
       "versions": [
         {
-          "version": "v1.4.15",
-          "date": "2026-10-10T06:07:37Z",
-          "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123`\n\nCI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.\n",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "size": 9347637
+          "version": "v1.5.0",
+          "date": "2026-12-28T22:01:14Z",
+          "localizedDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.4.15...v1.5.0)\n",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+          "size": 9640960
         }
       ]
     },
@@ -361,21 +361,21 @@
       "name": "酷安 lite",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
-      "version": "v1.52.0-beta.1",
-      "versionDate": "2026-12-28T02:13:27Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版更新日志\r\n\r\n范围：`v1.51.3 → HEAD（f8959e0）`\r\n\r\n### 新增\r\n\r\n- **更新包下载线路与加速代理配置**：在「启动与行为设置」中新增「下载线路」（自动 / 加速代理优先 / 仅 GitHub 直连）与「加速代理」选项，内置多个常用 GitHub 加速节点并支持配置自定义 HTTPS 加速代理地址；下载更新包时支持按线路顺序自动回退并在切换节点时重置进度，同时校验跳转域名、响应类型与安装包文件头，避免异常代理返回错误页面。\r\n- **本地 MCP 离线降级 stdio 桥接脚本**：新增零依赖桥接脚本 `scripts/coolapk-mcp-stdio.mjs`（需 Node.js >= 22），供 Claude Code、Codex、Cursor 等 AI 客户端接入本机 MCP；调用时自动读取本机 `agent-bridge.json`（端口回退或轮换 token 无需修改客户端配置），在桌面端未运行或未开启 MCP 时正常完成握手并返回空工具列表，避免客户端启动阶段报错，并同步更新了接入与默认端口文档说明。\r\n\r\n### 优化\r\n\r\n- **桌面端看图顶部工具栏布局**：在带自定义窗口控制栏的桌面端窗口中，将退出看图按钮移至左上角显示为「返回」，避免与右上角关闭窗口按钮相邻导致误关软件；同时优化拖拽区与操作按钮排布，窄窗下图片操作按钮居中换行展示。\r\n\r\n### 修复\r\n\r\n- **登录窗口被酷安 567 安全策略拦截**：修复授权登录窗直接访问登录页缺少酷安域来源（Referer）而触发 567 拦截的问题，改为先经酷安主站跳板页再跳转至登录页，并避免在跳板页误判旧会话导致跳过切换账号流程。\r\n- **评论相对时间停滞与缓存覆盖**：修复评论区在页面保活或切回前台后相对时间不随时间更新，以及详情缓存中的旧时间文案、点赞数、回复数等数据覆盖最新评论列表的问题；同时修复无年份月日文本被误解析为异常时间戳的情况。\r\n- **安卓端话题页发布按钮与虚拟导航栏重合**：修复安卓端话题页右下角悬浮发布按钮及其收起偏移未按应用底部安全区计算，导致与系统虚拟导航栏重叠的问题。",
+      "version": "v1.52.0",
+      "versionDate": "2026-12-29T01:39:34Z",
+      "versionDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安主站跳板页再跳转登录页。\r\n- **评论相对时间停滞与旧缓存覆盖**：修复评论相对时间被详情缓存中的旧文案覆盖冻结、以及页面保活期间长期不更新的问题，改为优先按精确时间戳动态计算并定期刷新，同时避免旧缓存覆盖最新点赞与回复数据。\r\n- **安卓话题页发布按钮遮挡**：修复安卓端话题页右下角发布按钮与系统底部虚拟导航栏重合的问题。",
       "localizedDescription": "酷安桌面版轻量客户端。",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0-beta.1/coolapk-v1.52.0-beta.1-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG",
       "tintColor": "#000000",
-      "size": 9400927,
+      "size": 9403058,
       "versions": [
         {
-          "version": "v1.52.0-beta.1",
-          "date": "2026-12-28T02:13:27Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版更新日志\r\n\r\n范围：`v1.51.3 → HEAD（f8959e0）`\r\n\r\n### 新增\r\n\r\n- **更新包下载线路与加速代理配置**：在「启动与行为设置」中新增「下载线路」（自动 / 加速代理优先 / 仅 GitHub 直连）与「加速代理」选项，内置多个常用 GitHub 加速节点并支持配置自定义 HTTPS 加速代理地址；下载更新包时支持按线路顺序自动回退并在切换节点时重置进度，同时校验跳转域名、响应类型与安装包文件头，避免异常代理返回错误页面。\r\n- **本地 MCP 离线降级 stdio 桥接脚本**：新增零依赖桥接脚本 `scripts/coolapk-mcp-stdio.mjs`（需 Node.js >= 22），供 Claude Code、Codex、Cursor 等 AI 客户端接入本机 MCP；调用时自动读取本机 `agent-bridge.json`（端口回退或轮换 token 无需修改客户端配置），在桌面端未运行或未开启 MCP 时正常完成握手并返回空工具列表，避免客户端启动阶段报错，并同步更新了接入与默认端口文档说明。\r\n\r\n### 优化\r\n\r\n- **桌面端看图顶部工具栏布局**：在带自定义窗口控制栏的桌面端窗口中，将退出看图按钮移至左上角显示为「返回」，避免与右上角关闭窗口按钮相邻导致误关软件；同时优化拖拽区与操作按钮排布，窄窗下图片操作按钮居中换行展示。\r\n\r\n### 修复\r\n\r\n- **登录窗口被酷安 567 安全策略拦截**：修复授权登录窗直接访问登录页缺少酷安域来源（Referer）而触发 567 拦截的问题，改为先经酷安主站跳板页再跳转至登录页，并避免在跳板页误判旧会话导致跳过切换账号流程。\r\n- **评论相对时间停滞与缓存覆盖**：修复评论区在页面保活或切回前台后相对时间不随时间更新，以及详情缓存中的旧时间文案、点赞数、回复数等数据覆盖最新评论列表的问题；同时修复无年份月日文本被误解析为异常时间戳的情况。\r\n- **安卓端话题页发布按钮与虚拟导航栏重合**：修复安卓端话题页右下角悬浮发布按钮及其收起偏移未按应用底部安全区计算，导致与系统虚拟导航栏重叠的问题。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0-beta.1/coolapk-v1.52.0-beta.1-ios-arm64-unsigned.ipa",
-          "size": 9400927
+          "version": "v1.52.0",
+          "date": "2026-12-29T01:39:34Z",
+          "localizedDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安主站跳板页再跳转登录页。\r\n- **评论相对时间停滞与旧缓存覆盖**：修复评论相对时间被详情缓存中的旧文案覆盖冻结、以及页面保活期间长期不更新的问题，改为优先按精确时间戳动态计算并定期刷新，同时避免旧缓存覆盖最新点赞与回复数据。\r\n- **安卓话题页发布按钮遮挡**：修复安卓端话题页右下角发布按钮与系统底部虚拟导航栏重合的问题。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
+          "size": 9403058
         }
       ]
     },
