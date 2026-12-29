@@ -361,21 +361,21 @@
       "name": "酷安 lite",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
-      "version": "v1.52.0",
-      "versionDate": "2026-12-29T01:39:34Z",
-      "versionDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安主站跳板页再跳转登录页。\r\n- **评论相对时间停滞与旧缓存覆盖**：修复评论相对时间被详情缓存中的旧文案覆盖冻结、以及页面保活期间长期不更新的问题，改为优先按精确时间戳动态计算并定期刷新，同时避免旧缓存覆盖最新点赞与回复数据。\r\n- **安卓话题页发布按钮遮挡**：修复安卓端话题页右下角发布按钮与系统底部虚拟导航栏重合的问题。",
+      "version": "v1.53.0-beta.1",
+      "versionDate": "2026-12-29T10:27:02Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n测试版本 v1.53.0-beta.1\n\n源码提交：d5a02bc22e43ed3f5e8855a021d749dfff8a7f8e\n\n构建记录：https://github.com/coolapk-desktop/coolapk-desktop/actions/runs/52482157137\n\n开启「实验性功能」，将更新渠道切换为「测试版」即可接收更新。\n\niOS 提供未签名 IPA，需要自行签名安装。\n",
       "localizedDescription": "酷安桌面版轻量客户端。",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.1/coolapk-v1.53.0-beta.1-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG",
       "tintColor": "#000000",
-      "size": 9403058,
+      "size": 9423715,
       "versions": [
         {
-          "version": "v1.52.0",
-          "date": "2026-12-29T01:39:34Z",
-          "localizedDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安主站跳板页再跳转登录页。\r\n- **评论相对时间停滞与旧缓存覆盖**：修复评论相对时间被详情缓存中的旧文案覆盖冻结、以及页面保活期间长期不更新的问题，改为优先按精确时间戳动态计算并定期刷新，同时避免旧缓存覆盖最新点赞与回复数据。\r\n- **安卓话题页发布按钮遮挡**：修复安卓端话题页右下角发布按钮与系统底部虚拟导航栏重合的问题。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
-          "size": 9403058
+          "version": "v1.53.0-beta.1",
+          "date": "2026-12-29T10:27:02Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n测试版本 v1.53.0-beta.1\n\n源码提交：d5a02bc22e43ed3f5e8855a021d749dfff8a7f8e\n\n构建记录：https://github.com/coolapk-desktop/coolapk-desktop/actions/runs/52482157137\n\n开启「实验性功能」，将更新渠道切换为「测试版」即可接收更新。\n\niOS 提供未签名 IPA，需要自行签名安装。\n",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.1/coolapk-v1.53.0-beta.1-ios-arm64-unsigned.ipa",
+          "size": 9423715
         }
       ]
     },
