@@ -119,21 +119,21 @@
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
-      "version": "v1.5.0",
-      "versionDate": "2026-12-28T22:01:14Z",
-      "versionDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.4.15...v1.5.0)\n",
+      "version": "v1.5.1",
+      "versionDate": "2026-12-30T22:47:47Z",
+      "versionDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)\n",
       "localizedDescription": "TiebaPure 是原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/TiebaPure.jpg",
       "tintColor": "#000000",
-      "size": 9640960,
+      "size": 9595357,
       "versions": [
         {
-          "version": "v1.5.0",
-          "date": "2026-12-28T22:01:14Z",
-          "localizedDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.4.15...v1.5.0)\n",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-          "size": 9640960
+          "version": "v1.5.1",
+          "date": "2026-12-30T22:47:47Z",
+          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)\n",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357
         }
       ]
     },
@@ -251,21 +251,21 @@
       "name": "iBuilder",
       "bundleIdentifier": "dev.ibuilder.app",
       "developerName": "Absenti",
-      "version": "v0.2.7",
-      "versionDate": "2026-12-23T18:20:36Z",
-      "versionDescription": "> [!WARNING]\r\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\r\n\r\n**Rebuild every game once.** The engine and its shaders changed. Your saves are kept. Install over the current app, **without deleting it**: deleting it would also erase your games and saves.\r\n\r\n**New**\r\n- **Newer engine**, with more shader formats and game rules.\r\n- **Collections**: choose which game to start. Super Mario 64 runs without JIT.\r\n- **Every shader is built before the first launch** by default. For a huge game, \"Essentials\" in Settings is faster and takes far less space. A shader still missing is translated while you play, then kept.\r\n- **Exported apps**: controls editor, captures, your settings profiles, and missing shaders translated in play.\r\n- **Unpacked dump folders**, several accounts, 120 fps mode, 2x Eco frame generation.\r\n\r\n**Fixed**\r\n- Touch controls work up to the edges of the screen, and games vibrate.\r\n- A build that is cancelled or fails leaves the playable game as it was.\r\n- NAS: choose the updates and DLC, pause and resume the downloads.\r\n- More than 300 other fixes, and better texts in the nine languages.\r\n\r\n**Games exported as their own app**: rebuild, export and install them again over the old one. Saves and settings stay.\r\n\r\n**Known limits**\r\n- A control placed under the Dynamic Island does not respond: iOS keeps those touches.\r\n- Building every shader of a very large game can take hours and tens of GB.\r\n- This IPA was built on the maintainer's Mac (Xcode 27).\r\n\r\nAll the changes: #67.\r\n\r\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.\r\n",
+      "version": "v0.2.8",
+      "versionDate": "2026-12-30T17:51:55Z",
+      "versionDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**Rebuild every game once.** The engine and its shaders changed. Your saves are kept. Install over the current app, **without deleting it**: deleting it would also erase your games and saves.\n\n**New**\n- **Far shorter freezes in play**: heavy shaders are no longer compiled in the middle of a game. In Mario Kart World on an iPhone 15 Pro, the worst freeze went from 10.4 s to 1.8 s.\n- **\"Pipeline preparation\" setting** (Settings, Build): None, Base (default, quick start) or All (long the first time, smoother after). It can also run at the end of a build.\n- **More games can be built**: Street Fighter 6, Dragon's Dogma 2, Resident Evil Requiem, Dragon Quest XI S, Kingdom Come: Deliverance, SnowRunner, Darksiders Warmastered Edition, Owlboy and others. Profiles for 73 more games.\n- **Memory options for each game**, automatic by default.\n- **Fewer, clearer settings**, and play settings that apply to every game.\n- **First-launch assistant**, 2x Camera frame generation, a save checkpoint and a guide in the in-game menu.\n- **Game names in your language.** Thanks to @AnonyJcy (#65, #66).\n\n**Fixed**\n- **Hundreds of bugs fixed** in builds, graphics, saves, NAS, controls, export and the engine.\n\n**Games exported as their own app**: rebuild, export and install them again over the old one. Saves and settings stay.\n\n**Known limits**\n- Compatibility varies from game to game. Test builds of this version ran on an iPhone 15 Pro; the final build was tried in the simulator only.\n- New places in a game can still stutter the first time, above all when the device is hot.\n- A control placed under the Dynamic Island does not respond: iOS keeps those touches.\n- This IPA was built on the maintainer's Mac (Xcode 27).\n\n**License**: iBuilderNX is now under GPL-3.0-or-later. The code up to 0.2.7 stays available under MIT.\n\nAll the changes: #77.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.\n",
       "localizedDescription": "在 iPhone 上将自己拥有的 Nintendo Switch 游戏构建为原生 iOS 应用；不包含游戏、密钥或固件。",
-      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.8/iBuilder-0.2.8.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/ibuilder.png",
       "tintColor": "#000000",
-      "size": 113509728,
+      "size": 114520261,
       "versions": [
         {
-          "version": "v0.2.7",
-          "date": "2026-12-23T18:20:36Z",
-          "localizedDescription": "> [!WARNING]\r\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\r\n\r\n**Rebuild every game once.** The engine and its shaders changed. Your saves are kept. Install over the current app, **without deleting it**: deleting it would also erase your games and saves.\r\n\r\n**New**\r\n- **Newer engine**, with more shader formats and game rules.\r\n- **Collections**: choose which game to start. Super Mario 64 runs without JIT.\r\n- **Every shader is built before the first launch** by default. For a huge game, \"Essentials\" in Settings is faster and takes far less space. A shader still missing is translated while you play, then kept.\r\n- **Exported apps**: controls editor, captures, your settings profiles, and missing shaders translated in play.\r\n- **Unpacked dump folders**, several accounts, 120 fps mode, 2x Eco frame generation.\r\n\r\n**Fixed**\r\n- Touch controls work up to the edges of the screen, and games vibrate.\r\n- A build that is cancelled or fails leaves the playable game as it was.\r\n- NAS: choose the updates and DLC, pause and resume the downloads.\r\n- More than 300 other fixes, and better texts in the nine languages.\r\n\r\n**Games exported as their own app**: rebuild, export and install them again over the old one. Saves and settings stay.\r\n\r\n**Known limits**\r\n- A control placed under the Dynamic Island does not respond: iOS keeps those touches.\r\n- Building every shader of a very large game can take hours and tens of GB.\r\n- This IPA was built on the maintainer's Mac (Xcode 27).\r\n\r\nAll the changes: #67.\r\n\r\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.\r\n",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
-          "size": 113509728
+          "version": "v0.2.8",
+          "date": "2026-12-30T17:51:55Z",
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**Rebuild every game once.** The engine and its shaders changed. Your saves are kept. Install over the current app, **without deleting it**: deleting it would also erase your games and saves.\n\n**New**\n- **Far shorter freezes in play**: heavy shaders are no longer compiled in the middle of a game. In Mario Kart World on an iPhone 15 Pro, the worst freeze went from 10.4 s to 1.8 s.\n- **\"Pipeline preparation\" setting** (Settings, Build): None, Base (default, quick start) or All (long the first time, smoother after). It can also run at the end of a build.\n- **More games can be built**: Street Fighter 6, Dragon's Dogma 2, Resident Evil Requiem, Dragon Quest XI S, Kingdom Come: Deliverance, SnowRunner, Darksiders Warmastered Edition, Owlboy and others. Profiles for 73 more games.\n- **Memory options for each game**, automatic by default.\n- **Fewer, clearer settings**, and play settings that apply to every game.\n- **First-launch assistant**, 2x Camera frame generation, a save checkpoint and a guide in the in-game menu.\n- **Game names in your language.** Thanks to @AnonyJcy (#65, #66).\n\n**Fixed**\n- **Hundreds of bugs fixed** in builds, graphics, saves, NAS, controls, export and the engine.\n\n**Games exported as their own app**: rebuild, export and install them again over the old one. Saves and settings stay.\n\n**Known limits**\n- Compatibility varies from game to game. Test builds of this version ran on an iPhone 15 Pro; the final build was tried in the simulator only.\n- New places in a game can still stutter the first time, above all when the device is hot.\n- A control placed under the Dynamic Island does not respond: iOS keeps those touches.\n- This IPA was built on the maintainer's Mac (Xcode 27).\n\n**License**: iBuilderNX is now under GPL-3.0-or-later. The code up to 0.2.7 stays available under MIT.\n\nAll the changes: #77.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.\n",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.8/iBuilder-0.2.8.ipa",
+          "size": 114520261
         }
       ]
     },
@@ -361,21 +361,21 @@
       "name": "酷安 lite",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
-      "version": "v1.53.0-beta.1",
-      "versionDate": "2026-12-29T10:27:02Z",
-      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版本更新日志（v1.52.0 → HEAD（d5a02bc））\r\n\r\n### 修复\r\n\r\n- **顶栏账号与私信预览**：修复切换账号或退出登录后，未完成的私信预览与账号详情请求回包可能覆盖当前账号状态的问题。\r\n- **首页信息流**：修复首页动态分页加载时可能出现重复内容，以及部分头条子栏目刷新后动态列表被异常覆盖的问题。\r\n- **评论区楼中楼**：修复展开楼中楼并删除或隐藏子回复后再收起时，已删/已隐藏子回复重新出现且展开按钮状态不一致的问题。\r\n- **私信页面**：\r\n  - 修复拖拽分栏分割线期间切换页面离开后，拖拽光标样式与鼠标监听残留的问题。\r\n  - 修复删除正在加载历史记录的当前会话后界面停留在加载态，以及删除确认期间切换账号可能误操作的问题。\r\n  - 修复切换会话恢复已有草稿时短暂闪烁“草稿保存中”并重复写入草稿的问题。\r\n- **收藏夹页面**：\r\n  - 修复打开收藏单排序下拉菜单后点击页面空白处不会自动关闭的问题。\r\n  - 修复快速切换收藏单或账号时，关注与点赞请求回包可能串台影响新收藏单状态的问题。\r\n- **用户主页**：\r\n  - 修复未提供直接星座字段时，按出生月日推算星座偏移一个星座的问题。\r\n  - 修复用户空间信息降级获取时未同步刷新拉黑状态的问题。\r\n- **发布弹窗**：修复发布动态后短时间内重新打开发布弹窗可能被旧定时关闭误关，以及连续快速发布时成功提示残留的问题。\r\n- **应用详情页**：\r\n  - 修复应用讨论与评价加载失败后重试若结果为空，页面仍停留在错误状态而未切换为空状态的问题。\r\n  - 修复连续点击复制包名时“已复制”提示被前一次计时提前恢复的问题。\r\n  - 修复收藏状态查询偶发失败时阻断下方应用推荐加载的问题。\r\n- **数码产品页**：\r\n  - 修复图库中包含无效图片链接条目时，点击查看大图定位偏移的问题。\r\n  - 修复机主评分暂无数据时错误显示全部用户均分的问题。\r\n  - 修复快速切换或刷新产品头部信息时，较慢的旧请求覆盖当前产品信息的问题。\r\n- **话题广场**：\r\n  - 修复从话题网格进入分栏模式时，左侧子话题列表未能自动滚动定位到当前选中话题的问题。\r\n  - 修复拖拽左侧栏宽度期间切换页面离开后，拖拽光标样式与鼠标监听残留的问题。",
+      "version": "v1.53.0-beta.2",
+      "versionDate": "2026-12-31T02:06:59Z",
+      "versionDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# 测试版本更新日志（v1.52.0 → HEAD（ccb8e2a））\r\n\r\n## 新增\r\n\r\n- **动态图片备用节点与 CDN 实时统计（桌面端）**：\r\n  - 在「设置 → 网络代理」新增「动态图片备用节点」配置，支持填写 `image.coolapk.com` 对应的公网 IPv4 地址（默认关闭，启用客户端代理时自动暂停）；直连加载公开配图超过 1.5 秒未收到响应头时，自动尝试通过备用节点拉取。\r\n  - 在同一设置区域新增「CDN 实时统计」面板，实时展示本次启动后的主节点成功、触发备用、备用接管、备用请求中、备用失败、备用取消、接管平均耗时与最近接管时间。\r\n- **Agent Bridge 榜单只读接口**：新增只读 MCP 工具 `coolapk_rank` 与 HTTP 接口 `GET /v1/rank`，支持分页获取今日热门（`day`）、周榜（`week`）、月榜（`month`）、收藏榜（`favorite`）、酷安指数（`index`）与酷图榜（`picture`）。\r\n\r\n## 修复\r\n\r\n- **个人主页背景图上传**：\r\n  - 修复自定义上传个人主页背景图时误用 `cover` 桶而非 `avatar` 桶，导致保存时提示「背景图更新失败：图片不存在」的问题；同时按官方链路补齐动态回调地址、服务端图片持久化处理与回调状态校验，并将好物单/榜单封面上传目录对齐为 `feed_cover`，开始上传背景图时同步清理旧的错误提示。\r\n- **榜单与发现页分页**：\r\n  - 修复收藏榜、热榜等信息流单页返回不足 20 条时被误判为已到底而无法继续翻页的问题。\r\n  - 修复非动态数据列表页滚动到底部时未触发自动加载更多的问题。\r\n- **顶栏账号与私信预览**：\r\n  - 修复切换账号或退出登录后，未完成的私信预览与账号详情统计回包可能覆盖当前账号状态的问题。\r\n- **首页信息流与评论楼中楼**：\r\n  - 修复首页信息流非预取分页加载时可能出现重复动态，以及部分头条子栏目刷新后动态列表被异常覆盖的问题。\r\n  - 修复展开评论楼中楼并删除或隐藏预览子回复后再收起时，已删或已隐藏回复重新出现且展开按钮状态不一致的问题。\r\n- **私信页面**：\r\n  - 修复切换会话恢复已有草稿时短暂闪烁「草稿保存中」并重复写入草稿的问题。\r\n  - 修复删除正在加载历史记录的当前会话后界面停留在加载态、删除确认期间切换账号可能误操作，以及拖拽分栏分割线期间离开页面后光标与禁选样式残留的问题。\r\n- **发布弹窗**：\r\n  - 修复发布成功后的延迟关闭定时器在快速重新打开弹窗时误关新弹窗，以及关闭或卸载时未清理定时器与成功提示浮层的问题。\r\n- **收藏夹页面**：\r\n  - 修复收藏单排序菜单点击空白处无法关闭的问题。\r\n  - 修复点赞或关注收藏单请求未完成时切换收藏单或账号导致目标收藏单状态被错误改写的问题。\r\n- **应用详情与数码产品页**：\r\n  - 修复应用详情页讨论/评价重试加载时未先清除旧错误状态、连续复制包名未重新计时，以及收藏状态查询失败阻断相关推荐加载的问题。\r\n  - 修复数码产品页无机主评分时错误借用全局均分、相册存在空链接项导致点开大图索引偏移，以及快速切换产品时旧请求覆盖当前头部详情的问题。\r\n- **话题广场与个人主页**：\r\n  - 修复话题页点击切换子话题时左侧栏定位异常、拖拽左侧栏宽度期间离开页面残留全局光标样式，以及字符串形式话题名解析异常的问题。\r\n  - 修复个人主页星座计算在月内边界日期偏移，以及降级加载资料时未同步拉黑状态的问题。",
       "localizedDescription": "酷安桌面版轻量客户端。",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.1/coolapk-v1.53.0-beta.1-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.2/coolapk-v1.53.0-beta.2-ios-arm64-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/coolapk.PNG",
       "tintColor": "#000000",
-      "size": 9423715,
+      "size": 9439073,
       "versions": [
         {
-          "version": "v1.53.0-beta.1",
-          "date": "2026-12-29T10:27:02Z",
-          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n## 测试版本更新日志（v1.52.0 → HEAD（d5a02bc））\r\n\r\n### 修复\r\n\r\n- **顶栏账号与私信预览**：修复切换账号或退出登录后，未完成的私信预览与账号详情请求回包可能覆盖当前账号状态的问题。\r\n- **首页信息流**：修复首页动态分页加载时可能出现重复内容，以及部分头条子栏目刷新后动态列表被异常覆盖的问题。\r\n- **评论区楼中楼**：修复展开楼中楼并删除或隐藏子回复后再收起时，已删/已隐藏子回复重新出现且展开按钮状态不一致的问题。\r\n- **私信页面**：\r\n  - 修复拖拽分栏分割线期间切换页面离开后，拖拽光标样式与鼠标监听残留的问题。\r\n  - 修复删除正在加载历史记录的当前会话后界面停留在加载态，以及删除确认期间切换账号可能误操作的问题。\r\n  - 修复切换会话恢复已有草稿时短暂闪烁“草稿保存中”并重复写入草稿的问题。\r\n- **收藏夹页面**：\r\n  - 修复打开收藏单排序下拉菜单后点击页面空白处不会自动关闭的问题。\r\n  - 修复快速切换收藏单或账号时，关注与点赞请求回包可能串台影响新收藏单状态的问题。\r\n- **用户主页**：\r\n  - 修复未提供直接星座字段时，按出生月日推算星座偏移一个星座的问题。\r\n  - 修复用户空间信息降级获取时未同步刷新拉黑状态的问题。\r\n- **发布弹窗**：修复发布动态后短时间内重新打开发布弹窗可能被旧定时关闭误关，以及连续快速发布时成功提示残留的问题。\r\n- **应用详情页**：\r\n  - 修复应用讨论与评价加载失败后重试若结果为空，页面仍停留在错误状态而未切换为空状态的问题。\r\n  - 修复连续点击复制包名时“已复制”提示被前一次计时提前恢复的问题。\r\n  - 修复收藏状态查询偶发失败时阻断下方应用推荐加载的问题。\r\n- **数码产品页**：\r\n  - 修复图库中包含无效图片链接条目时，点击查看大图定位偏移的问题。\r\n  - 修复机主评分暂无数据时错误显示全部用户均分的问题。\r\n  - 修复快速切换或刷新产品头部信息时，较慢的旧请求覆盖当前产品信息的问题。\r\n- **话题广场**：\r\n  - 修复从话题网格进入分栏模式时，左侧子话题列表未能自动滚动定位到当前选中话题的问题。\r\n  - 修复拖拽左侧栏宽度期间切换页面离开后，拖拽光标样式与鼠标监听残留的问题。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.1/coolapk-v1.53.0-beta.1-ios-arm64-unsigned.ipa",
-          "size": 9423715
+          "version": "v1.53.0-beta.2",
+          "date": "2026-12-31T02:06:59Z",
+          "localizedDescription": "⚠️ GitHub 预发行版本（非正式稳定版）\n\n# 测试版本更新日志（v1.52.0 → HEAD（ccb8e2a））\r\n\r\n## 新增\r\n\r\n- **动态图片备用节点与 CDN 实时统计（桌面端）**：\r\n  - 在「设置 → 网络代理」新增「动态图片备用节点」配置，支持填写 `image.coolapk.com` 对应的公网 IPv4 地址（默认关闭，启用客户端代理时自动暂停）；直连加载公开配图超过 1.5 秒未收到响应头时，自动尝试通过备用节点拉取。\r\n  - 在同一设置区域新增「CDN 实时统计」面板，实时展示本次启动后的主节点成功、触发备用、备用接管、备用请求中、备用失败、备用取消、接管平均耗时与最近接管时间。\r\n- **Agent Bridge 榜单只读接口**：新增只读 MCP 工具 `coolapk_rank` 与 HTTP 接口 `GET /v1/rank`，支持分页获取今日热门（`day`）、周榜（`week`）、月榜（`month`）、收藏榜（`favorite`）、酷安指数（`index`）与酷图榜（`picture`）。\r\n\r\n## 修复\r\n\r\n- **个人主页背景图上传**：\r\n  - 修复自定义上传个人主页背景图时误用 `cover` 桶而非 `avatar` 桶，导致保存时提示「背景图更新失败：图片不存在」的问题；同时按官方链路补齐动态回调地址、服务端图片持久化处理与回调状态校验，并将好物单/榜单封面上传目录对齐为 `feed_cover`，开始上传背景图时同步清理旧的错误提示。\r\n- **榜单与发现页分页**：\r\n  - 修复收藏榜、热榜等信息流单页返回不足 20 条时被误判为已到底而无法继续翻页的问题。\r\n  - 修复非动态数据列表页滚动到底部时未触发自动加载更多的问题。\r\n- **顶栏账号与私信预览**：\r\n  - 修复切换账号或退出登录后，未完成的私信预览与账号详情统计回包可能覆盖当前账号状态的问题。\r\n- **首页信息流与评论楼中楼**：\r\n  - 修复首页信息流非预取分页加载时可能出现重复动态，以及部分头条子栏目刷新后动态列表被异常覆盖的问题。\r\n  - 修复展开评论楼中楼并删除或隐藏预览子回复后再收起时，已删或已隐藏回复重新出现且展开按钮状态不一致的问题。\r\n- **私信页面**：\r\n  - 修复切换会话恢复已有草稿时短暂闪烁「草稿保存中」并重复写入草稿的问题。\r\n  - 修复删除正在加载历史记录的当前会话后界面停留在加载态、删除确认期间切换账号可能误操作，以及拖拽分栏分割线期间离开页面后光标与禁选样式残留的问题。\r\n- **发布弹窗**：\r\n  - 修复发布成功后的延迟关闭定时器在快速重新打开弹窗时误关新弹窗，以及关闭或卸载时未清理定时器与成功提示浮层的问题。\r\n- **收藏夹页面**：\r\n  - 修复收藏单排序菜单点击空白处无法关闭的问题。\r\n  - 修复点赞或关注收藏单请求未完成时切换收藏单或账号导致目标收藏单状态被错误改写的问题。\r\n- **应用详情与数码产品页**：\r\n  - 修复应用详情页讨论/评价重试加载时未先清除旧错误状态、连续复制包名未重新计时，以及收藏状态查询失败阻断相关推荐加载的问题。\r\n  - 修复数码产品页无机主评分时错误借用全局均分、相册存在空链接项导致点开大图索引偏移，以及快速切换产品时旧请求覆盖当前头部详情的问题。\r\n- **话题广场与个人主页**：\r\n  - 修复话题页点击切换子话题时左侧栏定位异常、拖拽左侧栏宽度期间离开页面残留全局光标样式，以及字符串形式话题名解析异常的问题。\r\n  - 修复个人主页星座计算在月内边界日期偏移，以及降级加载资料时未同步拉黑状态的问题。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.2/coolapk-v1.53.0-beta.2-ios-arm64-unsigned.ipa",
+          "size": 9439073
         }
       ]
     },
@@ -474,18 +474,18 @@
       "localizedDescription": "App：iOS 应用下载、管理与解密工具。",
       "iconURL": "https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/App%20Decryption.png",
       "tintColor": "#000000",
-      "version": "3.3.8",
-      "versionDate": "2026-12-30T12:09:07Z",
-      "versionDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />\r\n\r\n",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408,
+      "version": "3.3.9",
+      "versionDate": "2026-12-31T08:32:46Z",
+      "versionDescription": "```js\r\n\r\n1.修改：找了找 bug\r\n2.改进：Rust下载器，修改了lib.rs文件\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69427040,
       "versions": [
         {
-          "version": "3.3.8",
-          "date": "2026-12-30T12:09:07Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />\r\n\r\n",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "size": 69218408
+          "version": "3.3.9",
+          "date": "2026-12-31T08:32:46Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：找了找 bug\r\n2.改进：Rust下载器，修改了lib.rs文件\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69427040
         }
       ]
     },
