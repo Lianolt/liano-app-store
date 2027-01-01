@@ -50,6 +50,14 @@ ADDITIONAL_APPS = [
     {"name":"Awe","repo":"huami1314/Awe","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Awe.png","description":"Awe 是一款适配 iPhone Duo 与普通 iPhone 的第三方抖音客户端，支持视频流、弹幕、倍速、画中画及互动功能。","bundle":"com.huami.awe"},
     {"name":"PixAP","repo":"Duke486/PixAP","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/PixAP.PNG","description":"PixAP 是专为 Apple 设备设计的原生 Pixiv 第三方客户端，支持插画、漫画、动图与小说浏览，并提供离线查看、AI 翻译、内容过滤与本地统计等功能。","bundle":"com.duke486.pixez.ipad"},
     {"name":"文析助手","repo":"z7786/wenxi","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WenXi.png","description":"文析助手（AsterLink）是一款跨平台网盘解析与管理工具，支持多家主流网盘的分享链接解析、资源搜索、文件管理、上传下载、在线播放及局域网互传。","bundle":"com.asterlink.app"},
+    {"name":"Facet","repo":"huami1314/Facet","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Facet.png","description":"iOS 系统自定义工具，支持钱包卡面、应用图标、状态栏、系统偏好与相机开关等功能。","bundle":"com.huami.facet"},
+    {"name":"WCLab","repo":"huami1314/WCLab","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WCLab.png","description":"微信实验室：在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。","bundle":"com.huami.wclab"},
+    {"name":"MiniWatts","repo":"ResistanceTo/MiniWatts","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/MiniWatts.png","description":"iPhone 和 iPad 电池、充电与温度监测工具，可查看充电器输入功率、电池实际获得功率、能量损耗及设备温度传感器数据。","bundle":"org.zhaohe.MiniWatts"},
+    {"name":"WQFiles","repo":"kolbicz/WQFiles","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WQ%20Files.png","description":"WQ Files：iOS 文件浏览器、应用数据管理与缓存清理工具。","bundle":"cz.kolbi.wqfiles"},
+    {"name":"OpenMinis","repo":"OpenMinis/OpenMinis","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Minis.png","description":"OpenMinis（Minis）是一款开源的端侧 AI Agent 应用，集成 Linux Shell、浏览器自动化、技能、持久记忆及 iOS 系统工具。","bundle":"com.openminis.app","asset_contains":"group-jit"},
+    {"name":"WQGuard","repo":"Kianuni/WQGuard","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/WQGuard.png","description":"WQGuard 是一款面向 iOS 的只读安全检测工具，可审查侧载 IPA、检测应用沙盒与签名风险，并提供固件 CVE 暴露检查。","bundle":"com.wqguard.app"},
+    {"name":"Samae","repo":"Mikasa-san/Samae","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Samae.png","description":"Samae 是一款面向 iOS 的系统定制与高级工具箱，提供 MobileGestalt 设备能力调整、系统开关、壁纸管理、主题与清理等功能。","bundle":"com.hitori.samae"},
+    {"name":"GitVault","repo":"yfgqh/gitvault","icon":"https://raw.githubusercontent.com/Lianolt/liano-app-store/main/appicon/Gitvault.png","description":"GitVault 是一款面向 iOS 的 GitHub 客户端与开源项目收藏管理工具。","bundle":"com.yfgqh.gitvault"},
 ]
 
 def request_json(url, attempts=4):
@@ -76,7 +84,7 @@ def request_json(url, attempts=4):
             time.sleep(2 ** attempt)
     raise RuntimeError("GitHub API request failed after retries: " + url)
 
-def newest_release_with_ipa(repo):
+def newest_release_with_ipa(repo, asset_contains=None):
     page = 1
     while True:
         url = f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}"
@@ -91,6 +99,7 @@ def newest_release_with_ipa(repo):
                 if asset.get("name", "").lower().endswith(".ipa")
                 and asset.get("browser_download_url")
                 and int(asset.get("size") or 0) > 0
+                and (not asset_contains or asset_contains.lower() in asset.get("name", "").lower())
             ]
             if ipa_assets:
                 return release, ipa_assets[0]
@@ -131,7 +140,7 @@ def main():
             by_name[name] = current
 
         try:
-            release, ipa = newest_release_with_ipa(repo)
+            release, ipa = newest_release_with_ipa(repo, item.get("asset_contains"))
         except urllib.error.HTTPError as exc:
             if exc.code == 404:
                 print(f"SKIP {name}: repository or Releases endpoint not found (HTTP 404): {repo}; preserving current metadata")
