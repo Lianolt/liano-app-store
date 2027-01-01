@@ -30,7 +30,7 @@
 11. GuoDuo
 12. iBuilder
 13. 轻哩
-14. DSH Go（deepseek 智能体）
+14. DSH Go
 15. Erosion
 16. DuoDuo
 17. 酷安 lite
